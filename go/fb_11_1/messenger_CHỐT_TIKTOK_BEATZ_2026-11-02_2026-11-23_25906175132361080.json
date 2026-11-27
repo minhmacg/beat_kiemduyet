@@ -1,0 +1,960 @@
+{
+ "threadId": "25906175132361080",
+ "threadName": "CHỐT TIKTOK BEATZ",
+ "exportedAt": "2026-11-26T07:25:13Z",
+ "since": "2026-11-01 00:00:00",
+ "reachedBeginning": false,
+ "stopReason": "done-date",
+ "historyLoadedBackTo": "2026-10-20 15:08:51",
+ "messageCount": 48,
+ "participants": [
+  {
+   "id": "100003160701763",
+   "name": "Tuấn Dũng"
+  },
+  {
+   "id": "100003921541590",
+   "name": "Minh Vũ"
+  },
+  {
+   "id": "100007084146596",
+   "name": "Tuấn Dũng"
+  },
+  {
+   "id": "100007674905827",
+   "name": "Minh"
+  },
+  {
+   "id": "100009982599560",
+   "name": "My Nguyễn"
+  },
+  {
+   "id": "100014377695866",
+   "name": "Dương Nguyễn"
+  },
+  {
+   "id": "100015743352510",
+   "name": "Trần Hiệp"
+  },
+  {
+   "id": "100017933292711",
+   "name": "Lưu Hải"
+  },
+  {
+   "id": "100024137181293",
+   "name": "Nguyễn Hưng"
+  },
+  {
+   "id": "61587646893970",
+   "name": "Nê Nê"
+  }
+ ],
+ "messages": [
+  {
+   "id": "mid.$gAFwJh25A4XinzQd82Ghm8I19J4iF",
+   "timestamp": 1793614558424,
+   "time": "2026-11-02 17:15:58",
+   "senderId": "100015743352510",
+   "senderName": "Trần Hiệp",
+   "type": "message",
+   "text": "https://drive.google.com/file/d/1TeV0jqWhgQ-_qP7RasNJUAqs9HPDH4Bi/view?usp=sharing",
+   "attachments": [
+    {
+     "fbid": "ee.mid.$gAFwJh25A4XinzQd82Ghm8I19J4iF",
+     "kind": "share",
+     "subtitle": "drive.google.com",
+     "title": "thử thashc làm thơ.mp4",
+     "type": 7
+    }
+   ],
+   "reactions": [
+    {
+     "actorId": "100014377695866",
+     "actorName": "Dương Nguyễn",
+     "reaction": "👍"
+    }
+   ]
+  },
+  {
+   "id": "mid.$gAFwJh25A4XinzQeStGhm8JNS5bIQ",
+   "timestamp": 1793614564020,
+   "time": "2026-11-02 17:16:04",
+   "senderId": "100015743352510",
+   "senderName": "Trần Hiệp",
+   "type": "message",
+   "text": "@mọi người duyệt giú em nhé",
+   "mentions": [
+    {
+     "userId": "25906175132361080",
+     "offset": 0,
+     "length": 10
+    }
+   ]
+  },
+  {
+   "id": "mid.$gAFwJh25A4XinzRWaOWhm9BRFfXqT",
+   "timestamp": 1793615483449,
+   "time": "2026-11-02 17:31:23",
+   "senderId": "100014377695866",
+   "senderName": "Dương Nguyễn",
+   "type": "message",
+   "text": "👍",
+   "replyTo": {
+    "messageId": "mid.$gAFwJh25A4XinzQd82Ghm8I19J4iF",
+    "text": "https://drive.google.com/file/d/1TeV0jqWhgQ-_qP7RasNJUAqs9HPDH4Bi/view?usp=sharing",
+    "senderId": "100015743352510",
+    "senderName": "Trần Hiệp"
+   }
+  },
+  {
+   "id": "mid.$gAFwJh25A4Xin1tcpDWhpZHhrPI59",
+   "timestamp": 1793779163405,
+   "time": "2026-11-04 14:59:23",
+   "senderId": "100015743352510",
+   "senderName": "Trần Hiệp",
+   "type": "message",
+   "text": "https://drive.google.com/file/d/1Sfl2bnr_Y5VFkEPbWAKpuGG3VbjRzAM-/view?usp=sharing",
+   "attachments": [
+    {
+     "fbid": "ee.mid.$gAFwJh25A4Xin1tcpDWhpZHhrPI59",
+     "kind": "share",
+     "subtitle": "drive.google.com",
+     "title": "CHỮ CÁI.mp4",
+     "type": 7
+    }
+   ],
+   "reactions": [
+    {
+     "actorId": "100014377695866",
+     "actorName": "Dương Nguyễn",
+     "reaction": "👍"
+    }
+   ]
+  },
+  {
+   "id": "mid.$gAFwJh25A4Xin1tc1AGhpZHv4Fpcb",
+   "timestamp": 1793779166464,
+   "time": "2026-11-04 14:59:26",
+   "senderId": "100015743352510",
+   "senderName": "Trần Hiệp",
+   "type": "message",
+   "text": "@mọi người duyệt cho em nha ạ",
+   "mentions": [
+    {
+     "userId": "25906175132361080",
+     "offset": 0,
+     "length": 10
+    }
+   ]
+  },
+  {
+   "id": "mid.$gAFwJh25A4Xin1uuvh2hpaZl94X1D",
+   "timestamp": 1793780508551,
+   "time": "2026-11-04 15:21:48",
+   "senderId": "100014377695866",
+   "senderName": "Dương Nguyễn",
+   "type": "message",
+   "text": "👍",
+   "replyTo": {
+    "messageId": "mid.$gAFwJh25A4Xin1tcpDWhpZHhrPI59",
+    "text": "https://drive.google.com/file/d/1Sfl2bnr_Y5VFkEPbWAKpuGG3VbjRzAM-/view?usp=sharing",
+    "senderId": "100015743352510",
+    "senderName": "Trần Hiệp"
+   }
+  },
+  {
+   "id": "mid.$gAFwJh25A4Xin4G13a2hrygqMMN24",
+   "timestamp": 1793940008811,
+   "time": "2026-11-06 11:40:08",
+   "senderId": "100015743352510",
+   "senderName": "Trần Hiệp",
+   "type": "message",
+   "text": "https://drive.google.com/file/d/1zhL0qkDYfQGOyNPc61mGcOD7nCacPYB1/view?usp=sharing",
+   "attachments": [
+    {
+     "fbid": "ee.mid.$gAFwJh25A4Xin4G13a2hrygqMMN24",
+     "kind": "share",
+     "subtitle": "drive.google.com",
+     "title": "ĐẤU GIÁ.mp4",
+     "type": 7
+    }
+   ],
+   "reactions": [
+    {
+     "actorId": "100014377695866",
+     "actorName": "Dương Nguyễn",
+     "reaction": "👍"
+    }
+   ]
+  },
+  {
+   "id": "mid.$gAFwJh25A4Xin4G2ABGhryg1RJYvv",
+   "timestamp": 1793940011012,
+   "time": "2026-11-06 11:40:11",
+   "senderId": "100015743352510",
+   "senderName": "Trần Hiệp",
+   "type": "message",
+   "text": "@mọi người duyệt igups e ạ",
+   "mentions": [
+    {
+     "userId": "25906175132361080",
+     "offset": 0,
+     "length": 10
+    }
+   ]
+  },
+  {
+   "id": "mid.$gAFwJh25A4Xin4HC1zWhrytsMndQC",
+   "timestamp": 1793940221389,
+   "time": "2026-11-06 11:43:41",
+   "senderId": "100014377695866",
+   "senderName": "Dương Nguyễn",
+   "type": "message",
+   "text": "👍",
+   "replyTo": {
+    "messageId": "mid.$gAFwJh25A4Xin4G13a2hrygqMMN24",
+    "text": "https://drive.google.com/file/d/1zhL0qkDYfQGOyNPc61mGcOD7nCacPYB1/view?usp=sharing",
+    "senderId": "100015743352510",
+    "senderName": "Trần Hiệp"
+   }
+  },
+  {
+   "id": "mid.$gAFwJh25A4Xin6xOeumhuc5S26MF6",
+   "timestamp": 1794118670010,
+   "time": "2026-11-08 13:17:50",
+   "senderId": "100015743352510",
+   "senderName": "Trần Hiệp",
+   "type": "message",
+   "text": "https://drive.google.com/file/d/1MN5h0hIfAEPS8dmDwlW33xkRVOIgWtkF/view?usp=sharing",
+   "attachments": [
+    {
+     "fbid": "ee.mid.$gAFwJh25A4Xin6xOeumhuc5S26MF6",
+     "kind": "share",
+     "subtitle": "drive.google.com",
+     "title": "chọn 1.mp4",
+     "type": 7
+    }
+   ],
+   "reactions": [
+    {
+     "actorId": "100014377695866",
+     "actorName": "Dương Nguyễn",
+     "reaction": "👍"
+    }
+   ]
+  },
+  {
+   "id": "mid.$gAFwJh25A4Xin6xOqU2huc5hSWGWC",
+   "timestamp": 1794118672979,
+   "time": "2026-11-08 13:17:52",
+   "senderId": "100015743352510",
+   "senderName": "Trần Hiệp",
+   "type": "message",
+   "text": "@mọi người duyệt giúp e ạ",
+   "mentions": [
+    {
+     "userId": "25906175132361080",
+     "offset": 0,
+     "length": 10
+    }
+   ]
+  },
+  {
+   "id": "mid.$gAFwJh25A4Xin68EiKGhunvZLHRjk",
+   "timestamp": 1794130041384,
+   "time": "2026-11-08 16:27:21",
+   "senderId": "100014377695866",
+   "senderName": "Dương Nguyễn",
+   "type": "message",
+   "text": "👍",
+   "replyTo": {
+    "messageId": "mid.$gAFwJh25A4Xin6xOeumhuc5S26MF6",
+    "text": "https://drive.google.com/file/d/1MN5h0hIfAEPS8dmDwlW33xkRVOIgWtkF/view?usp=sharing",
+    "senderId": "100015743352510",
+    "senderName": "Trần Hiệp"
+   }
+  },
+  {
+   "id": "mid.$gAFwJh25A4Xin8Gp7JmhvyUwOvOHY",
+   "timestamp": 1794208248614,
+   "time": "2026-11-09 14:10:48",
+   "senderId": "100015743352510",
+   "senderName": "Trần Hiệp",
+   "type": "message",
+   "text": "https://drive.google.com/file/d/18VGjsamBiLT3Q46oCef69fANTxB0Q48c/view?usp=sharing",
+   "attachments": [
+    {
+     "fbid": "ee.mid.$gAFwJh25A4Xin8Gp7JmhvyUwOvOHY",
+     "kind": "share",
+     "subtitle": "drive.google.com",
+     "title": "CÁTING.mp4",
+     "type": 7
+    }
+   ],
+   "reactions": [
+    {
+     "actorId": "100014377695866",
+     "actorName": "Dương Nguyễn",
+     "reaction": "👍"
+    }
+   ]
+  },
+  {
+   "id": "mid.$gAFwJh25A4Xin8GqRAmhvyVIR-Hzr",
+   "timestamp": 1794208254210,
+   "time": "2026-11-09 14:10:54",
+   "senderId": "100015743352510",
+   "senderName": "Trần Hiệp",
+   "type": "message",
+   "text": "@mọi người duyệt igups em ạ",
+   "mentions": [
+    {
+     "userId": "25906175132361080",
+     "offset": 0,
+     "length": 10
+    }
+   ]
+  },
+  {
+   "id": "mid.$gAFwJh25A4Xin8HELDmhvyvBxBfwD",
+   "timestamp": 1794208678670,
+   "time": "2026-11-09 14:17:58",
+   "senderId": "100014377695866",
+   "senderName": "Dương Nguyễn",
+   "type": "message",
+   "text": "👍",
+   "replyTo": {
+    "messageId": "mid.$gAFwJh25A4Xin8Gp7JmhvyUwOvOHY",
+    "text": "https://drive.google.com/file/d/18VGjsamBiLT3Q46oCef69fANTxB0Q48c/view?usp=sharing",
+    "senderId": "100015743352510",
+    "senderName": "Trần Hiệp"
+   }
+  },
+  {
+   "id": "mid.$gAFwJh25A4Xin9YlKSGhxEP3IBiWG",
+   "timestamp": 1794294153800,
+   "time": "2026-11-10 14:02:33",
+   "senderId": "100015743352510",
+   "senderName": "Trần Hiệp",
+   "type": "message",
+   "text": "https://drive.google.com/file/d/1Y3IzjDhhvEZQvIVNthuLupbmpYSCeVRi/view?usp=sharing",
+   "attachments": [
+    {
+     "fbid": "ee.mid.$gAFwJh25A4Xin9YlKSGhxEP3IBiWG",
+     "kind": "share",
+     "subtitle": "drive.google.com",
+     "title": "đoán bạn hẹn.mp4",
+     "type": 7
+    }
+   ],
+   "reactions": [
+    {
+     "actorId": "100014377695866",
+     "actorName": "Dương Nguyễn",
+     "reaction": "👍"
+    }
+   ]
+  },
+  {
+   "id": "mid.$gAFwJh25A4Xin9YlaTGhxEQJLqmRJ",
+   "timestamp": 1794294157900,
+   "time": "2026-11-10 14:02:37",
+   "senderId": "100015743352510",
+   "senderName": "Trần Hiệp",
+   "type": "message",
+   "text": "@mọi người duyệt cho em nha ạ",
+   "mentions": [
+    {
+     "userId": "25906175132361080",
+     "offset": 0,
+     "length": 10
+    }
+   ]
+  },
+  {
+   "id": "mid.$gAFwJh25A4Xin9lYvxmhxRDm80vSC",
+   "timestamp": 1794307581894,
+   "time": "2026-11-10 17:46:21",
+   "senderId": "100014377695866",
+   "senderName": "Dương Nguyễn",
+   "type": "message",
+   "text": "👍",
+   "replyTo": {
+    "messageId": "mid.$gAFwJh25A4Xin9YlKSGhxEP3IBiWG",
+    "text": "https://drive.google.com/file/d/1Y3IzjDhhvEZQvIVNthuLupbmpYSCeVRi/view?usp=sharing",
+    "senderId": "100015743352510",
+    "senderName": "Trần Hiệp"
+   }
+  },
+  {
+   "id": "mid.$gAFwJh25A4Xin-mwN_mhySbC8GM0J",
+   "timestamp": 1794376123902,
+   "time": "2026-11-11 12:48:43",
+   "senderId": "100015743352510",
+   "senderName": "Trần Hiệp",
+   "type": "message",
+   "text": "https://drive.google.com/file/d/17Pt9K0qTRWXZsTNNZaUTBf7pSJ_TJlb9/view?usp=sharing",
+   "attachments": [
+    {
+     "fbid": "ee.mid.$gAFwJh25A4Xin-mwN_mhySbC8GM0J",
+     "kind": "share",
+     "subtitle": "drive.google.com",
+     "title": "TA.mp4",
+     "type": 7
+    }
+   ],
+   "reactions": [
+    {
+     "actorId": "100014377695866",
+     "actorName": "Dương Nguyễn",
+     "reaction": "👍"
+    }
+   ]
+  },
+  {
+   "id": "mid.$gAFwJh25A4Xin-mwiqWhySbZrO16S",
+   "timestamp": 1794376129193,
+   "time": "2026-11-11 12:48:49",
+   "senderId": "100015743352510",
+   "senderName": "Trần Hiệp",
+   "type": "message",
+   "text": "@Dương Nguyễn A duyệt giúp e nha ạ",
+   "mentions": [
+    {
+     "userId": "100014377695866",
+     "name": "Dương Nguyễn",
+     "offset": 0,
+     "length": 13
+    }
+   ]
+  },
+  {
+   "id": "mid.$gAFwJh25A4Xin-qMWAmhyV3L5LVwr",
+   "timestamp": 1794379730434,
+   "time": "2026-11-11 13:48:50",
+   "senderId": "100014377695866",
+   "senderName": "Dương Nguyễn",
+   "type": "message",
+   "text": "👍",
+   "replyTo": {
+    "messageId": "mid.$gAFwJh25A4Xin-mwN_mhySbC8GM0J",
+    "text": "https://drive.google.com/file/d/17Pt9K0qTRWXZsTNNZaUTBf7pSJ_TJlb9/view?usp=sharing",
+    "senderId": "100015743352510",
+    "senderName": "Trần Hiệp"
+   }
+  },
+  {
+   "id": "mid.$gAFwJh25A4XioGWsulGh6CXh4aVbM",
+   "timestamp": 1794896160404,
+   "time": "2026-11-17 13:16:00",
+   "senderId": "100015743352510",
+   "senderName": "Trần Hiệp",
+   "type": "message",
+   "text": "https://drive.google.com/file/d/10hlEdahUnlNKGZPZ8xMx3_SM-6rpGRD7/view?usp=sharing,",
+   "attachments": [
+    {
+     "fbid": "ee.mid.$gAFwJh25A4XioGWsulGh6CXh4aVbM",
+     "kind": "share",
+     "subtitle": "drive.google.com",
+     "title": "ÂM CUỐI ĐẦU.mp4",
+     "type": 7
+    }
+   ],
+   "reactions": [
+    {
+     "actorId": "100014377695866",
+     "actorName": "Dương Nguyễn",
+     "reaction": "👍"
+    }
+   ]
+  },
+  {
+   "id": "mid.$gAFwJh25A4XioGWszIWh6CXjhBeM8",
+   "timestamp": 1794896161569,
+   "time": "2026-11-17 13:16:01",
+   "senderId": "100015743352510",
+   "senderName": "Trần Hiệp",
+   "type": "message",
+   "text": "https://drive.google.com/file/d/1DjCjsDdYa7j7TN9hi4kGvikXHxvx8tiX/view?usp=sharing",
+   "attachments": [
+    {
+     "fbid": "ee.mid.$gAFwJh25A4XioGWszIWh6CXjhBeM8",
+     "kind": "share",
+     "subtitle": "drive.google.com",
+     "title": "TỪ CL.mp4",
+     "type": 7
+    }
+   ],
+   "reactions": [
+    {
+     "actorId": "100014377695866",
+     "actorName": "Dương Nguyễn",
+     "reaction": "👍"
+    }
+   ]
+  },
+  {
+   "id": "mid.$gAFwJh25A4XioGWtwGGh6CYmHWJHe",
+   "timestamp": 1794896177176,
+   "time": "2026-11-17 13:16:17",
+   "senderId": "100015743352510",
+   "senderName": "Trần Hiệp",
+   "type": "message",
+   "text": "mn duyệt giúp e ạ"
+  },
+  {
+   "id": "mid.$gAFwJh25A4XioGcReuWh6H8UyBkah",
+   "timestamp": 1794902005433,
+   "time": "2026-11-17 14:53:25",
+   "senderId": "100014377695866",
+   "senderName": "Dương Nguyễn",
+   "type": "message",
+   "text": "👍",
+   "replyTo": {
+    "messageId": "mid.$gAFwJh25A4XioGWsulGh6CXh4aVbM",
+    "text": "https://drive.google.com/file/d/10hlEdahUnlNKGZPZ8xMx3_SM-6rpGRD7/view?usp=sharing,",
+    "senderId": "100015743352510",
+    "senderName": "Trần Hiệp"
+   }
+  },
+  {
+   "id": "mid.$gAFwJh25A4XioGcVMY2h6IADKilRz",
+   "timestamp": 1794902066275,
+   "time": "2026-11-17 14:54:26",
+   "senderId": "100014377695866",
+   "senderName": "Dương Nguyễn",
+   "type": "message",
+   "text": "👍",
+   "replyTo": {
+    "messageId": "mid.$gAFwJh25A4XioGWszIWh6CXjhBeM8",
+    "text": "https://drive.google.com/file/d/1DjCjsDdYa7j7TN9hi4kGvikXHxvx8tiX/view?usp=sharing",
+    "senderId": "100015743352510",
+    "senderName": "Trần Hiệp"
+   }
+  },
+  {
+   "id": "mid.$gAFwJh25A4XioHxPPU2h7c6hmFAnb",
+   "timestamp": 1794991097683,
+   "time": "2026-11-18 15:38:17",
+   "senderId": "100015743352510",
+   "senderName": "Trần Hiệp",
+   "type": "message",
+   "text": "https://drive.google.com/file/d/1pQ5ihdSOUtrYq1qMMI728DLfGilS4Zk7/view?usp=sharing",
+   "attachments": [
+    {
+     "fbid": "ee.mid.$gAFwJh25A4XioHxPPU2h7c6hmFAnb",
+     "kind": "share",
+     "subtitle": "drive.google.com",
+     "title": "1118.mp4",
+     "type": 7
+    }
+   ],
+   "reactions": [
+    {
+     "actorId": "100014377695866",
+     "actorName": "Dương Nguyễn",
+     "reaction": "👍"
+    }
+   ]
+  },
+  {
+   "id": "mid.$gAFwJh25A4XioHxQAhmh7c7S6_uT0",
+   "timestamp": 1794991110278,
+   "time": "2026-11-18 15:38:30",
+   "senderId": "100015743352510",
+   "senderName": "Trần Hiệp",
+   "type": "message",
+   "text": "https://drive.google.com/file/d/1hW8kxrSLUBRc7Snc4umzSqwqDSiw3z1T/view?usp=sharing",
+   "attachments": [
+    {
+     "fbid": "ee.mid.$gAFwJh25A4XioHxQAhmh7c7S6_uT0",
+     "kind": "share",
+     "subtitle": "drive.google.com",
+     "title": "HẢI MY.mp4",
+     "type": 7
+    }
+   ],
+   "reactions": [
+    {
+     "actorId": "100014377695866",
+     "actorName": "Dương Nguyễn",
+     "reaction": "👍"
+    }
+   ]
+  },
+  {
+   "id": "mid.$gAFwJh25A4XioHxQRM2h7c7lk6Joe",
+   "timestamp": 1794991114547,
+   "time": "2026-11-18 15:38:34",
+   "senderId": "100015743352510",
+   "senderName": "Trần Hiệp",
+   "type": "message",
+   "text": "@mọi người duyet giu e a",
+   "mentions": [
+    {
+     "userId": "25906175132361080",
+     "offset": 0,
+     "length": 10
+    }
+   ]
+  },
+  {
+   "id": "mid.$gAFwJh25A4XioHyoIU2h7eS-Q5ZxR",
+   "timestamp": 1794992554067,
+   "time": "2026-11-18 16:02:34",
+   "senderId": "100014377695866",
+   "senderName": "Dương Nguyễn",
+   "type": "message",
+   "text": "👍",
+   "replyTo": {
+    "messageId": "mid.$gAFwJh25A4XioHxPPU2h7c6hmFAnb",
+    "text": "https://drive.google.com/file/d/1pQ5ihdSOUtrYq1qMMI728DLfGilS4Zk7/view?usp=sharing",
+    "senderId": "100015743352510",
+    "senderName": "Trần Hiệp"
+   }
+  },
+  {
+   "id": "mid.$gAFwJh25A4XioHyrp6mh7eWgWm7JW",
+   "timestamp": 1794992611818,
+   "time": "2026-11-18 16:03:31",
+   "senderId": "100014377695866",
+   "senderName": "Dương Nguyễn",
+   "type": "message",
+   "text": "👍",
+   "replyTo": {
+    "messageId": "mid.$gAFwJh25A4XioHxQAhmh7c7S6_uT0",
+    "text": "https://drive.google.com/file/d/1hW8kxrSLUBRc7Snc4umzSqwqDSiw3z1T/view?usp=sharing",
+    "senderId": "100015743352510",
+    "senderName": "Trần Hiệp"
+   }
+  },
+  {
+   "id": "mid.$gAFwJh25A4XioJBEsuWh8svhj5Jeq",
+   "timestamp": 1795074811065,
+   "time": "2026-11-19 14:53:31",
+   "senderId": "100015743352510",
+   "senderName": "Trần Hiệp",
+   "type": "message",
+   "text": "https://drive.google.com/file/d/1-O7eK-AnFjerSQsYLwyKB9tGPel986zc/view?usp=sharing",
+   "attachments": [
+    {
+     "fbid": "ee.mid.$gAFwJh25A4XioJBEsuWh8svhj5Jeq",
+     "kind": "share",
+     "subtitle": "drive.google.com",
+     "title": "LƯU HẢI .mp4",
+     "type": 7
+    }
+   ],
+   "reactions": [
+    {
+     "actorId": "100014377695866",
+     "actorName": "Dương Nguyễn",
+     "reaction": "👍"
+    }
+   ]
+  },
+  {
+   "id": "mid.$gAFwJh25A4XioJBE7jWh8svw8DuZf",
+   "timestamp": 1795074814861,
+   "time": "2026-11-19 14:53:34",
+   "senderId": "100015743352510",
+   "senderName": "Trần Hiệp",
+   "type": "message",
+   "text": "https://drive.google.com/file/d/18r9x8yOoPKMy_2gbW8od5rPRe_E7h4OW/view?usp=sharing",
+   "attachments": [
+    {
+     "fbid": "ee.mid.$gAFwJh25A4XioJBE7jWh8svw8DuZf",
+     "kind": "share",
+     "subtitle": "drive.google.com",
+     "title": "MY THẢO MAI.mp4",
+     "type": 7
+    }
+   ],
+   "reactions": [
+    {
+     "actorId": "100014377695866",
+     "actorName": "Dương Nguyễn",
+     "reaction": "👍"
+    }
+   ]
+  },
+  {
+   "id": "mid.$gAFwJh25A4XioJBE_RGh8svyWxGWj",
+   "timestamp": 1795074815812,
+   "time": "2026-11-19 14:53:35",
+   "senderId": "100015743352510",
+   "senderName": "Trần Hiệp",
+   "type": "message",
+   "text": "https://drive.google.com/file/d/1s-VI6nVFbc59b7URKrpreBQync799BLO/view?usp=sharing",
+   "attachments": [
+    {
+     "fbid": "ee.mid.$gAFwJh25A4XioJBE_RGh8svyWxGWj",
+     "kind": "share",
+     "subtitle": "drive.google.com",
+     "title": "DIỄN ĐƯỢC.mp4",
+     "type": 7
+    }
+   ],
+   "reactions": [
+    {
+     "actorId": "100014377695866",
+     "actorName": "Dương Nguyễn",
+     "reaction": "👍"
+    }
+   ]
+  },
+  {
+   "id": "mid.$gAFwJh25A4XioJBFLQGh8swCpWadB",
+   "timestamp": 1795074818880,
+   "time": "2026-11-19 14:53:38",
+   "senderId": "100015743352510",
+   "senderName": "Trần Hiệp",
+   "type": "message",
+   "text": "@mọi người duyệt giúp e ạ",
+   "mentions": [
+    {
+     "userId": "25906175132361080",
+     "offset": 0,
+     "length": 10
+    }
+   ]
+  },
+  {
+   "id": "mid.$gAFwJh25A4XioJBr29Wh8tWs-xpXI",
+   "timestamp": 1795075452661,
+   "time": "2026-11-19 15:04:12",
+   "senderId": "100014377695866",
+   "senderName": "Dương Nguyễn",
+   "type": "message",
+   "text": "👍",
+   "replyTo": {
+    "messageId": "mid.$gAFwJh25A4XioJBEsuWh8svhj5Jeq",
+    "text": "https://drive.google.com/file/d/1-O7eK-AnFjerSQsYLwyKB9tGPel986zc/view?usp=sharing",
+    "senderId": "100015743352510",
+    "senderName": "Trần Hiệp"
+   }
+  },
+  {
+   "id": "mid.$gAFwJh25A4XioJBvDrGh8tZ5rfhM5",
+   "timestamp": 1795075505068,
+   "time": "2026-11-19 15:05:05",
+   "senderId": "100014377695866",
+   "senderName": "Dương Nguyễn",
+   "type": "message",
+   "text": "👍",
+   "replyTo": {
+    "messageId": "mid.$gAFwJh25A4XioJBE7jWh8svw8DuZf",
+    "text": "https://drive.google.com/file/d/18r9x8yOoPKMy_2gbW8od5rPRe_E7h4OW/view?usp=sharing",
+    "senderId": "100015743352510",
+    "senderName": "Trần Hiệp"
+   }
+  },
+  {
+   "id": "mid.$gAFwJh25A4XioJBxqy2h8tcgi0lcG",
+   "timestamp": 1795075547851,
+   "time": "2026-11-19 15:05:47",
+   "senderId": "100014377695866",
+   "senderName": "Dương Nguyễn",
+   "type": "message",
+   "text": "👍",
+   "replyTo": {
+    "messageId": "mid.$gAFwJh25A4XioJBE_RGh8svyWxGWj",
+    "text": "https://drive.google.com/file/d/1s-VI6nVFbc59b7URKrpreBQync799BLO/view?usp=sharing",
+    "senderId": "100015743352510",
+    "senderName": "Trần Hiệp"
+   }
+  },
+  {
+   "id": "mid.$gAFwJh25A4XioKOHItmh95x99rtZO",
+   "timestamp": 1795155591350,
+   "time": "2026-11-20 13:19:51",
+   "senderId": "100015743352510",
+   "senderName": "Trần Hiệp",
+   "type": "message",
+   "text": "https://drive.google.com/file/d/15YWmghpmJLidJ_qdV4v-_ZzlJWmfENRn/view?usp=sharing",
+   "attachments": [
+    {
+     "fbid": "ee.mid.$gAFwJh25A4XioKOHItmh95x99rtZO",
+     "kind": "share",
+     "subtitle": "drive.google.com",
+     "title": "meme lỏ.mp4",
+     "type": 7
+    }
+   ],
+   "reactions": [
+    {
+     "actorId": "100014377695866",
+     "actorName": "Dương Nguyễn",
+     "reaction": "👍"
+    }
+   ]
+  },
+  {
+   "id": "mid.$gAFwJh25A4XioKOHWcGh95yMGLElC",
+   "timestamp": 1795155594864,
+   "time": "2026-11-20 13:19:54",
+   "senderId": "100015743352510",
+   "senderName": "Trần Hiệp",
+   "type": "message",
+   "text": "https://drive.google.com/file/d/1fOfBLUYndyE4hU27jOf66fq64s9U9R5m/view?usp=sharing",
+   "attachments": [
+    {
+     "fbid": "ee.mid.$gAFwJh25A4XioKOHWcGh95yMGLElC",
+     "kind": "share",
+     "subtitle": "drive.google.com",
+     "title": "MEME LỎ 2.mp4",
+     "type": 7
+    }
+   ],
+   "reactions": [
+    {
+     "actorId": "100014377695866",
+     "actorName": "Dương Nguyễn",
+     "reaction": "👍"
+    }
+   ]
+  },
+  {
+   "id": "mid.$gAFwJh25A4XioKOHaNGh95yNTrphw",
+   "timestamp": 1795155595828,
+   "time": "2026-11-20 13:19:55",
+   "senderId": "100015743352510",
+   "senderName": "Trần Hiệp",
+   "type": "message",
+   "text": "https://drive.google.com/file/d/1qECorBZxsO-8gFsYzMS9fCewODVdjCkU/view?usp=sharing",
+   "attachments": [
+    {
+     "fbid": "ee.mid.$gAFwJh25A4XioKOHaNGh95yNTrphw",
+     "kind": "share",
+     "subtitle": "drive.google.com",
+     "title": "ĐOÁN BÀI HÁT.mp4",
+     "type": 7
+    }
+   ],
+   "reactions": [
+    {
+     "actorId": "100014377695866",
+     "actorName": "Dương Nguyễn",
+     "reaction": "👍"
+    }
+   ]
+  },
+  {
+   "id": "mid.$gAFwJh25A4XioKOHtrWh95ylKiInS",
+   "timestamp": 1795155600813,
+   "time": "2026-11-20 13:20:00",
+   "senderId": "100015743352510",
+   "senderName": "Trần Hiệp",
+   "type": "message",
+   "text": "@mọi người duyệt giúp e nhé a",
+   "mentions": [
+    {
+     "userId": "25906175132361080",
+     "offset": 0,
+     "length": 10
+    }
+   ]
+  },
+  {
+   "id": "mid.$gAFwJh25A4XioKPmuP2h97RjV0r22",
+   "timestamp": 1795157157439,
+   "time": "2026-11-20 13:45:57",
+   "senderId": "100014377695866",
+   "senderName": "Dương Nguyễn",
+   "type": "message",
+   "text": "👍",
+   "replyTo": {
+    "messageId": "mid.$gAFwJh25A4XioKOHItmh95x99rtZO",
+    "text": "https://drive.google.com/file/d/15YWmghpmJLidJ_qdV4v-_ZzlJWmfENRn/view?usp=sharing",
+    "senderId": "100015743352510",
+    "senderName": "Trần Hiệp"
+   }
+  },
+  {
+   "id": "mid.$gAFwJh25A4XioKPpoc2h97UeM2dFW",
+   "timestamp": 1795157205107,
+   "time": "2026-11-20 13:46:45",
+   "senderId": "100014377695866",
+   "senderName": "Dương Nguyễn",
+   "type": "message",
+   "text": "👍",
+   "replyTo": {
+    "messageId": "mid.$gAFwJh25A4XioKOHWcGh95yMGLElC",
+    "text": "https://drive.google.com/file/d/1fOfBLUYndyE4hU27jOf66fq64s9U9R5m/view?usp=sharing",
+    "senderId": "100015743352510",
+    "senderName": "Trần Hiệp"
+   }
+  },
+  {
+   "id": "mid.$gAFwJh25A4XioKPtgAGh97YVvkzuh",
+   "timestamp": 1795157268480,
+   "time": "2026-11-20 13:47:48",
+   "senderId": "100014377695866",
+   "senderName": "Dương Nguyễn",
+   "type": "message",
+   "text": "👍",
+   "replyTo": {
+    "messageId": "mid.$gAFwJh25A4XioKOHaNGh95yNTrphw",
+    "text": "https://drive.google.com/file/d/1qECorBZxsO-8gFsYzMS9fCewODVdjCkU/view?usp=sharing",
+    "senderId": "100015743352510",
+    "senderName": "Trần Hiệp"
+   }
+  },
+  {
+   "id": "mid.$gAFwJh25A4XioOBjELWiBtN4KOtwx",
+   "timestamp": 1795410852909,
+   "time": "2026-11-23 12:14:12",
+   "senderId": "100015743352510",
+   "senderName": "Trần Hiệp",
+   "type": "message",
+   "text": "https://drive.google.com/file/d/1VudR-f7xTNAKYbEhFk_YrKChlpz_TV0Z/view?usp=sharing",
+   "attachments": [
+    {
+     "fbid": "ee.mid.$gAFwJh25A4XioOBjELWiBtN4KOtwx",
+     "kind": "share",
+     "subtitle": "drive.google.com",
+     "title": "ĐÁNH GIÁ.mp4",
+     "type": 7
+    }
+   ],
+   "reactions": [
+    {
+     "actorId": "100014377695866",
+     "actorName": "Dương Nguyễn",
+     "reaction": "👍"
+    }
+   ]
+  },
+  {
+   "id": "mid.$gAFwJh25A4XioOBjRNWiBtOIdK9aO",
+   "timestamp": 1795410856245,
+   "time": "2026-11-23 12:14:16",
+   "senderId": "100015743352510",
+   "senderName": "Trần Hiệp",
+   "type": "message",
+   "text": "@mọi người DUYỆT cho e ạ",
+   "mentions": [
+    {
+     "userId": "25906175132361080",
+     "offset": 0,
+     "length": 10
+    }
+   ]
+  },
+  {
+   "id": "mid.$gAFwJh25A4XioOKFSPmiB1wJeE6kT",
+   "timestamp": 1795419802174,
+   "time": "2026-11-23 14:43:22",
+   "senderId": "100014377695866",
+   "senderName": "Dương Nguyễn",
+   "type": "message",
+   "text": "👍",
+   "replyTo": {
+    "messageId": "mid.$gAFwJh25A4XioOBjELWiBtN4KOtwx",
+    "text": "https://drive.google.com/file/d/1VudR-f7xTNAKYbEhFk_YrKChlpz_TV0Z/view?usp=sharing",
+    "senderId": "100015743352510",
+    "senderName": "Trần Hiệp"
+   }
+  }
+ ]
+}

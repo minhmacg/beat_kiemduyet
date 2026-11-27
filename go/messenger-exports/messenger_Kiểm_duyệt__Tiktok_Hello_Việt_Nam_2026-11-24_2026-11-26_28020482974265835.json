@@ -1,0 +1,1021 @@
+{
+ "threadId": "28020482974265835",
+ "threadName": "Kiểm duyệt_ Tiktok Hello Việt Nam",
+ "exportedAt": "2026-11-26T06:54:10Z",
+ "since": "2026-11-24 00:00:00",
+ "reachedBeginning": false,
+ "stopReason": "done-date",
+ "historyLoadedBackTo": "2026-11-23 13:04:57",
+ "messageCount": 44,
+ "participants": [
+  {
+   "id": "100002750665583",
+   "name": "Linh Phương"
+  },
+  {
+   "id": "100003160701763",
+   "name": "Tuấn Dũng"
+  },
+  {
+   "id": "100003921541590",
+   "name": "Minh Vũ"
+  },
+  {
+   "id": "100003986477940",
+   "name": "Ánh"
+  },
+  {
+   "id": "100005111827065",
+   "name": "Anh Bảo"
+  },
+  {
+   "id": "100007084146596",
+   "name": "Tuấn Dũng"
+  },
+  {
+   "id": "100007674905827",
+   "name": "Minh"
+  },
+  {
+   "id": "100014377695866",
+   "name": "Dương Nguyễn"
+  },
+  {
+   "id": "100024137181293",
+   "name": "Nguyễn Hưng"
+  },
+  {
+   "id": "100030638971067",
+   "name": "Huỳnh Kim Thảo"
+  },
+  {
+   "id": "100068524573163",
+   "name": "Ngọc Ánh"
+  },
+  {
+   "id": "100072547801080",
+   "name": "Nguyễn Hoàng Ân"
+  }
+ ],
+ "messages": [
+  {
+   "id": "mid.$gAGOMexYdseuoPNZa7GiC5EPr83qR",
+   "timestamp": 1795490386668,
+   "time": "2026-11-24 10:19:46",
+   "senderId": "100068524573163",
+   "senderName": "Ngọc Ánh",
+   "type": "message",
+   "text": "https://drive.google.com/file/d/1iOid8zGnD8bmZVZddTZKGLtsgDlgw6Rj/view",
+   "attachments": [
+    {
+     "fbid": "ee.mid.$gAGOMexYdseuoPNZa7GiC5EPr83qR",
+     "kind": "share",
+     "subtitle": "drive.google.com",
+     "title": "2211_bánh tráng nhúng đường mía.mp4",
+     "type": 7
+    }
+   ],
+   "reactions": [
+    {
+     "actorId": "100024137181293",
+     "actorName": "Nguyễn Hưng",
+     "reaction": "👍"
+    }
+   ]
+  },
+  {
+   "id": "mid.$gAGOMexYdseuoPNZwQWiC5Elj2gRS",
+   "timestamp": 1795490392129,
+   "time": "2026-11-24 10:19:52",
+   "senderId": "100068524573163",
+   "senderName": "Ngọc Ánh",
+   "type": "message",
+   "text": "https://drive.google.com/file/d/1HJ87Lvgy8gwaC3d5qN5NfNzvHLuBAXDi/view",
+   "attachments": [
+    {
+     "fbid": "ee.mid.$gAGOMexYdseuoPNZwQWiC5Elj2gRS",
+     "kind": "share",
+     "subtitle": "drive.google.com",
+     "title": "2211_cam bù chấm mắm tôm.mp4",
+     "type": 7
+    }
+   ],
+   "reactions": [
+    {
+     "actorId": "100024137181293",
+     "actorName": "Nguyễn Hưng",
+     "reaction": "👍"
+    }
+   ]
+  },
+  {
+   "id": "mid.$gAGOMexYdseuoPNaDAmiC5E4VFIT7",
+   "timestamp": 1795490396930,
+   "time": "2026-11-24 10:19:56",
+   "senderId": "100068524573163",
+   "senderName": "Ngọc Ánh",
+   "type": "message",
+   "text": "https://drive.google.com/file/d/1nlqtO-hsfO1Yp8oV_LXoI41pz-ygf6Lg/view",
+   "attachments": [
+    {
+     "fbid": "ee.mid.$gAGOMexYdseuoPNaDAmiC5E4VFIT7",
+     "kind": "share",
+     "subtitle": "drive.google.com",
+     "title": "2311_view trường cấp 3.mp4",
+     "type": 7
+    }
+   ],
+   "reactions": [
+    {
+     "actorId": "100024137181293",
+     "actorName": "Nguyễn Hưng",
+     "reaction": "👍"
+    }
+   ]
+  },
+  {
+   "id": "mid.$gAGOMexYdseuoPNaXt2iC5FNFZD7c",
+   "timestamp": 1795490402231,
+   "time": "2026-11-24 10:20:02",
+   "senderId": "100068524573163",
+   "senderName": "Ngọc Ánh",
+   "type": "message",
+   "text": "https://drive.google.com/file/d/1VMYeGFaZELe642sXFpf2RJAA0VCE49Iw/view",
+   "attachments": [
+    {
+     "fbid": "ee.mid.$gAGOMexYdseuoPNaXt2iC5FNFZD7c",
+     "kind": "share",
+     "subtitle": "drive.google.com",
+     "title": "2311_phá tam giang.mp4",
+     "type": 7
+    }
+   ],
+   "reactions": [
+    {
+     "actorId": "100024137181293",
+     "actorName": "Nguyễn Hưng",
+     "reaction": "👍"
+    }
+   ]
+  },
+  {
+   "id": "mid.$gAGOMexYdseuoPNa04miC5FsCW9gs",
+   "timestamp": 1795490409698,
+   "time": "2026-11-24 10:20:09",
+   "senderId": "100068524573163",
+   "senderName": "Ngọc Ánh",
+   "type": "message",
+   "text": "anh @Nguyễn Hưng check giúp em vs ạ",
+   "mentions": [
+    {
+     "userId": "100024137181293",
+     "name": "Nguyễn Hưng",
+     "offset": 4,
+     "length": 12
+    }
+   ]
+  },
+  {
+   "id": "mid.$gAGOMexYdseuoPNwC8GiC5a7dE0qJ",
+   "timestamp": 1795490757360,
+   "time": "2026-11-24 10:25:57",
+   "senderId": "100024137181293",
+   "senderName": "Nguyễn Hưng",
+   "type": "message",
+   "stickerId": "369239263222822",
+   "replyTo": {
+    "messageId": "mid.$gAGOMexYdseuoPNZa7GiC5EPr83qR",
+    "text": "https://drive.google.com/file/d/1iOid8zGnD8bmZVZddTZKGLtsgDlgw6Rj/view",
+    "senderId": "100068524573163",
+    "senderName": "Ngọc Ánh"
+   },
+   "attachments": [
+    {
+     "fbid": "369239263222822",
+     "kind": "sticker",
+     "label": "Like, thumbs up",
+     "preview": "https://scontent.fhan2-4.fna.fbcdn.net/v/t39.1997-6/39178562_1505197616293642_5411344281094848512_n.png?_nc_cat=1\u0026ccb=1-7\u0026_nc_sid=ba09c1\u0026_nc_eui2=AeEHOkNOkVuDHjuF-yq7VUAeTGXlyML-tShMZeXIwv61KPJKDTnPJG59-xaOET7b-Etl7oGm9kRHJBZCn6Tc3lb2\u0026_nc_ohc=pQAOIBMld9IQ7kNvwEnm15Y\u0026_nc_oc=Adr2mkiuTlj4YdgrlkaR3JY5nJhfGlAcwjCiIhfTV5LXca6oWLOVOMfCjvJ1LsIT_to\u0026_nc_ad=z-m\u0026_nc_cid=0\u0026_nc_zt=26\u0026_nc_ht=scontent.fhan2-4.fna\u0026_nc_gid=eUKb7h2XgF3PS9vwzVcAsQ\u0026_nc_ss=7a32e\u0026oh=00_AQSRjCuILE1yinppu9_xAkuUIrj7n8ifOp20xF4cW2ADqw\u0026oe=6B0DC2CB",
+     "url": "https://scontent.fhan2-4.fna.fbcdn.net/v/t39.1997-6/39219952_1505096246303779_1177236259362308096_n.webp?stp=cp0_dst-webp\u0026_nc_cat=1\u0026ccb=1-7\u0026_nc_sid=1176f5\u0026_nc_eui2=AeEaQc_AIQ9xu0WikaUlJ6dTIwoBq0o_RkgjCgGrSj9GSG0j2ptCJ20NLeCTUG_jVhSUpDyyqycY7m6rEGtaWJyC\u0026_nc_ohc=1kYaPOESo5MQ7kNvwExbC01\u0026_nc_oc=Ado0x8sSgv11J5nUX0Aad-iiqiEYjNdzFehn8PVpi9tqv2uooaadO3NOigy-XGTycC0\u0026_nc_ad=z-m\u0026_nc_cid=0\u0026_nc_zt=26\u0026_nc_ht=scontent.fhan2-4.fna\u0026_nc_gid=eUKb7h2XgF3PS9vwzVcAsQ\u0026_nc_ss=7a32e\u0026oh=00_AQSWBDMspYDdi6IKA4B_QykeZIfciTcg4_12G5L3aGiRjQ\u0026oe=6B0DBE51"
+    }
+   ]
+  },
+  {
+   "id": "mid.$gAGOMexYdseuoPNzqN2iC5eioZkqf",
+   "timestamp": 1795490816567,
+   "time": "2026-11-24 10:26:56",
+   "senderId": "100024137181293",
+   "senderName": "Nguyễn Hưng",
+   "type": "message",
+   "stickerId": "369239263222822",
+   "replyTo": {
+    "messageId": "mid.$gAGOMexYdseuoPNZwQWiC5Elj2gRS",
+    "text": "https://drive.google.com/file/d/1HJ87Lvgy8gwaC3d5qN5NfNzvHLuBAXDi/view",
+    "senderId": "100068524573163",
+    "senderName": "Ngọc Ánh"
+   },
+   "attachments": [
+    {
+     "fbid": "369239263222822",
+     "kind": "sticker",
+     "label": "Like, thumbs up",
+     "preview": "https://scontent.fhan2-4.fna.fbcdn.net/v/t39.1997-6/39178562_1505197616293642_5411344281094848512_n.png?_nc_cat=1\u0026ccb=1-7\u0026_nc_sid=ba09c1\u0026_nc_eui2=AeEHOkNOkVuDHjuF-yq7VUAeTGXlyML-tShMZeXIwv61KPJKDTnPJG59-xaOET7b-Etl7oGm9kRHJBZCn6Tc3lb2\u0026_nc_ohc=pQAOIBMld9IQ7kNvwEnm15Y\u0026_nc_oc=Adr2mkiuTlj4YdgrlkaR3JY5nJhfGlAcwjCiIhfTV5LXca6oWLOVOMfCjvJ1LsIT_to\u0026_nc_ad=z-m\u0026_nc_cid=0\u0026_nc_zt=26\u0026_nc_ht=scontent.fhan2-4.fna\u0026_nc_gid=eUKb7h2XgF3PS9vwzVcAsQ\u0026_nc_ss=7a32e\u0026oh=00_AQSRjCuILE1yinppu9_xAkuUIrj7n8ifOp20xF4cW2ADqw\u0026oe=6B0DC2CB",
+     "url": "https://scontent.fhan2-4.fna.fbcdn.net/v/t39.1997-6/39219952_1505096246303779_1177236259362308096_n.webp?stp=cp0_dst-webp\u0026_nc_cat=1\u0026ccb=1-7\u0026_nc_sid=1176f5\u0026_nc_eui2=AeEaQc_AIQ9xu0WikaUlJ6dTIwoBq0o_RkgjCgGrSj9GSG0j2ptCJ20NLeCTUG_jVhSUpDyyqycY7m6rEGtaWJyC\u0026_nc_ohc=1kYaPOESo5MQ7kNvwExbC01\u0026_nc_oc=Ado0x8sSgv11J5nUX0Aad-iiqiEYjNdzFehn8PVpi9tqv2uooaadO3NOigy-XGTycC0\u0026_nc_ad=z-m\u0026_nc_cid=0\u0026_nc_zt=26\u0026_nc_ht=scontent.fhan2-4.fna\u0026_nc_gid=eUKb7h2XgF3PS9vwzVcAsQ\u0026_nc_ss=7a32e\u0026oh=00_AQSWBDMspYDdi6IKA4B_QykeZIfciTcg4_12G5L3aGiRjQ\u0026oe=6B0DBE51"
+    }
+   ]
+  },
+  {
+   "id": "mid.$gAGOMexYdseuoPN2MA2iC5hEdeuKY",
+   "timestamp": 1795490857987,
+   "time": "2026-11-24 10:27:37",
+   "senderId": "100024137181293",
+   "senderName": "Nguyễn Hưng",
+   "type": "message",
+   "stickerId": "369239263222822",
+   "replyTo": {
+    "messageId": "mid.$gAGOMexYdseuoPNaDAmiC5E4VFIT7",
+    "text": "https://drive.google.com/file/d/1nlqtO-hsfO1Yp8oV_LXoI41pz-ygf6Lg/view",
+    "senderId": "100068524573163",
+    "senderName": "Ngọc Ánh"
+   },
+   "attachments": [
+    {
+     "fbid": "369239263222822",
+     "kind": "sticker",
+     "label": "Like, thumbs up",
+     "preview": "https://scontent.fhan2-4.fna.fbcdn.net/v/t39.1997-6/39178562_1505197616293642_5411344281094848512_n.png?_nc_cat=1\u0026ccb=1-7\u0026_nc_sid=ba09c1\u0026_nc_eui2=AeEHOkNOkVuDHjuF-yq7VUAeTGXlyML-tShMZeXIwv61KPJKDTnPJG59-xaOET7b-Etl7oGm9kRHJBZCn6Tc3lb2\u0026_nc_ohc=pQAOIBMld9IQ7kNvwEnm15Y\u0026_nc_oc=Adr2mkiuTlj4YdgrlkaR3JY5nJhfGlAcwjCiIhfTV5LXca6oWLOVOMfCjvJ1LsIT_to\u0026_nc_ad=z-m\u0026_nc_cid=0\u0026_nc_zt=26\u0026_nc_ht=scontent.fhan2-4.fna\u0026_nc_gid=eUKb7h2XgF3PS9vwzVcAsQ\u0026_nc_ss=7a32e\u0026oh=00_AQSRjCuILE1yinppu9_xAkuUIrj7n8ifOp20xF4cW2ADqw\u0026oe=6B0DC2CB",
+     "url": "https://scontent.fhan2-4.fna.fbcdn.net/v/t39.1997-6/39219952_1505096246303779_1177236259362308096_n.webp?stp=cp0_dst-webp\u0026_nc_cat=1\u0026ccb=1-7\u0026_nc_sid=1176f5\u0026_nc_eui2=AeEaQc_AIQ9xu0WikaUlJ6dTIwoBq0o_RkgjCgGrSj9GSG0j2ptCJ20NLeCTUG_jVhSUpDyyqycY7m6rEGtaWJyC\u0026_nc_ohc=1kYaPOESo5MQ7kNvwExbC01\u0026_nc_oc=Ado0x8sSgv11J5nUX0Aad-iiqiEYjNdzFehn8PVpi9tqv2uooaadO3NOigy-XGTycC0\u0026_nc_ad=z-m\u0026_nc_cid=0\u0026_nc_zt=26\u0026_nc_ht=scontent.fhan2-4.fna\u0026_nc_gid=eUKb7h2XgF3PS9vwzVcAsQ\u0026_nc_ss=7a32e\u0026oh=00_AQSWBDMspYDdi6IKA4B_QykeZIfciTcg4_12G5L3aGiRjQ\u0026oe=6B0DBE51"
+    }
+   ]
+  },
+  {
+   "id": "mid.$gAGOMexYdseuoPN4rvWiC5jkSfzSZ",
+   "timestamp": 1795490898877,
+   "time": "2026-11-24 10:28:18",
+   "senderId": "100024137181293",
+   "senderName": "Nguyễn Hưng",
+   "type": "message",
+   "stickerId": "369239263222822",
+   "replyTo": {
+    "messageId": "mid.$gAGOMexYdseuoPNaXt2iC5FNFZD7c",
+    "text": "https://drive.google.com/file/d/1VMYeGFaZELe642sXFpf2RJAA0VCE49Iw/view",
+    "senderId": "100068524573163",
+    "senderName": "Ngọc Ánh"
+   },
+   "attachments": [
+    {
+     "fbid": "369239263222822",
+     "kind": "sticker",
+     "label": "Like, thumbs up",
+     "preview": "https://scontent.fhan2-4.fna.fbcdn.net/v/t39.1997-6/39178562_1505197616293642_5411344281094848512_n.png?_nc_cat=1\u0026ccb=1-7\u0026_nc_sid=ba09c1\u0026_nc_eui2=AeEHOkNOkVuDHjuF-yq7VUAeTGXlyML-tShMZeXIwv61KPJKDTnPJG59-xaOET7b-Etl7oGm9kRHJBZCn6Tc3lb2\u0026_nc_ohc=pQAOIBMld9IQ7kNvwEnm15Y\u0026_nc_oc=Adr2mkiuTlj4YdgrlkaR3JY5nJhfGlAcwjCiIhfTV5LXca6oWLOVOMfCjvJ1LsIT_to\u0026_nc_ad=z-m\u0026_nc_cid=0\u0026_nc_zt=26\u0026_nc_ht=scontent.fhan2-4.fna\u0026_nc_gid=eUKb7h2XgF3PS9vwzVcAsQ\u0026_nc_ss=7a32e\u0026oh=00_AQSRjCuILE1yinppu9_xAkuUIrj7n8ifOp20xF4cW2ADqw\u0026oe=6B0DC2CB",
+     "url": "https://scontent.fhan2-4.fna.fbcdn.net/v/t39.1997-6/39219952_1505096246303779_1177236259362308096_n.webp?stp=cp0_dst-webp\u0026_nc_cat=1\u0026ccb=1-7\u0026_nc_sid=1176f5\u0026_nc_eui2=AeEaQc_AIQ9xu0WikaUlJ6dTIwoBq0o_RkgjCgGrSj9GSG0j2ptCJ20NLeCTUG_jVhSUpDyyqycY7m6rEGtaWJyC\u0026_nc_ohc=1kYaPOESo5MQ7kNvwExbC01\u0026_nc_oc=Ado0x8sSgv11J5nUX0Aad-iiqiEYjNdzFehn8PVpi9tqv2uooaadO3NOigy-XGTycC0\u0026_nc_ad=z-m\u0026_nc_cid=0\u0026_nc_zt=26\u0026_nc_ht=scontent.fhan2-4.fna\u0026_nc_gid=eUKb7h2XgF3PS9vwzVcAsQ\u0026_nc_ss=7a32e\u0026oh=00_AQSWBDMspYDdi6IKA4B_QykeZIfciTcg4_12G5L3aGiRjQ\u0026oe=6B0DBE51"
+    }
+   ]
+  },
+  {
+   "id": "mid.$gAGOMexYdseuoPks25WiDQXrVH8ip",
+   "timestamp": 1795514822373,
+   "time": "2026-11-24 17:07:02",
+   "senderId": "100003986477940",
+   "senderName": "Ánh",
+   "type": "message",
+   "text": "https://drive.google.com/file/d/11BAwaqYJkEXpy_y_YFEA6WxMvdTP6yph/view?usp=drivesdk",
+   "attachments": [
+    {
+     "fbid": "ee.mid.$gAGOMexYdseuoPks25WiDQXrVH8ip",
+     "kind": "share",
+     "subtitle": "drive.google.com",
+     "title": "2411_hà giang.mp4",
+     "type": 7
+    }
+   ],
+   "reactions": [
+    {
+     "actorId": "100024137181293",
+     "actorName": "Nguyễn Hưng",
+     "reaction": "👍"
+    }
+   ]
+  },
+  {
+   "id": "mid.$gAGOMexYdseuoPks7lGiDQXtWq1fm",
+   "timestamp": 1795514823572,
+   "time": "2026-11-24 17:07:03",
+   "senderId": "100003986477940",
+   "senderName": "Ánh",
+   "type": "message",
+   "text": "https://drive.google.com/file/d/1pWJ0nBi0QBKf2kPDZt3mSlJQWfY39LOQ/view?usp=drivesdk",
+   "attachments": [
+    {
+     "fbid": "ee.mid.$gAGOMexYdseuoPks7lGiDQXtWq1fm",
+     "kind": "share",
+     "subtitle": "drive.google.com",
+     "title": "2411_phòng cầu nguyện.mp4",
+     "type": 7
+    }
+   ],
+   "reactions": [
+    {
+     "actorId": "100024137181293",
+     "actorName": "Nguyễn Hưng",
+     "reaction": "👍"
+    }
+   ]
+  },
+  {
+   "id": "mid.$gAGOMexYdseuoPktQW2iDQYEhMmCN",
+   "timestamp": 1795514828891,
+   "time": "2026-11-24 17:07:08",
+   "senderId": "100003986477940",
+   "senderName": "Ánh",
+   "type": "message",
+   "text": "https://drive.google.com/file/d/15OYv1SRaNkLi0joUWgt1TlQ3aCU5cErE/view?usp=drivesdk",
+   "attachments": [
+    {
+     "fbid": "ee.mid.$gAGOMexYdseuoPktQW2iDQYEhMmCN",
+     "kind": "share",
+     "subtitle": "drive.google.com",
+     "title": "2411_hoa sen đất sét.mp4",
+     "type": 7
+    }
+   ],
+   "reactions": [
+    {
+     "actorId": "100024137181293",
+     "actorName": "Nguyễn Hưng",
+     "reaction": "👍"
+    }
+   ]
+  },
+  {
+   "id": "mid.$gAGOMexYdseuoPkt9BGiDQYz04hdO",
+   "timestamp": 1795514840324,
+   "time": "2026-11-24 17:07:20",
+   "senderId": "100003986477940",
+   "senderName": "Ánh",
+   "type": "message",
+   "text": "@Nguyễn Hưng bro check giúp em với ạ",
+   "mentions": [
+    {
+     "userId": "100024137181293",
+     "name": "Nguyễn Hưng",
+     "offset": 0,
+     "length": 12
+    }
+   ]
+  },
+  {
+   "id": "mid.$gAGOMexYdseuoPk0fJGiDQfVjpEnA",
+   "timestamp": 1795514947364,
+   "time": "2026-11-24 17:09:07",
+   "senderId": "100024137181293",
+   "senderName": "Nguyễn Hưng",
+   "type": "message",
+   "stickerId": "369239263222822",
+   "replyTo": {
+    "messageId": "mid.$gAGOMexYdseuoPks25WiDQXrVH8ip",
+    "text": "https://drive.google.com/file/d/11BAwaqYJkEXpy_y_YFEA6WxMvdTP6yph/view?usp=drivesdk",
+    "senderId": "100003986477940",
+    "senderName": "Ánh"
+   },
+   "attachments": [
+    {
+     "fbid": "369239263222822",
+     "kind": "sticker",
+     "label": "Like, thumbs up",
+     "preview": "https://scontent.fhan2-4.fna.fbcdn.net/v/t39.1997-6/39178562_1505197616293642_5411344281094848512_n.png?_nc_cat=1\u0026ccb=1-7\u0026_nc_sid=ba09c1\u0026_nc_eui2=AeEHOkNOkVuDHjuF-yq7VUAeTGXlyML-tShMZeXIwv61KPJKDTnPJG59-xaOET7b-Etl7oGm9kRHJBZCn6Tc3lb2\u0026_nc_ohc=pQAOIBMld9IQ7kNvwEnm15Y\u0026_nc_oc=Adr2mkiuTlj4YdgrlkaR3JY5nJhfGlAcwjCiIhfTV5LXca6oWLOVOMfCjvJ1LsIT_to\u0026_nc_ad=z-m\u0026_nc_cid=0\u0026_nc_zt=26\u0026_nc_ht=scontent.fhan2-4.fna\u0026_nc_gid=eUKb7h2XgF3PS9vwzVcAsQ\u0026_nc_ss=7a32e\u0026oh=00_AQSRjCuILE1yinppu9_xAkuUIrj7n8ifOp20xF4cW2ADqw\u0026oe=6B0DC2CB",
+     "url": "https://scontent.fhan2-4.fna.fbcdn.net/v/t39.1997-6/39219952_1505096246303779_1177236259362308096_n.webp?stp=cp0_dst-webp\u0026_nc_cat=1\u0026ccb=1-7\u0026_nc_sid=1176f5\u0026_nc_eui2=AeEaQc_AIQ9xu0WikaUlJ6dTIwoBq0o_RkgjCgGrSj9GSG0j2ptCJ20NLeCTUG_jVhSUpDyyqycY7m6rEGtaWJyC\u0026_nc_ohc=1kYaPOESo5MQ7kNvwExbC01\u0026_nc_oc=Ado0x8sSgv11J5nUX0Aad-iiqiEYjNdzFehn8PVpi9tqv2uooaadO3NOigy-XGTycC0\u0026_nc_ad=z-m\u0026_nc_cid=0\u0026_nc_zt=26\u0026_nc_ht=scontent.fhan2-4.fna\u0026_nc_gid=eUKb7h2XgF3PS9vwzVcAsQ\u0026_nc_ss=7a32e\u0026oh=00_AQSWBDMspYDdi6IKA4B_QykeZIfciTcg4_12G5L3aGiRjQ\u0026oe=6B0DBE51"
+    }
+   ]
+  },
+  {
+   "id": "mid.$gAGOMexYdseuoPk2r9WiDQhig1OBO",
+   "timestamp": 1795514983413,
+   "time": "2026-11-24 17:09:43",
+   "senderId": "100024137181293",
+   "senderName": "Nguyễn Hưng",
+   "type": "message",
+   "stickerId": "369239263222822",
+   "replyTo": {
+    "messageId": "mid.$gAGOMexYdseuoPks7lGiDQXtWq1fm",
+    "text": "https://drive.google.com/file/d/1pWJ0nBi0QBKf2kPDZt3mSlJQWfY39LOQ/view?usp=drivesdk",
+    "senderId": "100003986477940",
+    "senderName": "Ánh"
+   },
+   "attachments": [
+    {
+     "fbid": "369239263222822",
+     "kind": "sticker",
+     "label": "Like, thumbs up",
+     "preview": "https://scontent.fhan2-4.fna.fbcdn.net/v/t39.1997-6/39178562_1505197616293642_5411344281094848512_n.png?_nc_cat=1\u0026ccb=1-7\u0026_nc_sid=ba09c1\u0026_nc_eui2=AeEHOkNOkVuDHjuF-yq7VUAeTGXlyML-tShMZeXIwv61KPJKDTnPJG59-xaOET7b-Etl7oGm9kRHJBZCn6Tc3lb2\u0026_nc_ohc=pQAOIBMld9IQ7kNvwEnm15Y\u0026_nc_oc=Adr2mkiuTlj4YdgrlkaR3JY5nJhfGlAcwjCiIhfTV5LXca6oWLOVOMfCjvJ1LsIT_to\u0026_nc_ad=z-m\u0026_nc_cid=0\u0026_nc_zt=26\u0026_nc_ht=scontent.fhan2-4.fna\u0026_nc_gid=eUKb7h2XgF3PS9vwzVcAsQ\u0026_nc_ss=7a32e\u0026oh=00_AQSRjCuILE1yinppu9_xAkuUIrj7n8ifOp20xF4cW2ADqw\u0026oe=6B0DC2CB",
+     "url": "https://scontent.fhan2-4.fna.fbcdn.net/v/t39.1997-6/39219952_1505096246303779_1177236259362308096_n.webp?stp=cp0_dst-webp\u0026_nc_cat=1\u0026ccb=1-7\u0026_nc_sid=1176f5\u0026_nc_eui2=AeEaQc_AIQ9xu0WikaUlJ6dTIwoBq0o_RkgjCgGrSj9GSG0j2ptCJ20NLeCTUG_jVhSUpDyyqycY7m6rEGtaWJyC\u0026_nc_ohc=1kYaPOESo5MQ7kNvwExbC01\u0026_nc_oc=Ado0x8sSgv11J5nUX0Aad-iiqiEYjNdzFehn8PVpi9tqv2uooaadO3NOigy-XGTycC0\u0026_nc_ad=z-m\u0026_nc_cid=0\u0026_nc_zt=26\u0026_nc_ht=scontent.fhan2-4.fna\u0026_nc_gid=eUKb7h2XgF3PS9vwzVcAsQ\u0026_nc_ss=7a32e\u0026oh=00_AQSWBDMspYDdi6IKA4B_QykeZIfciTcg4_12G5L3aGiRjQ\u0026oe=6B0DBE51"
+    }
+   ]
+  },
+  {
+   "id": "mid.$gAGOMexYdseuoPk40LGiDQjq-u5VJ",
+   "timestamp": 1795515018284,
+   "time": "2026-11-24 17:10:18",
+   "senderId": "100024137181293",
+   "senderName": "Nguyễn Hưng",
+   "type": "message",
+   "stickerId": "369239263222822",
+   "replyTo": {
+    "messageId": "mid.$gAGOMexYdseuoPktQW2iDQYEhMmCN",
+    "text": "https://drive.google.com/file/d/15OYv1SRaNkLi0joUWgt1TlQ3aCU5cErE/view?usp=drivesdk",
+    "senderId": "100003986477940",
+    "senderName": "Ánh"
+   },
+   "attachments": [
+    {
+     "fbid": "369239263222822",
+     "kind": "sticker",
+     "label": "Like, thumbs up",
+     "preview": "https://scontent.fhan2-4.fna.fbcdn.net/v/t39.1997-6/39178562_1505197616293642_5411344281094848512_n.png?_nc_cat=1\u0026ccb=1-7\u0026_nc_sid=ba09c1\u0026_nc_eui2=AeEHOkNOkVuDHjuF-yq7VUAeTGXlyML-tShMZeXIwv61KPJKDTnPJG59-xaOET7b-Etl7oGm9kRHJBZCn6Tc3lb2\u0026_nc_ohc=pQAOIBMld9IQ7kNvwEnm15Y\u0026_nc_oc=Adr2mkiuTlj4YdgrlkaR3JY5nJhfGlAcwjCiIhfTV5LXca6oWLOVOMfCjvJ1LsIT_to\u0026_nc_ad=z-m\u0026_nc_cid=0\u0026_nc_zt=26\u0026_nc_ht=scontent.fhan2-4.fna\u0026_nc_gid=eUKb7h2XgF3PS9vwzVcAsQ\u0026_nc_ss=7a32e\u0026oh=00_AQSRjCuILE1yinppu9_xAkuUIrj7n8ifOp20xF4cW2ADqw\u0026oe=6B0DC2CB",
+     "url": "https://scontent.fhan2-4.fna.fbcdn.net/v/t39.1997-6/39219952_1505096246303779_1177236259362308096_n.webp?stp=cp0_dst-webp\u0026_nc_cat=1\u0026ccb=1-7\u0026_nc_sid=1176f5\u0026_nc_eui2=AeEaQc_AIQ9xu0WikaUlJ6dTIwoBq0o_RkgjCgGrSj9GSG0j2ptCJ20NLeCTUG_jVhSUpDyyqycY7m6rEGtaWJyC\u0026_nc_ohc=1kYaPOESo5MQ7kNvwExbC01\u0026_nc_oc=Ado0x8sSgv11J5nUX0Aad-iiqiEYjNdzFehn8PVpi9tqv2uooaadO3NOigy-XGTycC0\u0026_nc_ad=z-m\u0026_nc_cid=0\u0026_nc_zt=26\u0026_nc_ht=scontent.fhan2-4.fna\u0026_nc_gid=eUKb7h2XgF3PS9vwzVcAsQ\u0026_nc_ss=7a32e\u0026oh=00_AQSWBDMspYDdi6IKA4B_QykeZIfciTcg4_12G5L3aGiRjQ\u0026oe=6B0DBE51"
+    }
+   ]
+  },
+  {
+   "id": "mid.$gAGOMexYdseuoQtbhXGiEZGXoGRey",
+   "timestamp": 1795591084380,
+   "time": "2026-11-25 14:18:04",
+   "senderId": "100072547801080",
+   "senderName": "Nguyễn Hoàng Ân",
+   "type": "message",
+   "text": "https://drive.google.com/file/d/1aH0ogOR6hMviALj8UmZKmrNq2mx2SPko/view?usp=sharing",
+   "attachments": [
+    {
+     "fbid": "ee.mid.$gAGOMexYdseuoQtbhXGiEZGXoGRey",
+     "kind": "share",
+     "subtitle": "drive.google.com",
+     "title": "2511_Đánh cầu lông.mp4",
+     "type": 7
+    }
+   ],
+   "reactions": [
+    {
+     "actorId": "100024137181293",
+     "actorName": "Nguyễn Hưng",
+     "reaction": "👍"
+    }
+   ]
+  },
+  {
+   "id": "mid.$gAGOMexYdseuoQtbot2iEZGfFJgcg",
+   "timestamp": 1795591086263,
+   "time": "2026-11-25 14:18:06",
+   "senderId": "100072547801080",
+   "senderName": "Nguyễn Hoàng Ân",
+   "type": "message",
+   "text": "https://drive.google.com/file/d/1N1nuwFjEbL7VspuYVgs1INzW4EprzeTD/view?usp=sharing",
+   "attachments": [
+    {
+     "fbid": "ee.mid.$gAGOMexYdseuoQtbot2iEZGfFJgcg",
+     "kind": "share",
+     "subtitle": "drive.google.com",
+     "title": "2511_Ca đoàn Mai Khôi.mp4",
+     "type": 7
+    }
+   ],
+   "reactions": [
+    {
+     "actorId": "100024137181293",
+     "actorName": "Nguyễn Hưng",
+     "reaction": "👍"
+    }
+   ]
+  },
+  {
+   "id": "mid.$gAGOMexYdseuoQtcCwGiEZG5NHWv9",
+   "timestamp": 1795591092928,
+   "time": "2026-11-25 14:18:12",
+   "senderId": "100072547801080",
+   "senderName": "Nguyễn Hoàng Ân",
+   "type": "message",
+   "text": "https://drive.google.com/file/d/1CVjoX8qOy91Aag9UsEgknX-d-qqy3tMu/view?usp=sharing",
+   "attachments": [
+    {
+     "fbid": "ee.mid.$gAGOMexYdseuoQtcCwGiEZG5NHWv9",
+     "kind": "share",
+     "subtitle": "drive.google.com",
+     "title": "2511_Hoa bông phấn.mp4",
+     "type": 7
+    }
+   ],
+   "reactions": [
+    {
+     "actorId": "100024137181293",
+     "actorName": "Nguyễn Hưng",
+     "reaction": "👍"
+    }
+   ]
+  },
+  {
+   "id": "mid.$gAGOMexYdseuoQtcbRGiEZHR230i9",
+   "timestamp": 1795591099204,
+   "time": "2026-11-25 14:18:19",
+   "senderId": "100072547801080",
+   "senderName": "Nguyễn Hoàng Ân",
+   "type": "message",
+   "text": "https://drive.google.com/file/d/1PnpXFz5wdbzKPvs0pxPitmaym7AQWEgu/view?usp=sharing",
+   "attachments": [
+    {
+     "fbid": "ee.mid.$gAGOMexYdseuoQtcbRGiEZHR230i9",
+     "kind": "share",
+     "subtitle": "drive.google.com",
+     "title": "2511_Bảng hiệu người Hoa.mp4",
+     "type": 7
+    }
+   ],
+   "reactions": [
+    {
+     "actorId": "100024137181293",
+     "actorName": "Nguyễn Hưng",
+     "reaction": "👍"
+    }
+   ]
+  },
+  {
+   "id": "mid.$gAGOMexYdseuoQtdzCWiEZIr0AvKW",
+   "timestamp": 1795591121673,
+   "time": "2026-11-25 14:18:41",
+   "senderId": "100072547801080",
+   "senderName": "Nguyễn Hoàng Ân",
+   "type": "message",
+   "text": "Anh @Nguyễn Hưng ơi, check giúp em 4 video này ạ",
+   "mentions": [
+    {
+     "userId": "100024137181293",
+     "name": "Nguyễn Hưng",
+     "offset": 4,
+     "length": 12
+    }
+   ]
+  },
+  {
+   "id": "mid.$gAGOMexYdseuoQuBGWmiEZr85ifRJ",
+   "timestamp": 1795591700058,
+   "time": "2026-11-25 14:28:20",
+   "senderId": "100024137181293",
+   "senderName": "Nguyễn Hưng",
+   "type": "message",
+   "text": "oke e nhé",
+   "replyTo": {
+    "messageId": "mid.$gAGOMexYdseuoQtdzCWiEZIr0AvKW",
+    "text": "Anh @Nguyễn Hưng ơi, check giúp em 4 video này ạ",
+    "senderId": "100072547801080",
+    "senderName": "Nguyễn Hoàng Ân"
+   },
+   "reactions": [
+    {
+     "actorId": "100072547801080",
+     "actorName": "Nguyễn Hoàng Ân",
+     "reaction": "❤"
+    }
+   ]
+  },
+  {
+   "id": "mid.$gAGOMexYdseuoQ-KYXGiEp1SyS2kH",
+   "timestamp": 1795608629340,
+   "time": "2026-11-25 19:10:29",
+   "senderId": "100068524573163",
+   "senderName": "Ngọc Ánh",
+   "type": "message",
+   "text": "https://drive.google.com/file/d/1eXH_qU3eQPRQAfB8MVgLDY9p2XY2nNcu/view",
+   "attachments": [
+    {
+     "fbid": "ee.mid.$gAGOMexYdseuoQ-KYXGiEp1SyS2kH",
+     "kind": "share",
+     "subtitle": "drive.google.com",
+     "title": "2511_sóng ở đáy sông.mp4",
+     "type": 7
+    }
+   ],
+   "reactions": [
+    {
+     "actorId": "100024137181293",
+     "actorName": "Nguyễn Hưng",
+     "reaction": "👍"
+    }
+   ]
+  },
+  {
+   "id": "mid.$gAGOMexYdseuoQ-K89GiEp15gsI0h",
+   "timestamp": 1795608638708,
+   "time": "2026-11-25 19:10:38",
+   "senderId": "100068524573163",
+   "senderName": "Ngọc Ánh",
+   "type": "message",
+   "text": "anh @Nguyễn Hưng check giúp em vs ạ",
+   "mentions": [
+    {
+     "userId": "100024137181293",
+     "name": "Nguyễn Hưng",
+     "offset": 4,
+     "length": 12
+    }
+   ]
+  },
+  {
+   "id": "mid.$gAGOMexYdseuoQ_Mcw2iEq3THxTIW",
+   "timestamp": 1795609711811,
+   "time": "2026-11-25 19:28:31",
+   "senderId": "100024137181293",
+   "senderName": "Nguyễn Hưng",
+   "type": "message",
+   "stickerId": "369239263222822",
+   "replyTo": {
+    "messageId": "mid.$gAGOMexYdseuoQ-KYXGiEp1SyS2kH",
+    "text": "https://drive.google.com/file/d/1eXH_qU3eQPRQAfB8MVgLDY9p2XY2nNcu/view",
+    "senderId": "100068524573163",
+    "senderName": "Ngọc Ánh"
+   },
+   "attachments": [
+    {
+     "fbid": "369239263222822",
+     "kind": "sticker",
+     "label": "Like, thumbs up",
+     "preview": "https://scontent.fhan2-4.fna.fbcdn.net/v/t39.1997-6/39178562_1505197616293642_5411344281094848512_n.png?_nc_cat=1\u0026ccb=1-7\u0026_nc_sid=ba09c1\u0026_nc_eui2=AeEHOkNOkVuDHjuF-yq7VUAeTGXlyML-tShMZeXIwv61KPJKDTnPJG59-xaOET7b-Etl7oGm9kRHJBZCn6Tc3lb2\u0026_nc_ohc=pQAOIBMld9IQ7kNvwEnm15Y\u0026_nc_oc=Adr2mkiuTlj4YdgrlkaR3JY5nJhfGlAcwjCiIhfTV5LXca6oWLOVOMfCjvJ1LsIT_to\u0026_nc_ad=z-m\u0026_nc_cid=0\u0026_nc_zt=26\u0026_nc_ht=scontent.fhan2-4.fna\u0026_nc_gid=IsxP7dxRHMruIP2xgD6uzw\u0026_nc_ss=7a32e\u0026oh=00_AQRpynb1jjuL9M6MnQxLo55xE4WTXWdSrluNhpTPl8wj-Q\u0026oe=6B0DC2CB",
+     "url": "https://scontent.fhan2-4.fna.fbcdn.net/v/t39.1997-6/39219952_1505096246303779_1177236259362308096_n.webp?stp=cp0_dst-webp\u0026_nc_cat=1\u0026ccb=1-7\u0026_nc_sid=1176f5\u0026_nc_eui2=AeEaQc_AIQ9xu0WikaUlJ6dTIwoBq0o_RkgjCgGrSj9GSG0j2ptCJ20NLeCTUG_jVhSUpDyyqycY7m6rEGtaWJyC\u0026_nc_ohc=1kYaPOESo5MQ7kNvwExbC01\u0026_nc_oc=Ado0x8sSgv11J5nUX0Aad-iiqiEYjNdzFehn8PVpi9tqv2uooaadO3NOigy-XGTycC0\u0026_nc_ad=z-m\u0026_nc_cid=0\u0026_nc_zt=26\u0026_nc_ht=scontent.fhan2-4.fna\u0026_nc_gid=IsxP7dxRHMruIP2xgD6uzw\u0026_nc_ss=7a32e\u0026oh=00_AQRu5kgMPevP2Ll1xjJhxSxkgbodECPihiOImzamaHw6cQ\u0026oe=6B0DBE51"
+    }
+   ]
+  },
+  {
+   "id": "mid.$gAGOMexYdseuoQ_mccGiErRWszn4g",
+   "timestamp": 1795610137712,
+   "time": "2026-11-25 19:35:37",
+   "senderId": "100068524573163",
+   "senderName": "Ngọc Ánh",
+   "type": "message",
+   "text": "https://drive.google.com/file/d/1IIhGlP1C2rIv28hSO0wvQpo9jPQahc-t/view",
+   "attachments": [
+    {
+     "fbid": "ee.mid.$gAGOMexYdseuoQ_mccGiErRWszn4g",
+     "kind": "share",
+     "subtitle": "drive.google.com",
+     "title": "2511_ông thằn lửa.mp4",
+     "type": 7
+    }
+   ]
+  },
+  {
+   "id": "mid.$gAGOMexYdseuoQ_m31GiErR0ZADmk",
+   "timestamp": 1795610144724,
+   "time": "2026-11-25 19:35:44",
+   "senderId": "100068524573163",
+   "senderName": "Ngọc Ánh",
+   "type": "message",
+   "text": "đây nữa ạ anh @Nguyễn Hưng ơi",
+   "mentions": [
+    {
+     "userId": "100024137181293",
+     "name": "Nguyễn Hưng",
+     "offset": 14,
+     "length": 12
+    }
+   ]
+  },
+  {
+   "id": "mid.$gAGOMexYdseuoRF6J7WiExlAbl9zo",
+   "timestamp": 1795616752109,
+   "time": "2026-11-25 21:25:52",
+   "senderId": "100024137181293",
+   "senderName": "Nguyễn Hưng",
+   "type": "message",
+   "text": "Có đoạn đưa tay vào lửa 0:30 bỏ cho a nhé",
+   "replyTo": {
+    "messageId": "mid.$gAGOMexYdseuoQ_mccGiErRWszn4g",
+    "text": "https://drive.google.com/file/d/1IIhGlP1C2rIv28hSO0wvQpo9jPQahc-t/view",
+    "senderId": "100068524573163",
+    "senderName": "Ngọc Ánh"
+   },
+   "reactions": [
+    {
+     "actorId": "100068524573163",
+     "actorName": "Ngọc Ánh",
+     "reaction": "❤"
+    }
+   ]
+  },
+  {
+   "id": "mid.$gAGOMexYdseuoRF7MOGiExmC9sM2-",
+   "timestamp": 1795616769080,
+   "time": "2026-11-25 21:26:09",
+   "senderId": "100024137181293",
+   "senderName": "Nguyễn Hưng",
+   "type": "message",
+   "text": "Với cho a cái báo xác minh cháy kia là do khí gas nhe"
+  },
+  {
+   "id": "mid.$gAGOMexYdseuoRybqSWiFeGe4aPo9",
+   "timestamp": 1795663438409,
+   "time": "2026-11-26 10:23:58",
+   "senderId": "100068524573163",
+   "senderName": "Ngọc Ánh",
+   "type": "message",
+   "text": "https://vnexpress.net/no-lon-o-ha-noi-hai-nguoi-chet-5148300-tong-thuat.html",
+   "replyTo": {
+    "messageId": "mid.$gAGOMexYdseuoRF7MOGiExmC9sM2-",
+    "text": "Với cho a cái báo xác minh cháy kia là do khí gas nhe",
+    "senderId": "100024137181293",
+    "senderName": "Nguyễn Hưng"
+   },
+   "attachments": [
+    {
+     "fbid": "ee.mid.$gAGOMexYdseuoRybqSWiFeGe4aPo9",
+     "kind": "share",
+     "preview": "https://external.fhan2-4.fna.fbcdn.net/emg1/v/t13/8931095266108119030?_nc_oc=AdqDl45hLQt3I-XOtGOAYcRu2v_phaadzXH922chYHBSHs6_LX66YxLf8dHdQo09UHE\u0026url=https%3A%2F%2Fi2-vnexpress.vnecdn.net%2F2026%2F11%2F24%2Fquan11-1795492127-7795-1795492131.jpg%3Fw%3D1200%26h%3D675%26q%3D100%26dpr%3D1%26fit%3Dcrop%26s%3DSN9MoWMlWZv3ft6T7FONpw\u0026fb_obo=1\u0026utld=vnecdn.net\u0026_nc_sid=c24604\u0026_nc_ht=external.fhan2-4.fna.fbcdn.net\u0026stp=c0.5000x0.5000f_dst-emg0_p480x251_q75_tt6\u0026ccb=18-1\u0026_nc_gid=IsxP7dxRHMruIP2xgD6uzw\u0026_nc_ad=z-m\u0026_nc_cid=0\u0026_nc_zt=3\u0026_nc_eui2=AeHlc8w0lyKJzy1NvAEmDOa2iUD2_oH1AZmJQPb-gfUBmUO2IQmsXAxhD40Z_Czt4Msa2QjWha6e9iFnJ-qI6gHh\u0026_nc_enc=Um3lPOcVOo4CffIx6qQLoddE3yRM7PdLcw7Xa22k4ZLmo7Ke1t32FrjIhpgdBgYasKiRs8gZrIl6x1Be\u0026oh=06_Q3_FAQ4EhLrwWJdFu-5pHeYTEhe9CEMTZYz_K50JViL3Omww\u0026oe=6B09B32A",
+     "subtitle": "vnexpress.net",
+     "title": "Nổ khí gas ở Hà Nội, 6 người chết",
+     "type": 7
+    },
+    {
+     "fbid": "ee.mid.$gAGOMexYdseuoRybqSWiFeGe4aPo9",
+     "kind": "item",
+     "preview": "https://external.fhan2-4.fna.fbcdn.net/emg1/v/t13/8931095266108119030?_nc_oc=AdqDl45hLQt3I-XOtGOAYcRu2v_phaadzXH922chYHBSHs6_LX66YxLf8dHdQo09UHE\u0026url=https%3A%2F%2Fi2-vnexpress.vnecdn.net%2F2026%2F11%2F24%2Fquan11-1795492127-7795-1795492131.jpg%3Fw%3D1200%26h%3D675%26q%3D100%26dpr%3D1%26fit%3Dcrop%26s%3DSN9MoWMlWZv3ft6T7FONpw\u0026fb_obo=1\u0026utld=vnecdn.net\u0026_nc_sid=c24604\u0026_nc_ht=external.fhan2-4.fna.fbcdn.net\u0026stp=c0.5000x0.5000f_dst-emg0_p480x251_q75_tt6\u0026ccb=18-1\u0026_nc_gid=IsxP7dxRHMruIP2xgD6uzw\u0026_nc_ad=z-m\u0026_nc_cid=0\u0026_nc_zt=3\u0026_nc_eui2=AeHlc8w0lyKJzy1NvAEmDOa2iUD2_oH1AZmJQPb-gfUBmUO2IQmsXAxhD40Z_Czt4Msa2QjWha6e9iFnJ-qI6gHh\u0026_nc_enc=UtX9yd2ovXlC1NV0LMZs9JGdOTil528VBCVorh3cXQfpDTHHU31jJDHzkYJeYCbJdwDIPdgbTTHVCdVK\u0026oh=06_Q3_FAZ513-azQRGzDl0AtZ7jKEs55jKuw7TEfcxM9eLV6yHb\u0026oe=6B09B32A",
+     "title": "Nổ khí gas ở Hà Nội, 6 người chết"
+    }
+   ],
+   "reactions": [
+    {
+     "actorId": "100024137181293",
+     "actorName": "Nguyễn Hưng",
+     "reaction": "❤"
+    }
+   ]
+  },
+  {
+   "id": "mid.$gAGOMexYdseuoRybuqmiFeGq8O8PC",
+   "timestamp": 1795663439530,
+   "time": "2026-11-26 10:23:59",
+   "senderId": "100068524573163",
+   "senderName": "Ngọc Ánh",
+   "type": "message",
+   "text": "dạ đây ạ"
+  },
+  {
+   "id": "mid.$gAGOMexYdseuoRycN7WiFeHKIAGkb",
+   "timestamp": 1795663447533,
+   "time": "2026-11-26 10:24:07",
+   "senderId": "100068524573163",
+   "senderName": "Ngọc Ánh",
+   "type": "message",
+   "text": "đoạn ở 0:30 để e fix ạ"
+  },
+  {
+   "id": "mid.$gAGOMexYdseuoRyygnmiFedakaB-z",
+   "timestamp": 1795663812766,
+   "time": "2026-11-26 10:30:12",
+   "senderId": "100068524573163",
+   "senderName": "Ngọc Ánh",
+   "type": "message",
+   "text": "https://drive.google.com/file/d/12zpJPVEmf9dq-RlGStM-C9BKSeirmKKG/view",
+   "attachments": [
+    {
+     "fbid": "ee.mid.$gAGOMexYdseuoRyygnmiFedakaB-z",
+     "kind": "share",
+     "subtitle": "drive.google.com",
+     "title": "2511_giò trứng NB.mp4",
+     "type": 7
+    }
+   ],
+   "reactions": [
+    {
+     "actorId": "100024137181293",
+     "actorName": "Nguyễn Hưng",
+     "reaction": "👍"
+    }
+   ]
+  },
+  {
+   "id": "mid.$gAGOMexYdseuoRyyrl2iFedl1hcJK",
+   "timestamp": 1795663815575,
+   "time": "2026-11-26 10:30:15",
+   "senderId": "100068524573163",
+   "senderName": "Ngọc Ánh",
+   "type": "message",
+   "text": "https://drive.google.com/file/d/1PxPIg77b5KhRJaV-QB6L0L60XFE_rqD1/view",
+   "attachments": [
+    {
+     "fbid": "ee.mid.$gAGOMexYdseuoRyyrl2iFedl1hcJK",
+     "kind": "share",
+     "subtitle": "drive.google.com",
+     "title": "2511_chụp ảnh cho bn gái.mp4",
+     "type": 7
+    }
+   ],
+   "reactions": [
+    {
+     "actorId": "100024137181293",
+     "actorName": "Nguyễn Hưng",
+     "reaction": "👍"
+    }
+   ]
+  },
+  {
+   "id": "mid.$gAGOMexYdseuoRyy1LWiFedvkHfj9",
+   "timestamp": 1795663818029,
+   "time": "2026-11-26 10:30:18",
+   "senderId": "100068524573163",
+   "senderName": "Ngọc Ánh",
+   "type": "message",
+   "text": "https://drive.google.com/file/d/1SSVys-XHFqsc_afZqyN4pitGYvofqbdm/view",
+   "attachments": [
+    {
+     "fbid": "ee.mid.$gAGOMexYdseuoRyy1LWiFedvkHfj9",
+     "kind": "share",
+     "subtitle": "drive.google.com",
+     "title": "2511_cột cờ lũng cú.mp4",
+     "type": 7
+    }
+   ],
+   "reactions": [
+    {
+     "actorId": "100024137181293",
+     "actorName": "Nguyễn Hưng",
+     "reaction": "👍"
+    }
+   ]
+  },
+  {
+   "id": "mid.$gAGOMexYdseuoRyzXzmiFeeUDX8eR",
+   "timestamp": 1795663826894,
+   "time": "2026-11-26 10:30:26",
+   "senderId": "100068524573163",
+   "senderName": "Ngọc Ánh",
+   "type": "message",
+   "text": "anh @Nguyễn Hưng check giúp em 3 bài này nhé ạ",
+   "mentions": [
+    {
+     "userId": "100024137181293",
+     "name": "Nguyễn Hưng",
+     "offset": 4,
+     "length": 12
+    }
+   ]
+  },
+  {
+   "id": "mid.$gAGOMexYdseuoRzHw92iFeynywUzn",
+   "timestamp": 1795664161015,
+   "time": "2026-11-26 10:36:01",
+   "senderId": "100024137181293",
+   "senderName": "Nguyễn Hưng",
+   "type": "message",
+   "text": "oki nhe",
+   "replyTo": {
+    "messageId": "mid.$gAGOMexYdseuoRyzXzmiFeeUDX8eR",
+    "text": "anh @Nguyễn Hưng check giúp em 3 bài này nhé ạ",
+    "senderId": "100068524573163",
+    "senderName": "Ngọc Ánh"
+   },
+   "reactions": [
+    {
+     "actorId": "100068524573163",
+     "actorName": "Ngọc Ánh",
+     "reaction": "❤"
+    }
+   ]
+  },
+  {
+   "id": "mid.$gAGOMexYdseuoR1H0z2iFgyu62DMz",
+   "timestamp": 1795666259151,
+   "time": "2026-11-26 11:10:59",
+   "senderId": "100068524573163",
+   "senderName": "Ngọc Ánh",
+   "type": "message",
+   "text": "https://drive.google.com/file/d/1IIhGlP1C2rIv28hSO0wvQpo9jPQahc-t/view",
+   "attachments": [
+    {
+     "fbid": "ee.mid.$gAGOMexYdseuoR1H0z2iFgyu62DMz",
+     "kind": "share",
+     "subtitle": "drive.google.com",
+     "title": "2511_ông thằn lửa.mp4",
+     "type": 7
+    }
+   ],
+   "reactions": [
+    {
+     "actorId": "100024137181293",
+     "actorName": "Nguyễn Hưng",
+     "reaction": "👍"
+    }
+   ]
+  },
+  {
+   "id": "mid.$gAGOMexYdseuoR1IMnGiFgzJC9fBJ",
+   "timestamp": 1795666265244,
+   "time": "2026-11-26 11:11:05",
+   "senderId": "100068524573163",
+   "senderName": "Ngọc Ánh",
+   "type": "message",
+   "text": "anh @Nguyễn Hưng check lại giúp e vs ạ",
+   "mentions": [
+    {
+     "userId": "100024137181293",
+     "name": "Nguyễn Hưng",
+     "offset": 4,
+     "length": 12
+    }
+   ]
+  },
+  {
+   "id": "mid.$gAGOMexYdseuoR1dscGiFhIkMdfdI",
+   "timestamp": 1795666617456,
+   "time": "2026-11-26 11:16:57",
+   "senderId": "100024137181293",
+   "senderName": "Nguyễn Hưng",
+   "type": "message",
+   "stickerId": "369239263222822",
+   "replyTo": {
+    "messageId": "mid.$gAGOMexYdseuoR1H0z2iFgyu62DMz",
+    "text": "https://drive.google.com/file/d/1IIhGlP1C2rIv28hSO0wvQpo9jPQahc-t/view",
+    "senderId": "100068524573163",
+    "senderName": "Ngọc Ánh"
+   },
+   "attachments": [
+    {
+     "fbid": "369239263222822",
+     "kind": "sticker",
+     "label": "Like, thumbs up",
+     "preview": "https://scontent.fhan2-4.fna.fbcdn.net/v/t39.1997-6/39178562_1505197616293642_5411344281094848512_n.png?_nc_cat=1\u0026ccb=1-7\u0026_nc_sid=ba09c1\u0026_nc_eui2=AeEHOkNOkVuDHjuF-yq7VUAeTGXlyML-tShMZeXIwv61KPJKDTnPJG59-xaOET7b-Etl7oGm9kRHJBZCn6Tc3lb2\u0026_nc_ohc=pQAOIBMld9IQ7kNvwEnm15Y\u0026_nc_oc=Adr2mkiuTlj4YdgrlkaR3JY5nJhfGlAcwjCiIhfTV5LXca6oWLOVOMfCjvJ1LsIT_to\u0026_nc_ad=z-m\u0026_nc_cid=0\u0026_nc_zt=26\u0026_nc_ht=scontent.fhan2-4.fna\u0026_nc_gid=IsxP7dxRHMruIP2xgD6uzw\u0026_nc_ss=7a32e\u0026oh=00_AQRpynb1jjuL9M6MnQxLo55xE4WTXWdSrluNhpTPl8wj-Q\u0026oe=6B0DC2CB",
+     "url": "https://scontent.fhan2-4.fna.fbcdn.net/v/t39.1997-6/39219952_1505096246303779_1177236259362308096_n.webp?stp=cp0_dst-webp\u0026_nc_cat=1\u0026ccb=1-7\u0026_nc_sid=1176f5\u0026_nc_eui2=AeEaQc_AIQ9xu0WikaUlJ6dTIwoBq0o_RkgjCgGrSj9GSG0j2ptCJ20NLeCTUG_jVhSUpDyyqycY7m6rEGtaWJyC\u0026_nc_ohc=1kYaPOESo5MQ7kNvwExbC01\u0026_nc_oc=Ado0x8sSgv11J5nUX0Aad-iiqiEYjNdzFehn8PVpi9tqv2uooaadO3NOigy-XGTycC0\u0026_nc_ad=z-m\u0026_nc_cid=0\u0026_nc_zt=26\u0026_nc_ht=scontent.fhan2-4.fna\u0026_nc_gid=IsxP7dxRHMruIP2xgD6uzw\u0026_nc_ss=7a32e\u0026oh=00_AQRu5kgMPevP2Ll1xjJhxSxkgbodECPihiOImzamaHw6cQ\u0026oe=6B0DBE51"
+    }
+   ]
+  },
+  {
+   "id": "mid.$gAGOMexYdseuoR237TWiFii1kf9N4",
+   "timestamp": 1795668095821,
+   "time": "2026-11-26 11:41:35",
+   "senderId": "100068524573163",
+   "senderName": "Ngọc Ánh",
+   "type": "message",
+   "text": "https://drive.google.com/file/d/1C1wvW2gUMLCzlyWWWhmAggiLt4gqjA0C/view",
+   "attachments": [
+    {
+     "fbid": "ee.mid.$gAGOMexYdseuoR237TWiFii1kf9N4",
+     "kind": "share",
+     "subtitle": "drive.google.com",
+     "title": "2611_NSUT Kim Cúc.mp4",
+     "type": 7
+    }
+   ],
+   "reactions": [
+    {
+     "actorId": "100024137181293",
+     "actorName": "Nguyễn Hưng",
+     "reaction": "👍"
+    }
+   ]
+  },
+  {
+   "id": "mid.$gAGOMexYdseuoR24HRWiFijDv8FWG",
+   "timestamp": 1795668098885,
+   "time": "2026-11-26 11:41:38",
+   "senderId": "100068524573163",
+   "senderName": "Ngọc Ánh",
+   "type": "message",
+   "text": "anh @Nguyễn Hưng ơi",
+   "mentions": [
+    {
+     "userId": "100024137181293",
+     "name": "Nguyễn Hưng",
+     "offset": 4,
+     "length": 12
+    }
+   ]
+  },
+  {
+   "id": "mid.$gAGOMexYdseuoR24bomiFijX_25nP",
+   "timestamp": 1795668104098,
+   "time": "2026-11-26 11:41:44",
+   "senderId": "100068524573163",
+   "senderName": "Ngọc Ánh",
+   "type": "message",
+   "text": "a check giúp e tin này vs ạ"
+  },
+  {
+   "id": "mid.$gAGOMexYdseuoR3EPrGiFivGGlW_h",
+   "timestamp": 1795668297644,
+   "time": "2026-11-26 11:44:57",
+   "senderId": "100024137181293",
+   "senderName": "Nguyễn Hưng",
+   "type": "message",
+   "stickerId": "369239263222822",
+   "replyTo": {
+    "messageId": "mid.$gAGOMexYdseuoR237TWiFii1kf9N4",
+    "text": "https://drive.google.com/file/d/1C1wvW2gUMLCzlyWWWhmAggiLt4gqjA0C/view",
+    "senderId": "100068524573163",
+    "senderName": "Ngọc Ánh"
+   },
+   "attachments": [
+    {
+     "fbid": "369239263222822",
+     "kind": "sticker",
+     "label": "Like, thumbs up",
+     "preview": "https://scontent.fhan2-4.fna.fbcdn.net/v/t39.1997-6/39178562_1505197616293642_5411344281094848512_n.png?_nc_cat=1\u0026ccb=1-7\u0026_nc_sid=ba09c1\u0026_nc_eui2=AeEHOkNOkVuDHjuF-yq7VUAeTGXlyML-tShMZeXIwv61KPJKDTnPJG59-xaOET7b-Etl7oGm9kRHJBZCn6Tc3lb2\u0026_nc_ohc=pQAOIBMld9IQ7kNvwEnm15Y\u0026_nc_oc=Adr2mkiuTlj4YdgrlkaR3JY5nJhfGlAcwjCiIhfTV5LXca6oWLOVOMfCjvJ1LsIT_to\u0026_nc_ad=z-m\u0026_nc_cid=0\u0026_nc_zt=26\u0026_nc_ht=scontent.fhan2-4.fna\u0026_nc_gid=IsxP7dxRHMruIP2xgD6uzw\u0026_nc_ss=7a32e\u0026oh=00_AQRpynb1jjuL9M6MnQxLo55xE4WTXWdSrluNhpTPl8wj-Q\u0026oe=6B0DC2CB",
+     "url": "https://scontent.fhan2-4.fna.fbcdn.net/v/t39.1997-6/39219952_1505096246303779_1177236259362308096_n.webp?stp=cp0_dst-webp\u0026_nc_cat=1\u0026ccb=1-7\u0026_nc_sid=1176f5\u0026_nc_eui2=AeEaQc_AIQ9xu0WikaUlJ6dTIwoBq0o_RkgjCgGrSj9GSG0j2ptCJ20NLeCTUG_jVhSUpDyyqycY7m6rEGtaWJyC\u0026_nc_ohc=1kYaPOESo5MQ7kNvwExbC01\u0026_nc_oc=Ado0x8sSgv11J5nUX0Aad-iiqiEYjNdzFehn8PVpi9tqv2uooaadO3NOigy-XGTycC0\u0026_nc_ad=z-m\u0026_nc_cid=0\u0026_nc_zt=26\u0026_nc_ht=scontent.fhan2-4.fna\u0026_nc_gid=IsxP7dxRHMruIP2xgD6uzw\u0026_nc_ss=7a32e\u0026oh=00_AQRu5kgMPevP2Ll1xjJhxSxkgbodECPihiOImzamaHw6cQ\u0026oe=6B0DBE51"
+    }
+   ]
+  }
+ ]
+}

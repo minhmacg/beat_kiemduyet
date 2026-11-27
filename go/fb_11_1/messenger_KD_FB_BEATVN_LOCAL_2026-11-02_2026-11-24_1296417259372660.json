@@ -1,0 +1,883 @@
+{
+ "threadId": "1296417259372660",
+ "threadName": "KD FB BEATVN LOCAL",
+ "exportedAt": "2026-11-26T07:25:09Z",
+ "since": "2026-11-01 00:00:00",
+ "reachedBeginning": false,
+ "stopReason": "done-date",
+ "historyLoadedBackTo": "2026-10-09 14:06:38",
+ "messageCount": 67,
+ "participants": [
+  {
+   "id": "100003160701763",
+   "name": "Tuấn Dũng"
+  },
+  {
+   "id": "100003921541590",
+   "name": "Minh Vũ"
+  },
+  {
+   "id": "100005111827065",
+   "name": "Anh Bảo",
+   "nickname": "Bảo Bối"
+  },
+  {
+   "id": "100007674905827",
+   "name": "Minh"
+  },
+  {
+   "id": "100010090271153",
+   "name": "Huyền My",
+   "nickname": "Khu công nghiệp Haha"
+  },
+  {
+   "id": "100014377695866",
+   "name": "Dương Nguyễn"
+  },
+  {
+   "id": "100024137181293",
+   "name": "Nguyễn Hưng"
+  },
+  {
+   "id": "100027048183398",
+   "name": "Nguyễn Tuấn Thịnh"
+  },
+  {
+   "id": "100064619617019",
+   "name": "Xuân Bách",
+   "nickname": "với"
+  },
+  {
+   "id": "61574307073350",
+   "name": "Bách Lê",
+   "nickname": "Cưa trưởng"
+  }
+ ],
+ "messages": [
+  {
+   "id": "mid.$gAASbFao5wHSny7DiLGhmmuZAB8Sv",
+   "timestamp": 1793592105516,
+   "time": "2026-11-02 11:01:45",
+   "senderId": "100027048183398",
+   "senderName": "Nguyễn Tuấn Thịnh",
+   "type": "message",
+   "text": "đã đủ bà ỉ"
+  },
+  {
+   "id": "mid.$gAASbFao5wHSny7DsPGhmmujWMu8z",
+   "timestamp": 1793592108092,
+   "time": "2026-11-02 11:01:48",
+   "senderId": "100027048183398",
+   "senderName": "Nguyễn Tuấn Thịnh",
+   "type": "message",
+   "text": "đủ bài r"
+  },
+  {
+   "id": "mid.$gAASbFao5wHSny7D78WhmmuzJ8db-",
+   "timestamp": 1793592112113,
+   "time": "2026-11-02 11:01:52",
+   "senderId": "100027048183398",
+   "senderName": "Nguyễn Tuấn Thịnh",
+   "type": "message",
+   "text": "mng vô nghiệm thu nốt nha"
+  },
+  {
+   "id": "mid.$gAASbFao5wHSny7EOlGhmmvkxv5qw",
+   "timestamp": 1793592116884,
+   "time": "2026-11-02 11:01:56",
+   "senderId": "100010090271153",
+   "senderName": "Huyền My",
+   "type": "message",
+   "text": "Dạ"
+  },
+  {
+   "id": "mid.$gAASbFao5wHSny7Lw4Ghmm24FVzhJ",
+   "timestamp": 1793592240352,
+   "time": "2026-11-02 11:04:00",
+   "senderId": "61574307073350",
+   "senderName": "Bách Lê",
+   "type": "message",
+   "text": "da vang a"
+  },
+  {
+   "id": "mid.$gAASbFao5wHSnzO2RxWhm6hJQN3HN",
+   "timestamp": 1793612859845,
+   "time": "2026-11-02 16:47:39",
+   "senderId": "100027048183398",
+   "senderName": "Nguyễn Tuấn Thịnh",
+   "type": "message",
+   "text": "@Anh Bảo",
+   "mentions": [
+    {
+     "userId": "100005111827065",
+     "name": "Anh Bảo",
+     "offset": 0,
+     "length": 8
+    }
+   ]
+  },
+  {
+   "id": "mid.$gAASbFao5wHSnzO2imGhm6hak2-SX",
+   "timestamp": 1793612864152,
+   "time": "2026-11-02 16:47:44",
+   "senderId": "100027048183398",
+   "senderName": "Nguyễn Tuấn Thịnh",
+   "type": "message",
+   "text": "e ơi, e nt chưa"
+  },
+  {
+   "id": "mid.$gAASbFao5wHSnzO3mx2hm6id-fTKf",
+   "timestamp": 1793612881607,
+   "time": "2026-11-02 16:48:01",
+   "senderId": "100005111827065",
+   "senderName": "Anh Bảo",
+   "type": "message",
+   "text": "Em nghiệm thu xong lâu rùi đại ca ơi",
+   "replyTo": {
+    "messageId": "mid.$gAASbFao5wHSnzO2imGhm6hak2-SX",
+    "text": "e ơi, e nt chưa",
+    "senderId": "100027048183398",
+    "senderName": "Nguyễn Tuấn Thịnh"
+   }
+  },
+  {
+   "id": "mid.$gAASbFao5wHSnzO3-8Ghm6jVzYzWO",
+   "timestamp": 1793612887792,
+   "time": "2026-11-02 16:48:07",
+   "senderId": "100010090271153",
+   "senderName": "Huyền My",
+   "type": "message",
+   "text": "Anh ơi bọn em xong hết rùi ạ"
+  },
+  {
+   "id": "mid.$gAASbFao5wHSnzO4kV2hm6jcREknM",
+   "timestamp": 1793612897367,
+   "time": "2026-11-02 16:48:17",
+   "senderId": "100027048183398",
+   "senderName": "Nguyễn Tuấn Thịnh",
+   "type": "message",
+   "text": "oki oki"
+  },
+  {
+   "id": "mid.$gAASbFao5wHSnzO4oUWhm6jgPLawN",
+   "timestamp": 1793612898385,
+   "time": "2026-11-02 16:48:18",
+   "senderId": "100027048183398",
+   "senderName": "Nguyễn Tuấn Thịnh",
+   "type": "message",
+   "text": "để a"
+  },
+  {
+   "id": "mid.$gAASbFao5wHSnzO4xO2hm6jpHY-f7",
+   "timestamp": 1793612900667,
+   "time": "2026-11-02 16:48:20",
+   "senderId": "100027048183398",
+   "senderName": "Nguyễn Tuấn Thịnh",
+   "type": "message",
+   "text": "update lại"
+  },
+  {
+   "id": "mid.$gAASbFao5wHSnzO45Fmhm6jwK2jeD",
+   "timestamp": 1793612902678,
+   "time": "2026-11-02 16:48:22",
+   "senderId": "100005111827065",
+   "senderName": "Anh Bảo",
+   "type": "message",
+   "text": "Em âm thầm làm cái rồi đi luôn"
+  },
+  {
+   "id": "mid.$gAASbFao5wHSnzO4-Pmhm6j14lzs5",
+   "timestamp": 1793612903998,
+   "time": "2026-11-02 16:48:23",
+   "senderId": "100027048183398",
+   "senderName": "Nguyễn Tuấn Thịnh",
+   "type": "message",
+   "text": "cái file"
+  },
+  {
+   "id": "mid.$gAASbFao5wHSnzO5KDGhm6kB9NURq",
+   "timestamp": 1793612907020,
+   "time": "2026-11-02 16:48:27",
+   "senderId": "100027048183398",
+   "senderName": "Nguyễn Tuấn Thịnh",
+   "type": "message",
+   "text": "=))))))"
+  },
+  {
+   "id": "mid.$gAASbFao5wHSnzO66NWhm6mRr8xxw",
+   "timestamp": 1793612935733,
+   "time": "2026-11-02 16:48:55",
+   "senderId": "100010090271153",
+   "senderName": "Huyền My",
+   "type": "message",
+   "text": "Tháng này tiktok bóp quá có nhiều vid e không lên nổi 1k view 🥲",
+   "reactions": [
+    {
+     "actorId": "100027048183398",
+     "actorName": "Nguyễn Tuấn Thịnh",
+     "reaction": "😡"
+    }
+   ]
+  },
+  {
+   "id": "mid.$gAASbFao5wHSnzO8lhWhm6ndV-NHj",
+   "timestamp": 1793612963205,
+   "time": "2026-11-02 16:49:23",
+   "senderId": "100027048183398",
+   "senderName": "Nguyễn Tuấn Thịnh",
+   "type": "message",
+   "stickerId": "1659201630991737",
+   "attachments": [
+    {
+     "fbid": "1659201630991737",
+     "kind": "sticker",
+     "label": "Piske, a white bird, stands in front of a big fire while glowing orange.",
+     "preview": "https://scontent.fhan2-5.fna.fbcdn.net/v/t39.1997-6/69954956_2417677411810818_5440625100376244224_n.png?stp=dst-png_s168x128\u0026_nc_cat=109\u0026_nc_map=urlgen_bucketless\u0026ccb=1-7\u0026_nc_sid=ba09c1\u0026_nc_eui2=AeE2J-1wA5EnqyNewwtNimSq7s5QFeyasb3uzlAV7JqxvU5e0secRYKDpPhY6MQT2s-SCvl4YRfHiiKnD8zIVd5W\u0026_nc_ohc=UyOytiKuz5IQ7kNvwHPuGi1\u0026_nc_oc=Adp6FLNRnc3NRLj6hLkRMNLdn9MGk0DsAEcb2TIruKcfEZoyVvwi04se6xfrr_v5jms\u0026_nc_ad=z-m\u0026_nc_cid=0\u0026_nc_zt=26\u0026_nc_ht=scontent.fhan2-5.fna\u0026_nc_gid=02FkaBkx9mVs8_vBuySxJg\u0026_nc_ss=7a32e\u0026oh=00_AQQX4p-_YaCxmwTkb7pTZkaJRZUWcj0yDQ8WJQQNHkVs0Q\u0026oe=6B0DC71E"
+    }
+   ]
+  },
+  {
+   "id": "mid.$gAASbFao5wHSnzO8_n2hm6n3eQPo6",
+   "timestamp": 1793612969887,
+   "time": "2026-11-02 16:49:29",
+   "senderId": "100027048183398",
+   "senderName": "Nguyễn Tuấn Thịnh",
+   "type": "message",
+   "text": "để a xem cho nha"
+  },
+  {
+   "id": "mid.$gAASbFao5wHSnzO-bZGhm6py0bBx4",
+   "timestamp": 1793612993380,
+   "time": "2026-11-02 16:49:53",
+   "senderId": "100010090271153",
+   "senderName": "Huyền My",
+   "type": "message",
+   "text": "Dạ"
+  },
+  {
+   "id": "mid.$gAASbFao5wHSoAH0X0mhzzfIEyDss",
+   "timestamp": 1794477903826,
+   "time": "2026-11-12 17:05:03",
+   "senderId": "100027048183398",
+   "senderName": "Nguyễn Tuấn Thịnh",
+   "type": "message",
+   "text": "https://www.facebook.com/permalink.php?story_fbid=pfbid02maDVDjtaSnJfuto36wUxJB7FfWoPhMY46ufjMxtUtYqvMjwLi5VmQomdQPSHa4p5l\u0026id=61595377905355",
+   "attachments": [
+    {
+     "fbid": "ee.mid.$gAASbFao5wHSoAH0X0mhzzfIEyDss",
+     "kind": "share",
+     "preview": "https://scontent.fhan2-5.fna.fbcdn.net/v/t39.30808-6/887605074_122113946685512596_6689477787511558594_n.jpg?stp=dst-jpg_s480x480_tt6\u0026_nc_cat=106\u0026_nc_map=urlgen_bucketless\u0026ccb=1-7\u0026_nc_sid=127cfc\u0026_nc_eui2=AeEBX9mtTBoaOFMku-bpqULjOYNGW0EkDoE5g0ZbQSQOgWmUb9kiMCy2rKAtQEGid9iYwCf9cytQmJVse3FtVI7H\u0026_nc_ohc=zUo2czFR3pgQ7kNvwEG-0I-\u0026_nc_oc=AdpCmYT8HsJmJWIMYYykXejy-tvuyIOrOJIJCXsQ3CeOtokrzbbCHt7dWX7rUZPmcrc\u0026_nc_ad=z-m\u0026_nc_cid=0\u0026_nc_zt=23\u0026_nc_ht=scontent.fhan2-5.fna\u0026_nc_gid=02FkaBkx9mVs8_vBuySxJg\u0026_nc_ss=7a32e\u0026oh=00_AQRIESikYSJAFrrZhLKXOOpKyY9y7kADX4HgyYniJlQRdg\u0026oe=6B0DCBF9",
+     "subtitle": "Facebook",
+     "title": "#DLNT12 | ĐIỂM DU LỊCH SINH THÁI VĂN HÓA BẢN MEO – TRẢI NGHIỆM NÔNG NGHIỆP SINH THÁI VÀ KHÁM PHÁ VĂN HÓA BẢN ĐỊA\n\n📍 Thôn Nam Sơn, xã Nam Dương, thành phố Bắc Ninh\n\nGiữa không gian nông thôn Bắc Bộ, Điểm du lịch sinh thái văn hóa Bản Meo phát triển mô hình du lịch cộng đồng kết hợp trải nghiệm nông nghiệp, khám phá thiên nhiên và tìm hiểu văn hóa địa phương. Với quy mô khoảng 9 ha, nổi bật là vườn vải thiều rộng hơn 2 ha cùng không gian nhà sàn và khu vực sản xuất nông nghiệp, Bản Meo mang đến những hoạt động gần gũi với đời sống làng quê, đặc biệt phù hợp với các chương trình trải nghiệm dành cho học sinh và gia đình.\n\n🍃 Điểm đặc biệt của Bản Meo là những trải nghiệm nông nghiệp gắn với hoạt động học tập và vui chơi thực tế. Du khách có thể tham gia be mương bắt cá, cấy lúa, thu hái trái cây theo mùa, nặn gốm, gói bánh phu thê và tìm hiểu đời sống sản xuất của người dân. Bên cạnh đó, hoạt động giao lưu hát Quan họ trên thuyền rồng, tìm hiểu dân ca Sán Dìu cùng các món ăn như nem Bùi, gà đồi, bánh đa nem truyền thống góp phần giới thiệu những nét văn hóa, ẩm thực của địa phương.\n\n🏡 Dịch vụ du lịch tại Bản Meo được tổ chức theo hướng kết hợp sinh thái, giáo dục trải nghiệm và văn hóa cộng đồng. Hợp tác xã Du lịch Cộng đồng Bản Meo với 25 thành viên đảm nhiệm việc điều phối hoạt động, đồng thời liên kết các hộ nông dân tham gia cung cấp nông sản, hướng dẫn trải nghiệm và phục vụ du khách. Trong đó, người dân trực tiếp hướng dẫn học sinh, phụ huynh tìm hiểu các công việc sản xuất nông nghiệp, tạo sự kết nối giữa hoạt động du lịch và đời sống nông thôn.\n\n📊 Những dấu ấn nổi bật của Bản Meo:\n▪ Quy mô khoảng 9 ha, trong đó có hơn 2 ha vườn vải thiều, phục vụ các hoạt động tham quan, trải nghiệm nông nghiệp và thu hái trái cây.\n▪ 25 hộ dân tại Bản Meo, cùng mạng lưới 155 hộ tham gia hoạt động du lịch và chuỗi cung ứng, bao gồm các hộ liên kết ngoài bản.\n▪ 235 lao động trực tiếp và thời vụ tham gia hoạt động du lịch tính đến tháng 9/2026, với thu nhập bình quân khoảng 12 triệu đồng/người/tháng.\n▪ Năm 2025: Bản Meo đón 10.400 lượt khách, ghi nhận hoạt động du lịch sinh thái và trải nghiệm cộng đồng tại địa phương.\n▪ 9 tháng đầu năm 2026: Điểm đến phục vụ 14.000 lượt khách, trong đó có 320 lượt khách quốc tế, vượt lượng khách của cả năm 2025; doanh thu du lịch đạt 950 triệu đồng.\n▪ 56 lượt hoạt động văn hóa truyền thống được tổ chức trong 9 tháng đầu năm 2026, góp phần duy trì và giới thiệu các giá trị văn hóa địa phương đến du khách.\n\n🏅 Dấu ấn trong hành trình phát triển du lịch: Bản Meo bắt đầu đón khách từ năm 2022 và chính thức được công nhận là điểm du lịch vào ngày 25/6/2025, theo Quyết định số 371/QĐ-SVHTTDL. Bên cạnh các hoạt động trải nghiệm nông nghiệp, điểm đến còn chú trọng giới thiệu dân ca Sán Dìu – Di sản văn hóa phi vật thể quốc gia, kết hợp tổ chức các chương trình giao lưu văn hóa truyền thống.\n\nNgoài các hoạt động tại Bản Meo, du khách còn có thể kết nối hành trình tìm hiểu văn hóa, làng nghề địa phương qua Di tích quốc gia chùa Am Vãi, làng nghề Mỳ gạo Thủ Dương, sản phẩm nem ngựa Nam Dương và các sản phẩm OCOP trên địa bàn.\n\nVới mô hình nông nghiệp trải nghiệm, vườn vải thiều, các hoạt động dân gian và không gian văn hóa cộng đồng, Bản Meo từng bước phát triển du lịch nông thôn theo hướng kết hợp tham quan, học tập và trải nghiệm thực tế, đồng thời mở rộng cơ hội tham gia hoạt động du lịch cho người dân địa phương.\n\n❤️ Hãy tìm hiểu và bình chọn cho #DLNT12 - Điểm du lịch sinh thái văn hóa Bản Meo tại Hội thi Điểm đến du lịch nông thôn Việt Nam tốt nhất năm 2026!\n--------------------------------------------------------\nTHÔNG TIN CHÍNH THỨC VỀ HỘI THI ĐIỂM ĐẾN DU LỊCH NÔNG THÔN TỐT NHẤT NĂM 2026\n▫️ Cổng bình chọn: dulichnongthon.vn\n▫️ Fanpage: https://www.facebook.com/profile.php?id=61595377905355\n▫️ TikTok: https://www.tiktok.com/@diemdendulichnongthon\n▫️ Email: Diemdendulichnongthonvietnam@gmail.com\n#Diemdendulichnongthontotnhatvietnam #dulichnongthonvietnam #DLNTVN #BanMeo #BacNinh",
+     "type": 7
+    }
+   ]
+  },
+  {
+   "id": "mid.$gAASbFao5wHSoAH0zDmhzzfk0OrNB",
+   "timestamp": 1794477910798,
+   "time": "2026-11-12 17:05:10",
+   "senderId": "100027048183398",
+   "senderName": "Nguyễn Tuấn Thịnh",
+   "type": "message",
+   "text": "Anh Thịnh ơi, hiện đag có chương trình Hội thi điểm đến du lịch nông thôn tốt nhất 2026. A lên bài trên kênh Beatvn Bắc Ninh giúp e bài dự thi nè kiểu lan tỏa bài dự thi và kêu gọi mng bình chọn cho bài thi về Bắc Ninh ạ"
+  },
+  {
+   "id": "mid.$gAASbFao5wHSoAH1PT2hzzgBZa9e_",
+   "timestamp": 1794477918031,
+   "time": "2026-11-12 17:05:18",
+   "senderId": "100027048183398",
+   "senderName": "Nguyễn Tuấn Thịnh",
+   "type": "message",
+   "text": "Ae ơi lên bài này giúp a nha"
+  },
+  {
+   "id": "mid.$gAASbFao5wHSoAH1qO2hzzgcZpqRW",
+   "timestamp": 1794477924923,
+   "time": "2026-11-12 17:05:24",
+   "senderId": "100027048183398",
+   "senderName": "Nguyễn Tuấn Thịnh",
+   "type": "message",
+   "text": "Xong cho a xin link",
+   "reactions": [
+    {
+     "actorId": "100010090271153",
+     "actorName": "Huyền My",
+     "reaction": "❤"
+    }
+   ]
+  },
+  {
+   "id": "mid.$gAASbFao5wHSoAH3YmGhzzjExfV91",
+   "timestamp": 1794477953176,
+   "time": "2026-11-12 17:05:53",
+   "senderId": "100010090271153",
+   "senderName": "Huyền My",
+   "type": "message",
+   "text": "Dạ"
+  },
+  {
+   "id": "mid.$gAASbFao5wHSoAH4Y32hzzkFBpu0Q",
+   "timestamp": 1794477969631,
+   "time": "2026-11-12 17:06:09",
+   "senderId": "100010090271153",
+   "senderName": "Huyền My",
+   "type": "message",
+   "text": "Đăng fb hả anh"
+  },
+  {
+   "id": "mid.$gAASbFao5wHSoAIFVu2hzzwHntmf2",
+   "timestamp": 1794478181819,
+   "time": "2026-11-12 17:09:41",
+   "senderId": "100027048183398",
+   "senderName": "Nguyễn Tuấn Thịnh",
+   "type": "message",
+   "text": "Ukkk"
+  },
+  {
+   "id": "mid.$gAASbFao5wHSoAIeUjmhz0JHeCQxZ",
+   "timestamp": 1794478591118,
+   "time": "2026-11-12 17:16:31",
+   "senderId": "61574307073350",
+   "senderName": "Bách Lê",
+   "type": "message",
+   "text": "https://www.facebook.com/share/p/1CQYCGWAyZ/",
+   "attachments": [
+    {
+     "fbid": "ee.mid.$gAASbFao5wHSoAIeUjmhz0JHeCQxZ",
+     "kind": "share",
+     "preview": "https://scontent.fhan14-2.fna.fbcdn.net/v/t39.30808-6/902362599_1694018215657797_6884562437814521972_n.jpg?stp=dst-jpg_s480x480_tt6\u0026_nc_cat=111\u0026_nc_map=urlgen_bucketless\u0026ccb=1-7\u0026_nc_sid=127cfc\u0026_nc_eui2=AeHFyaW56MaIJpmynOCrVZBmpM9FsuPGWGekz0Wy48ZYZ2HvO3lsyTzHkeK5PnONY8qJqESivCKs7CJIIefi8JRc\u0026_nc_ohc=j2JATsBy8ZQQ7kNvwE4X5-g\u0026_nc_oc=Adq3XxoAeYAzfYbKi7qlKFNqy0TzdB1-FYszYuUOS7bRnGOLAo4otCCj8DFfl4kOyEM\u0026_nc_ad=z-m\u0026_nc_cid=0\u0026_nc_zt=23\u0026_nc_ht=scontent.fhan14-2.fna\u0026_nc_gid=02FkaBkx9mVs8_vBuySxJg\u0026_nc_ss=7a32e\u0026oh=00_AQRDtU-iuvy_iUIJnW77fv5iy_Qdo5MbHfvbvJOWnnYyAA\u0026oe=6B0DB8BF",
+     "subtitle": "Facebook",
+     "title": "BẮC NINH ƠI, CÙNG CHUNG TAY ĐƯA BẢN MEO TỎA SÁNG TẠI HỘI THI ĐIỂM ĐẾN DU LỊCH NÔNG THÔN VIỆT NAM TỐT NHẤT 2026 NÀO! ❤️\n\nKhông chỉ có dân ca Quan họ hay những ngôi làng cổ kính, Bắc Ninh còn sở hữu một điểm đến du lịch sinh thái cực kỳ thú vị mang tên Bản Meo, hiện đang góp mặt tại Hội thi Điểm đến du lịch nông thôn Việt Nam tốt nhất năm 2026!\n\nNằm tại thôn Nam Sơn, xã Nam Dương, tỉnh Bắc Ninh, Bản Meo sở hữu không gian rộng khoảng 9 ha, trong đó có hơn 2 ha vườn vải thiều xanh mát. Đến đây, du khách có thể hóa thân thành những người nông dân thực thụ với đủ trải nghiệm thú vị như be mương bắt cá, cấy lúa, hái trái cây, nặn gốm, gói bánh phu thê hay thưởng thức những làn điệu Quan họ trên thuyền rồng.\n\nĐặc biệt, Bản Meo còn là nơi gìn giữ và lan tỏa những nét văn hóa truyền thống của địa phương, trong đó có dân ca Sán Dìu – Di sản văn hóa phi vật thể quốc gia.\n\nSức hút của điểm đến này cũng ngày càng được khẳng định khi chỉ trong 9 tháng đầu năm 2026, Bản Meo đã đón tới 14.000 lượt khách, vượt cả lượng khách của năm 2025.\n\nVà giờ đây, Bản Meo đang cần sự ủng hộ của tất cả những người yêu mến Bắc Ninh! ❤️\n\n📣 Anh em Bắc Ninh nói riêng và cộng đồng yêu du lịch Việt Nam nói chung hãy cùng tìm hiểu, bình chọn cho bài dự thi mang mã #DLNT12 – Điểm du lịch sinh thái văn hóa Bản Meo tại Hội thi Điểm đến du lịch nông thôn Việt Nam tốt nhất năm 2026 nhé!\n\nMỗi sự ủng hộ, mỗi lượt chia sẻ đều góp phần lan tỏa hình ảnh một Bắc Ninh không chỉ giàu truyền thống văn hóa mà còn sở hữu những điểm đến du lịch nông thôn đầy tiềm năng.\n\n#beatvnbacninh #beatnetwork",
+     "type": 7
+    }
+   ]
+  },
+  {
+   "id": "mid.$gAASbFao5wHSoAIealmhz0JR5aqDy",
+   "timestamp": 1794478592662,
+   "time": "2026-11-12 17:16:32",
+   "senderId": "61574307073350",
+   "senderName": "Bách Lê",
+   "type": "message",
+   "text": "e gửi nha a ơi"
+  },
+  {
+   "id": "mid.$gAASbFao5wHSoBeGIrGh1Jw02AmPz",
+   "timestamp": 1794568372396,
+   "time": "2026-11-13 18:12:52",
+   "senderId": "100027048183398",
+   "senderName": "Nguyễn Tuấn Thịnh",
+   "type": "message",
+   "attachments": [
+    {
+     "fbid": "1477568844473729",
+     "filename": "image-1477568844473729",
+     "kind": "file",
+     "mimeType": "image/jpeg",
+     "preview": "https://scontent.fhan2-5.fna.fbcdn.net/v/t1.15752-9/905388091_1477568847807062_5669045924679542007_n.jpg?stp=dst-jpg_p480x480_tt6\u0026_nc_cat=108\u0026_nc_map=urlgen_bucketless\u0026ccb=1-7\u0026_nc_sid=0024fc\u0026_nc_eui2=AeEURxfNBdrV7_HpKL3JJBAL1ZGyRm0wVRTVkbJGbTBVFJAlyNZaVlny2W63C-40kp7xuUTaLCo_3MWp6L_iG-aP\u0026_nc_ohc=3T7D0GcHjbgQ7kNvwG4O7C1\u0026_nc_oc=AdpEWteX_WIwVVZbGERJlSemiB7rIIAZl3sUaOzkveivi77WhVQepaYLVkLrPixGZ7A\u0026_nc_ad=z-m\u0026_nc_cid=0\u0026_nc_zt=23\u0026_nc_ht=scontent.fhan2-5.fna\u0026_nc_ss=7a32e\u0026oh=03_Q7cD7AEoaUk-Z1nuPlLhs9nUc97_j4DfVRRw_qfkrIkbRnDLOA\u0026oe=6B2F3A5D",
+     "type": 2,
+     "url": "https://scontent.fhan2-5.fna.fbcdn.net/v/t1.15752-9/905388091_1477568847807062_5669045924679542007_n.jpg?_nc_cat=108\u0026_nc_map=urlgen_bucketless\u0026ccb=1-7\u0026_nc_sid=0024fc\u0026_nc_eui2=AeEURxfNBdrV7_HpKL3JJBAL1ZGyRm0wVRTVkbJGbTBVFJAlyNZaVlny2W63C-40kp7xuUTaLCo_3MWp6L_iG-aP\u0026_nc_ohc=3T7D0GcHjbgQ7kNvwG4O7C1\u0026_nc_oc=AdpEWteX_WIwVVZbGERJlSemiB7rIIAZl3sUaOzkveivi77WhVQepaYLVkLrPixGZ7A\u0026_nc_ad=z-m\u0026_nc_cid=0\u0026_nc_zt=23\u0026_nc_ht=scontent.fhan2-5.fna\u0026_nc_ss=7a32e\u0026oh=03_Q7cD7AGGDVb9vhy5NXB2UfgPPw_A0YJuphE8FhZ2mFMpe3sXXg\u0026oe=6B2F3A5D"
+    }
+   ],
+   "reactions": [
+    {
+     "actorId": "100010090271153",
+     "actorName": "Huyền My",
+     "reaction": "😆"
+    },
+    {
+     "actorId": "100064619617019",
+     "actorName": "Xuân Bách",
+     "reaction": "😆"
+    }
+   ]
+  },
+  {
+   "id": "mid.$gAASbFao5wHSoBeJEYmh1Jz2PVaz1",
+   "timestamp": 1794568420450,
+   "time": "2026-11-13 18:13:40",
+   "senderId": "100027048183398",
+   "senderName": "Nguyễn Tuấn Thịnh",
+   "type": "message",
+   "text": "Vkl máy cc này chụp sáu quá",
+   "reactions": [
+    {
+     "actorId": "100010090271153",
+     "actorName": "Huyền My",
+     "reaction": "😆"
+    }
+   ]
+  },
+  {
+   "id": "mid.$gAASbFao5wHSoBeK37Gh1J1uga4xA",
+   "timestamp": 1794568450028,
+   "time": "2026-11-13 18:14:10",
+   "senderId": "100064619617019",
+   "senderName": "Xuân Bách",
+   "type": "message",
+   "text": "Chụp hiện trường vụ án cave đực luôn a",
+   "replyTo": {
+    "messageId": "mid.$gAASbFao5wHSoBeJEYmh1Jz2PVaz1",
+    "text": "Vkl máy cc này chụp sáu quá",
+    "senderId": "100027048183398",
+    "senderName": "Nguyễn Tuấn Thịnh"
+   },
+   "reactions": [
+    {
+     "actorId": "100027048183398",
+     "actorName": "Nguyễn Tuấn Thịnh",
+     "reaction": "😆"
+    }
+   ]
+  },
+  {
+   "id": "mid.$gAASbFao5wHSoBeLJR2h1J14VCHJC",
+   "timestamp": 1794568454471,
+   "time": "2026-11-13 18:14:14",
+   "senderId": "100064619617019",
+   "senderName": "Xuân Bách",
+   "type": "message",
+   "attachments": [
+    {
+     "fbid": "1155686540163190",
+     "filename": "gif-1155686540163190",
+     "kind": "file",
+     "mimeType": "image/webp",
+     "preview": "https://cdn.fbsbx.com/v/t59.2708-21/904535686_1155686546829856_2944969664675650924_n.webp?_nc_cat=101\u0026ccb=1-7\u0026_nc_sid=de7c13\u0026_nc_eui2=AeEDfbMmWEoMAk4MyareA8F8oMT2u6bxu2KgxPa7pvG7Ymv8hXJox1eZbr7fHWsADizSvKIN9mYA1wj3bI-vpr7P\u0026_nc_ohc=q29zWgdm55IQ7kNvwEx6wKR\u0026_nc_oc=Adqm_KWV8kJnQz26aSTQ9mJVAHNTy-SEN6YYM6wVvkhEdx09UO0Fu3UbxGhwOBm3gEQ\u0026_nc_ad=z-m\u0026_nc_cid=0\u0026_nc_zt=7\u0026_nc_ht=cdn.fbsbx.com\u0026_nc_gid=SgRlq_deXgSdCjxwCm5tUw\u0026_nc_ss=7a32e\u0026oh=03_Q7cD7AH-bpOQHnSDY0YXLQ5LZ0rTbRMiML8GrmvAMos5tKK_ag\u0026oe=6B09CE4A",
+     "type": 15,
+     "url": "https://cdn.fbsbx.com/v/t59.2708-21/904535686_1155686546829856_2944969664675650924_n.webp?_nc_cat=101\u0026ccb=1-7\u0026_nc_sid=de7c13\u0026_nc_eui2=AeEDfbMmWEoMAk4MyareA8F8oMT2u6bxu2KgxPa7pvG7Ymv8hXJox1eZbr7fHWsADizSvKIN9mYA1wj3bI-vpr7P\u0026_nc_ohc=q29zWgdm55IQ7kNvwEx6wKR\u0026_nc_oc=Adqm_KWV8kJnQz26aSTQ9mJVAHNTy-SEN6YYM6wVvkhEdx09UO0Fu3UbxGhwOBm3gEQ\u0026_nc_ad=z-m\u0026_nc_cid=0\u0026_nc_zt=7\u0026_nc_ht=cdn.fbsbx.com\u0026_nc_gid=SgRlq_deXgSdCjxwCm5tUw\u0026_nc_ss=7a32e\u0026oh=03_Q7cD7AH-bpOQHnSDY0YXLQ5LZ0rTbRMiML8GrmvAMos5tKK_ag\u0026oe=6B09CE4A"
+    }
+   ]
+  },
+  {
+   "id": "mid.$gAASbFao5wHSoGoQYtWh6T7KFBNxz",
+   "timestamp": 1794914570421,
+   "time": "2026-11-17 18:22:50",
+   "senderId": "100027048183398",
+   "senderName": "Nguyễn Tuấn Thịnh",
+   "type": "message",
+   "text": "My bach ơi"
+  },
+  {
+   "id": "mid.$gAASbFao5wHSoGoQpsGh6T7byLObj",
+   "timestamp": 1794914574768,
+   "time": "2026-11-17 18:22:54",
+   "senderId": "100027048183398",
+   "senderName": "Nguyễn Tuấn Thịnh",
+   "type": "message",
+   "text": "Maybach"
+  },
+  {
+   "id": "mid.$gAASbFao5wHSoGoQ5oGh6T7paLeIG",
+   "timestamp": 1794914578848,
+   "time": "2026-11-17 18:22:58",
+   "senderId": "100027048183398",
+   "senderName": "Nguyễn Tuấn Thịnh",
+   "type": "message",
+   "text": "lên hộ em 1 post về cái này trên beatvn hà nội: https://www.facebook.com/share/p/1GttnsKbbr/?mibextid=wwXIfr",
+   "attachments": [
+    {
+     "fbid": "ee.mid.$gAASbFao5wHSoGoQ5oGh6T7paLeIG",
+     "kind": "share",
+     "preview": "https://scontent.fhan14-4.fna.fbcdn.net/v/t39.30808-6/905883617_1431564185808845_8693151998858664459_n.jpg?stp=dst-jpg_s552x414_tt6\u0026_nc_cat=102\u0026_nc_map=urlgen_bucketless\u0026ccb=1-7\u0026_nc_sid=127cfc\u0026_nc_eui2=AeEk75H7pw87NuBVOqaamFGhOeknfe4iACE56Sd97iIAIe8Riu_89XYp_F8IjC-ilaWclIRgzJX-JzMBpi5qqkCU\u0026_nc_ohc=f3vXU1QCpskQ7kNvwGiUH6y\u0026_nc_oc=AdqtkF4F9GDXpX0L0BTjJCAbO7KMB2mzMpaCifi9z8gU9SKl7tdOmjwV-2HXq_5z9DQ\u0026_nc_ad=z-m\u0026_nc_cid=0\u0026_nc_zt=23\u0026_nc_ht=scontent.fhan14-4.fna\u0026_nc_gid=SgRlq_deXgSdCjxwCm5tUw\u0026_nc_ss=7a32e\u0026oh=00_AQQq10WhORTgIzpiKnrjdMwtRDKNG10buRP0ZfcMhXfW0Q\u0026oe=6B0D964B",
+     "subtitle": "Facebook",
+     "title": "Triển lãm \"Nghề qua phố\" mở cửa tự do từ 10:00 đến 18:00, 14/11 - 28/11 tại 47 Hàng Dầu.\nMời các bạn cuối tuần dạo phố ghé thăm!",
+     "type": 7
+    }
+   ]
+  },
+  {
+   "id": "mid.$gAASbFao5wHSoGoRQXGh6T8CeLgGg",
+   "timestamp": 1794914584668,
+   "time": "2026-11-17 18:23:04",
+   "senderId": "100027048183398",
+   "senderName": "Nguyễn Tuấn Thịnh",
+   "type": "message",
+   "text": "Hộ a 1 bài này lên"
+  },
+  {
+   "id": "mid.$gAASbFao5wHSoGoRhBmh6T8TL7O7f",
+   "timestamp": 1794914588934,
+   "time": "2026-11-17 18:23:08",
+   "senderId": "100027048183398",
+   "senderName": "Nguyễn Tuấn Thịnh",
+   "type": "message",
+   "text": "Beatvn hà lội nha"
+  },
+  {
+   "id": "mid.$gAASbFao5wHSoGoR6CGh6T8r-Cw79",
+   "timestamp": 1794914595336,
+   "time": "2026-11-17 18:23:15",
+   "senderId": "100027048183398",
+   "senderName": "Nguyễn Tuấn Thịnh",
+   "type": "message",
+   "text": "Xong gửi a linkl nhja"
+  },
+  {
+   "id": "mid.$gAASbFao5wHSoGoSJfmh6T9foDxWO",
+   "timestamp": 1794914599294,
+   "time": "2026-11-17 18:23:19",
+   "senderId": "100010090271153",
+   "senderName": "Huyền My",
+   "type": "message",
+   "text": "Dạ"
+  },
+  {
+   "id": "mid.$gAASbFao5wHSoGo9PJWh6UojMTwMm",
+   "timestamp": 1794915305253,
+   "time": "2026-11-17 18:35:05",
+   "senderId": "100010090271153",
+   "senderName": "Huyền My",
+   "type": "message",
+   "text": "https://www.facebook.com/BeatvnHaNoi/posts/pfbid021uXa5Yx1LqmV3CugzTmcNffzS359pNgc8CcnS7bhgiwpsefodpyPnopGeWJGs3m7l",
+   "attachments": [
+    {
+     "fbid": "ee.mid.$gAASbFao5wHSoGo9PJWh6UojMTwMm",
+     "kind": "share",
+     "preview": "https://scontent.fhan20-1.fna.fbcdn.net/v/t39.30808-6/909703917_122147293263226487_7617891733420011897_n.jpg?stp=dst-jpg_s640x640_tt6\u0026_nc_cat=108\u0026_nc_map=urlgen_bucketless\u0026ccb=1-7\u0026_nc_sid=127cfc\u0026_nc_eui2=AeFOjU0w1AIjyQXv29VaBfo6PPIbocd5pNw88huhx3mk3JAPvOoJdB3NaT8cW-K4KEaJbcgXCcSHxhmpz1yOiZTO\u0026_nc_ohc=0YvS_YLqoX8Q7kNvwEe-2Ej\u0026_nc_oc=Adqsmrd8p6-7wOQ54AkObGVDVJ1OdKNUv2L3MBmh3VKAdeTPg0kIwAE9IMErpEU-Fio\u0026_nc_ad=z-m\u0026_nc_cid=0\u0026_nc_zt=23\u0026_nc_ht=scontent.fhan20-1.fna\u0026_nc_gid=SgRlq_deXgSdCjxwCm5tUw\u0026_nc_ss=7a32e\u0026oh=00_AQS04r2tbfe5Dsc1VcBijPy5_-HxsRZtHkzWN3rjdC8Sow\u0026oe=6B0DC233",
+     "subtitle": "Facebook",
+     "title": "Ở 47 HÀNG DẦU ĐANG CÓ GÌ THẾ? \n\nĐó chính là triển lãm \"Nghề qua phố\" trong khuôn khổ Lễ hội thiết kế sáng tạo Hà Nội - nơi bạn có thể tìm hiểu 7749 nghề truyền thống của Hà Nội mến thương. \n\nTriển lãm mở cửa tự do từ  10:00 đến 18:00, 14/11 - 28/11 tại 47 Hàng Dầu. Anh em ghé qua để tìm hiểu kĩ hơn về thủ đô ngàn năm văn hiến nha. \n\n#beatvnhanoi",
+     "type": 7
+    }
+   ]
+  },
+  {
+   "id": "mid.$gAASbFao5wHSoGo9cBWh6UozZguVj",
+   "timestamp": 1794915308549,
+   "time": "2026-11-17 18:35:08",
+   "senderId": "100010090271153",
+   "senderName": "Huyền My",
+   "type": "message",
+   "text": "Anh ơi em gửi với ạ"
+  },
+  {
+   "id": "mid.$gAASbFao5wHSoGo-HW2h6UpevlrT0",
+   "timestamp": 1794915319643,
+   "time": "2026-11-17 18:35:19",
+   "senderId": "100010090271153",
+   "senderName": "Huyền My",
+   "type": "message",
+   "text": "@Nguyễn Tuấn Thịnh",
+   "mentions": [
+    {
+     "userId": "100027048183398",
+     "name": "Nguyễn Tuấn Thịnh",
+     "offset": 0,
+     "length": 18
+    }
+   ]
+  },
+  {
+   "id": "mid.$gAASbFao5wHSoPS6OUWiC-lKiTnN2",
+   "timestamp": 1795496166993,
+   "time": "2026-11-24 11:56:06",
+   "senderId": "100027048183398",
+   "senderName": "Nguyễn Tuấn Thịnh",
+   "type": "message",
+   "text": "@Huyền My ơii",
+   "mentions": [
+    {
+     "userId": "100010090271153",
+     "name": "Huyền My",
+     "offset": 0,
+     "length": 9
+    }
+   ]
+  },
+  {
+   "id": "mid.$gAASbFao5wHSoPS67SGiC-lyRtGtE",
+   "timestamp": 1795496178504,
+   "time": "2026-11-24 11:56:18",
+   "senderId": "100027048183398",
+   "senderName": "Nguyễn Tuấn Thịnh",
+   "type": "message",
+   "forwarded": true,
+   "attachments": [
+    {
+     "fbid": "1177679648284523",
+     "filename": "image-1177679648284523",
+     "kind": "file",
+     "mimeType": "image/jpeg",
+     "preview": "https://scontent.fhan14-1.fna.fbcdn.net/v/t1.15752-9/929311957_1177679651617856_612435044029812610_n.jpg?stp=dst-jpg_s600x600_tt6\u0026_nc_cat=100\u0026_nc_map=urlgen_bucketless\u0026ccb=1-7\u0026_nc_sid=0024fc\u0026_nc_eui2=AeEmeDT3Sa6DHvTpN5c3R0zRBArF8r4_EhoECsXyvj8SGkMMky5rObQYk32RW9IolA6GDopdPS11O2mWU2T2uax8\u0026_nc_ohc=QkEwxIr5pboQ7kNvwH6uQAa\u0026_nc_oc=AdqXGTSDOep59e7wLy862lNqPwvztFCPcg6t0zrohYrsP9zdavj_RKZWLuQheKrbj1o\u0026_nc_ad=z-m\u0026_nc_cid=0\u0026_nc_zt=23\u0026_nc_ht=scontent.fhan14-1.fna\u0026_nc_ss=7a32e\u0026oh=03_Q7cD7AHkQUTTYSdAnNDmc6aOUHtFuJqf0NJ7aAt6Hg6CTXY-fA\u0026oe=6B2F6481",
+     "type": 2,
+     "url": "https://scontent.fhan14-1.fna.fbcdn.net/v/t1.15752-9/929311957_1177679651617856_612435044029812610_n.jpg?_nc_cat=100\u0026_nc_map=urlgen_bucketless\u0026ccb=1-7\u0026_nc_sid=0024fc\u0026_nc_eui2=AeEmeDT3Sa6DHvTpN5c3R0zRBArF8r4_EhoECsXyvj8SGkMMky5rObQYk32RW9IolA6GDopdPS11O2mWU2T2uax8\u0026_nc_ohc=QkEwxIr5pboQ7kNvwH6uQAa\u0026_nc_oc=AdqXGTSDOep59e7wLy862lNqPwvztFCPcg6t0zrohYrsP9zdavj_RKZWLuQheKrbj1o\u0026_nc_ad=z-m\u0026_nc_cid=0\u0026_nc_zt=23\u0026_nc_ht=scontent.fhan14-1.fna\u0026_nc_ss=7a32e\u0026oh=03_Q7cD7AFRn7FuI8-LHnhnI31FIZjMC19Bul2CP9M_F9IDpeJdKw\u0026oe=6B2F6481"
+    }
+   ]
+  },
+  {
+   "id": "mid.$gAASbFao5wHSoPS69cmiC-lyaqBG9",
+   "timestamp": 1795496179058,
+   "time": "2026-11-24 11:56:19",
+   "senderId": "100027048183398",
+   "senderName": "Nguyễn Tuấn Thịnh",
+   "type": "message",
+   "forwarded": true,
+   "attachments": [
+    {
+     "fbid": "1161826842973043",
+     "filename": "image-1161826842973043",
+     "kind": "file",
+     "mimeType": "image/jpeg",
+     "preview": "https://scontent.fhan14-4.fna.fbcdn.net/v/t1.15752-9/928105927_1161826846306376_5408818300105423659_n.jpg?stp=dst-jpg_p480x480_tt6\u0026_nc_cat=109\u0026_nc_map=urlgen_bucketless\u0026ccb=1-7\u0026_nc_sid=0024fc\u0026_nc_eui2=AeG-Lmq-4QdyMFoxp4iG9kN6hN5BiDeUMi2E3kGIN5QyLcgQ66o7WrwY9mYte8FVgc9824KGXhXb2k7xxgVCKami\u0026_nc_ohc=RTg0KvQWN-QQ7kNvwH7jyiA\u0026_nc_oc=AdrXGZztl7UuL7WVe15oAZL_xSpVv1vbH6jkffbUMWXPFaNWSwIzIQjbzdrMGxhr1NY\u0026_nc_ad=z-m\u0026_nc_cid=0\u0026_nc_zt=23\u0026_nc_ht=scontent.fhan14-4.fna\u0026_nc_ss=7a32e\u0026oh=03_Q7cD7AGUQBzRwrQpxyTewW0dFyiVY5qPeIktfEN32wrPofwp7g\u0026oe=6B2F5366",
+     "type": 2,
+     "url": "https://scontent.fhan14-4.fna.fbcdn.net/v/t1.15752-9/928105927_1161826846306376_5408818300105423659_n.jpg?_nc_cat=109\u0026_nc_map=urlgen_bucketless\u0026ccb=1-7\u0026_nc_sid=0024fc\u0026_nc_eui2=AeG-Lmq-4QdyMFoxp4iG9kN6hN5BiDeUMi2E3kGIN5QyLcgQ66o7WrwY9mYte8FVgc9824KGXhXb2k7xxgVCKami\u0026_nc_ohc=RTg0KvQWN-QQ7kNvwH7jyiA\u0026_nc_oc=AdrXGZztl7UuL7WVe15oAZL_xSpVv1vbH6jkffbUMWXPFaNWSwIzIQjbzdrMGxhr1NY\u0026_nc_ad=z-m\u0026_nc_cid=0\u0026_nc_zt=23\u0026_nc_ht=scontent.fhan14-4.fna\u0026_nc_ss=7a32e\u0026oh=03_Q7cD7AH4kElQz7BtNL-n0ishQnEn6KSDjtV7iRIZfE7BQ1WdIw\u0026oe=6B2F5366"
+    }
+   ]
+  },
+  {
+   "id": "mid.$gAASbFao5wHSoPS9WGGiC-oSYBy-w",
+   "timestamp": 1795496218136,
+   "time": "2026-11-24 11:56:58",
+   "senderId": "100027048183398",
+   "senderName": "Nguyễn Tuấn Thịnh",
+   "type": "message",
+   "text": "bên trường SAS đang tổ chức cái di sản"
+  },
+  {
+   "id": "mid.$gAASbFao5wHSoPS9lFmiC-ohjklTr",
+   "timestamp": 1795496221974,
+   "time": "2026-11-24 11:57:01",
+   "senderId": "100027048183398",
+   "senderName": "Nguyễn Tuấn Thịnh",
+   "type": "message",
+   "text": "đúng hôm nay"
+  },
+  {
+   "id": "mid.$gAASbFao5wHSoPS-HsmiC-pEL6D7X",
+   "timestamp": 1795496230834,
+   "time": "2026-11-24 11:57:10",
+   "senderId": "100027048183398",
+   "senderName": "Nguyễn Tuấn Thịnh",
+   "type": "message",
+   "text": "My lên giúp a 1 bài cho họ nha"
+  },
+  {
+   "id": "mid.$gAASbFao5wHSoPS-YOWiC-pOj_9gm",
+   "timestamp": 1795496235065,
+   "time": "2026-11-24 11:57:15",
+   "senderId": "100010090271153",
+   "senderName": "Huyền My",
+   "type": "message",
+   "text": "Dạ đăng bài hạ anh"
+  },
+  {
+   "id": "mid.$gAASbFao5wHSoPS-iDGiC-pYrgkK8",
+   "timestamp": 1795496237580,
+   "time": "2026-11-24 11:57:17",
+   "senderId": "100010090271153",
+   "senderName": "Huyền My",
+   "type": "message",
+   "text": "Vâng ạ"
+  },
+  {
+   "id": "mid.$gAASbFao5wHSoPS-9RWiC-p5co4uw",
+   "timestamp": 1795496244549,
+   "time": "2026-11-24 11:57:24",
+   "senderId": "100027048183398",
+   "senderName": "Nguyễn Tuấn Thịnh",
+   "type": "message",
+   "text": "1 ảnh poster trên và kiểu"
+  },
+  {
+   "id": "mid.$gAASbFao5wHSoPS_SSWiC-qOv8tEy",
+   "timestamp": 1795496249929,
+   "time": "2026-11-24 11:57:29",
+   "senderId": "100027048183398",
+   "senderName": "Nguyễn Tuấn Thịnh",
+   "type": "message",
+   "text": "Ngay lúc này tại gì đó á"
+  },
+  {
+   "id": "mid.$gAASbFao5wHSoPS_WQ2iC-qRE_7JX",
+   "timestamp": 1795496250947,
+   "time": "2026-11-24 11:57:30",
+   "senderId": "100027048183398",
+   "senderName": "Nguyễn Tuấn Thịnh",
+   "type": "message",
+   "text": "https://www.facebook.com/sis.vnu.edu.vn/posts/10-s%E1%BB%B1-ki%E1%BB%87n-khoa-c%C3%B4ng-nghi%E1%BB%87p-v%C4%83n-ho%C3%A1-v%C3%A0-di-s%E1%BA%A3n-vnu-sis-v%C3%A0-khoa-qu%E1%BA%A3n-tr%E1%BB%8B-kinh-t%E1%BA%BF-s/1166459169237846/",
+   "attachments": [
+    {
+     "fbid": "ee.mid.$gAASbFao5wHSoPS_WQ2iC-qRE_7JX",
+     "kind": "share",
+     "preview": "https://scontent.fhan14-1.fna.fbcdn.net/v/t39.30808-6/924927572_1166309509252812_6370366459567625062_n.jpg?stp=dst-jpg_s720x720_tt6\u0026_nc_cat=101\u0026_nc_map=urlgen_bucketless\u0026ccb=1-7\u0026_nc_sid=127cfc\u0026_nc_eui2=AeGJ7QPhY585unBAqUzYGWCcBilNydM15RQGKU3J0zXlFPJ1s3zhbuutyWeunScFIye9wqzpPoBW-b7Qqyr6TI9q\u0026_nc_ohc=Sz9rS8pRP0cQ7kNvwFwVqmW\u0026_nc_oc=AdqZddCaiIilfERByL-U3rUHQRiayZ9GKPDWkCjomQ8kddob8HIGFISgvv3wj2SwCGo\u0026_nc_ad=z-m\u0026_nc_cid=0\u0026_nc_zt=23\u0026_nc_ht=scontent.fhan14-1.fna\u0026_nc_gid=LR9g9cs2j120T0XSe19cfw\u0026_nc_ss=7a32e\u0026oh=00_AQTc1Ocu4jITHIqrrWoR8KUAMa7PrJ0XdiQotagyLLxCBg\u0026oe=6B0DBE31",
+     "subtitle": "Facebook",
+     "title": "10+ sự kiện Khoa Công nghiệp văn hoá và Di sản, VNU - SIS và Khoa Quản trị \u0026 Kinh tế sáng tạo SIS hưởng ứng Ngày Văn hóa Việt Nam 24/11",
+     "type": 7
+    }
+   ]
+  },
+  {
+   "id": "mid.$gAASbFao5wHSoPS_dVGiC-qZvAQOX",
+   "timestamp": 1795496252756,
+   "time": "2026-11-24 11:57:32",
+   "senderId": "100027048183398",
+   "senderName": "Nguyễn Tuấn Thịnh",
+   "type": "message",
+   "text": "ttin đây nha"
+  },
+  {
+   "id": "mid.$gAASbFao5wHSoPS_qNmiC-qmtpLeN",
+   "timestamp": 1795496256054,
+   "time": "2026-11-24 11:57:36",
+   "senderId": "100027048183398",
+   "senderName": "Nguyễn Tuấn Thịnh",
+   "type": "message",
+   "text": "Beatvn Hà Nội nha",
+   "reactions": [
+    {
+     "actorId": "100010090271153",
+     "actorName": "Huyền My",
+     "reaction": "❤"
+    }
+   ]
+  },
+  {
+   "id": "mid.$gAASbFao5wHSoPS_7iWiC-qydtKKZ",
+   "timestamp": 1795496260489,
+   "time": "2026-11-24 11:57:40",
+   "senderId": "100010090271153",
+   "senderName": "Huyền My",
+   "type": "message",
+   "text": "Dạ"
+  },
+  {
+   "id": "mid.$gAASbFao5wHSoPTVW0GiC_ATOpTUz",
+   "timestamp": 1795496611536,
+   "time": "2026-11-24 12:03:31",
+   "senderId": "100027048183398",
+   "senderName": "Nguyễn Tuấn Thịnh",
+   "type": "message",
+   "text": "xong a xin link nha"
+  },
+  {
+   "id": "mid.$gAASbFao5wHSoPTW5GWiC_BvY6FRc",
+   "timestamp": 1795496636697,
+   "time": "2026-11-24 12:03:56",
+   "senderId": "100010090271153",
+   "senderName": "Huyền My",
+   "type": "message",
+   "text": "Dạ"
+  },
+  {
+   "id": "mid.$gAASbFao5wHSoPUfvbmiDAKlyJx9q",
+   "timestamp": 1795497830254,
+   "time": "2026-11-24 12:23:50",
+   "senderId": "100010090271153",
+   "senderName": "Huyền My",
+   "type": "unsent",
+   "attachments": [
+    {
+     "description": "My đã xóa một tin nhắn",
+     "fbid": "ee.mid.$gAASbFao5wHSoPUfvbmiDAKlyJx9q",
+     "kind": "share",
+     "type": 7
+    }
+   ]
+  },
+  {
+   "id": "mid.$gAASbFao5wHSoPUhLt2iDAMAetosX",
+   "timestamp": 1795497853879,
+   "time": "2026-11-24 12:24:13",
+   "senderId": "100010090271153",
+   "senderName": "Huyền My",
+   "type": "message",
+   "text": "https://www.facebook.com/share/p/1AFXbbBp84/?mibextid=wwXIfr",
+   "attachments": [
+    {
+     "fbid": "ee.mid.$gAASbFao5wHSoPUhLt2iDAMAetosX",
+     "kind": "share",
+     "preview": "https://scontent.fhan2-4.fna.fbcdn.net/v/t39.30808-6/921965040_122147967441226487_4250035399454648001_n.jpg?stp=dst-jpg_s600x600_tt6\u0026_nc_cat=106\u0026_nc_map=urlgen_bucketless\u0026ccb=1-7\u0026_nc_sid=833d8c\u0026_nc_eui2=AeHGeaWkisQXaRqtp8mJXuaepEll_GQ8MIqkSWX8ZDwwimTO94AOm0gg9auKbM251kahF7T09NpLif32q3bOtngx\u0026_nc_ohc=dN6CCRw8BGsQ7kNvwHOdpyK\u0026_nc_oc=Adr-G7FXMnoZb-OitVxxCwoBY1UgHmAd5uHSorDkp6_qq0pOvPueOMdjg1aw5TMPO80\u0026_nc_ad=z-m\u0026_nc_cid=0\u0026_nc_zt=23\u0026_nc_ht=scontent.fhan2-4.fna\u0026_nc_gid=LR9g9cs2j120T0XSe19cfw\u0026_nc_ss=7a32e\u0026oh=00_AQRZ3dEAMtAUok7KNxGYA6nCAITqh08FxYZXpfKCqv22AA\u0026oe=6B0DBB19",
+     "subtitle": "Facebook",
+     "title": "NGAY LÚC NÀY TẠI COMPLEX TÂY SƠN!!!\n\nComplex Tây Sơn, nơi tập hợp rất nhiều anh em “có văn hoá” nhất hôm nay. \n\nMuốn biết mấy người anh em “có văn hoá” sẽ làm gì ở đây thì hãy thử tới “Mùa di sản” trải nghiệm nha. \n\nNgày văn hoá, đi Mùa di sản tìm hiểu về văn hoá thôi anh em! \n\n📍 Complex 01, số 29 ngách 31 ngõ 167 Tây Sơn, Hà Nội.\n⏰ 09h00 – 17h00, ngày 24/11/2026.\n🎟️ Miễn phí vé vào cổng.",
+     "type": 7
+    }
+   ]
+  },
+  {
+   "id": "mid.$gAASbFao5wHSoPUhSBGiDAMI3PkVi",
+   "timestamp": 1795497855492,
+   "time": "2026-11-24 12:24:15",
+   "senderId": "100010090271153",
+   "senderName": "Huyền My",
+   "type": "message",
+   "text": "Em gửi ạ"
+  },
+  {
+   "id": "mid.$gAASbFao5wHSoPVSCgmiDA8_G0kOX",
+   "timestamp": 1795498654338,
+   "time": "2026-11-24 12:37:34",
+   "senderId": "100027048183398",
+   "senderName": "Nguyễn Tuấn Thịnh",
+   "type": "message",
+   "text": "a xinh nha"
+  },
+  {
+   "id": "mid.$gAASbFao5wHSoPVfF4GiDBJ810r03",
+   "timestamp": 1795498868192,
+   "time": "2026-11-24 12:41:08",
+   "senderId": "100010090271153",
+   "senderName": "Huyền My",
+   "type": "message",
+   "text": "Dạ"
+  },
+  {
+   "id": "mid.$gAASbFao5wHSoPVgGaGiDBK9cF2kW",
+   "timestamp": 1795498884712,
+   "time": "2026-11-24 12:41:24",
+   "senderId": "100064619617019",
+   "senderName": "Xuân Bách",
+   "type": "message",
+   "text": "A xinh thật :))))",
+   "replyTo": {
+    "messageId": "mid.$gAASbFao5wHSoPVSCgmiDA8_G0kOX",
+    "text": "a xinh nha",
+    "senderId": "100027048183398",
+    "senderName": "Nguyễn Tuấn Thịnh"
+   }
+  },
+  {
+   "id": "mid.$gAASbFao5wHSoPVgwcWiDBLnYWqfQ",
+   "timestamp": 1795498895473,
+   "time": "2026-11-24 12:41:35",
+   "senderId": "100010090271153",
+   "senderName": "Huyền My",
+   "type": "message",
+   "text": ":)))))",
+   "replyTo": {
+    "messageId": "mid.$gAASbFao5wHSoPVgGaGiDBK9cF2kW",
+    "text": "A xinh thật :))))",
+    "senderId": "100064619617019",
+    "senderName": "Xuân Bách"
+   }
+  },
+  {
+   "id": "mid.$gAASbFao5wHSoPVg3OGiDBLtZ_Ef_",
+   "timestamp": 1795498897208,
+   "time": "2026-11-24 12:41:37",
+   "senderId": "100064619617019",
+   "senderName": "Xuân Bách",
+   "type": "message",
+   "attachments": [
+    {
+     "fbid": "1171893889117416",
+     "filename": "gif-1171893889117416",
+     "kind": "file",
+     "mimeType": "video/mp4",
+     "preview": "https://cdn.fbsbx.com/v/t59.2708-21/927468026_1129226956383419_5439560923915676052_n.webp?_nc_cat=107\u0026ccb=1-7\u0026_nc_sid=de7c13\u0026_nc_eui2=AeGgSTXPmyw9OvBeJfJeL5OW9akTmWo45cL1qROZajjlwphbIGnSFSBmbFqS5nxJEVTJzXCx3CviRIBp-la3nsUJ\u0026_nc_ohc=CbwHfaHliTcQ7kNvwEpBenT\u0026_nc_oc=AdrzDuQ5XtVW6Slsvs8it-78fG1mVKIDcmTanXN3VFTrPKiEGYRxzEniNPcBwOYfTPg\u0026_nc_ad=z-m\u0026_nc_cid=0\u0026_nc_zt=7\u0026_nc_ht=cdn.fbsbx.com\u0026_nc_gid=LR9g9cs2j120T0XSe19cfw\u0026_nc_ss=7a32e\u0026oh=03_Q7cD7AGLhFnTXSmCYWY40kSQ4wkGKWnH1gE2erC0rt1-YQHPhA\u0026oe=6B09D3DF",
+     "type": 3,
+     "url": "https://cdn.fbsbx.com/v/t59.2708-21/928731033_1129226959716752_1374842428562023811_n.mp4?_nc_cat=106\u0026ccb=1-7\u0026_nc_sid=c96ad7\u0026_nc_eui2=AeHfSnwyJgrx-WHnD8OqiqsqKhmGDO5VS8UqGYYM7lVLxRAtE9dlJceajRBTo_aTWjnXsJ_HbysQ5DeyNE46984c\u0026_nc_ohc=jhiE1d61ghwQ7kNvwFQWDcX\u0026_nc_oc=Adqo5AvkyssPAe1gZtkhEesTv6Lvplh0XNs2zGxoYhIRPayaAhbUOB35j1GnnSU25YE\u0026_nc_ad=z-m\u0026_nc_cid=0\u0026_nc_zt=28\u0026_nc_ht=cdn.fbsbx.com\u0026_nc_gid=LR9g9cs2j120T0XSe19cfw\u0026_nc_ss=7a32e\u0026oh=03_Q7cD7AFe98YdYgR57kEB1hs85M2-P9FBDJC1hBsq1TOfiRZH9A\u0026oe=6B09CF5F"
+    }
+   ]
+  },
+  {
+   "id": "mid.$gAASbFao5wHSoPVhq2GiDBMhyTxSG",
+   "timestamp": 1795498910424,
+   "time": "2026-11-24 12:41:50",
+   "senderId": "100010090271153",
+   "senderName": "Huyền My",
+   "type": "message",
+   "text": "Con quỷ :)))"
+  }
+ ]
+}

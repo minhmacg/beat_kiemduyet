@@ -1,0 +1,428 @@
+{
+ "threadId": "7136316853048015",
+ "threadName": "Chốt Chặn Policy - Branding",
+ "exportedAt": "2026-11-26T07:25:15Z",
+ "since": "2026-11-01 00:00:00",
+ "reachedBeginning": false,
+ "stopReason": "done-date",
+ "historyLoadedBackTo": "2026-10-20 18:35:21",
+ "messageCount": 10,
+ "participants": [
+  {
+   "id": "100000490872329",
+   "name": "Hai Anhh"
+  },
+  {
+   "id": "100003160701763",
+   "name": "Tuấn Dũng"
+  },
+  {
+   "id": "100003921541590",
+   "name": "Minh Vũ"
+  },
+  {
+   "id": "100006598475452",
+   "name": "Vũ Ngọc Vân"
+  },
+  {
+   "id": "100007077636120",
+   "name": "Khanh Ly"
+  },
+  {
+   "id": "100007084146596",
+   "name": "Tuấn Dũng"
+  },
+  {
+   "id": "100007674905827",
+   "name": "Minh"
+  },
+  {
+   "id": "100012635340349",
+   "name": "Nguyễn Hằng"
+  },
+  {
+   "id": "100014377695866",
+   "name": "Dương Nguyễn"
+  },
+  {
+   "id": "100016261997143",
+   "name": "Ngo Duc Anh"
+  },
+  {
+   "id": "100016760869413",
+   "name": "Người dùng Facebook"
+  },
+  {
+   "id": "100024137181293",
+   "name": "Nguyễn Hưng"
+  },
+  {
+   "id": "61592063304975",
+   "name": "Người dùng Facebook"
+  }
+ ],
+ "messages": [
+  {
+   "id": "mid.$gABlacT8H0s-nzRriYWhm9WUN8Y4Y",
+   "timestamp": 1793615829601,
+   "time": "2026-11-02 17:37:09",
+   "senderId": "100012635340349",
+   "senderName": "Nguyễn Hằng",
+   "type": "message",
+   "text": "Các a check giúp e bài air fb ạ @Minh Vũ@Nguyễn Hưng@Dương Nguyễn https://docs.google.com/document/d/1JW2YyWwXbGkYfsMqjCXyWcHmXKXtidMQs7Lmyp2l8kY/edit?tab=t.by0qv6k84qoy",
+   "mentions": [
+    {
+     "userId": "100003921541590",
+     "name": "Minh Vũ",
+     "offset": 32,
+     "length": 8
+    },
+    {
+     "userId": "100024137181293",
+     "name": "Nguyễn Hưng",
+     "offset": 40,
+     "length": 12
+    },
+    {
+     "userId": "100014377695866",
+     "name": "Dương Nguyễn",
+     "offset": 52,
+     "length": 13
+    }
+   ],
+   "attachments": [
+    {
+     "fbid": "ee.mid.$gABlacT8H0s-nzRriYWhm9WUN8Y4Y",
+     "kind": "share",
+     "preview": "https://external.fhan2-4.fna.fbcdn.net/emg1/v/t13/1590876027614291073?_nc_oc=AdotxptSJxolTLHHvkUzIdtRwMYh-oorKbxoh4Hl1g_Ff6TLqOciDkkbN5Aewci-DPY\u0026url=https%3A%2F%2Flh7-us.googleusercontent.com%2Fdocs%2FAHkbwyKjBDE_OB8IBUoarviCwPIDZFhcn-IkVrC0wq8NtWryrj2o7fSz8P2BCpxx201cfSb5Ym7Q4ZdFExpcqWT0Uf9O_RSWHOFdkjZmF_5gyWnKeieJVfGt%3Dw1200-h630-p\u0026fb_obo=1\u0026utld=googleusercontent.com\u0026_nc_sid=c24604\u0026_nc_ht=external.fhan2-4.fna.fbcdn.net\u0026stp=c0.5000x0.5000f_dst-emg0_p480x251_q75_tt6\u0026ccb=18-1\u0026_nc_gid=th7xkkJg1GokMZTw_IJumA\u0026_nc_ad=z-m\u0026_nc_cid=0\u0026_nc_zt=3\u0026_nc_eui2=AeEjPN21wxAHb6nsPbWkwFULJiatdJsM_a4mJq10mwz9rigVdtfZz1rZjuGdbmDlYfZoNqlqnbyY-rxNxuqZ8nVt\u0026_nc_enc=Ui0PcaRBkdAa0sUsrQMmi5y5Gg66KzIfOl-D9V16ZrrnWOtcKNSOKr1RrYC_emtO-X3L1SZP47oTF7Vw\u0026oh=06_Q3_FAXREqC4svG8aD7yxK2Apls_5o8GX6ER2RYf4RzF-vmdc\u0026oe=6B09CFC2",
+     "subtitle": "docs.google.com",
+     "title": "BEAT NETWORK",
+     "type": 7
+    },
+    {
+     "fbid": "ee.mid.$gABlacT8H0s-nzRriYWhm9WUN8Y4Y",
+     "kind": "item",
+     "preview": "https://external.fhan2-4.fna.fbcdn.net/emg1/v/t13/1590876027614291073?_nc_oc=AdotxptSJxolTLHHvkUzIdtRwMYh-oorKbxoh4Hl1g_Ff6TLqOciDkkbN5Aewci-DPY\u0026url=https%3A%2F%2Flh7-us.googleusercontent.com%2Fdocs%2FAHkbwyKjBDE_OB8IBUoarviCwPIDZFhcn-IkVrC0wq8NtWryrj2o7fSz8P2BCpxx201cfSb5Ym7Q4ZdFExpcqWT0Uf9O_RSWHOFdkjZmF_5gyWnKeieJVfGt%3Dw1200-h630-p\u0026fb_obo=1\u0026utld=googleusercontent.com\u0026_nc_sid=c24604\u0026_nc_ht=external.fhan2-4.fna.fbcdn.net\u0026stp=c0.5000x0.5000f_dst-emg0_p480x251_q75_tt6\u0026ccb=18-1\u0026_nc_gid=th7xkkJg1GokMZTw_IJumA\u0026_nc_ad=z-m\u0026_nc_cid=0\u0026_nc_zt=3\u0026_nc_eui2=AeEjPN21wxAHb6nsPbWkwFULJiatdJsM_a4mJq10mwz9rigVdtfZz1rZjuGdbmDlYfZoNqlqnbyY-rxNxuqZ8nVt\u0026_nc_enc=Urum4OB4emGB2uZ1BPDlRJJdc9YvRY1bYY260PbFaxNlknqjTryTgR7kfLNbzUkwfULkZ4AqOxuuCVdQ\u0026oh=06_Q3_FAY7l1bFIxbovCgsVyl65zqEyVgTSI9mr5ca13YLUoXT_\u0026oe=6B09CFC2",
+     "title": "BEAT NETWORK"
+    }
+   ],
+   "reactions": [
+    {
+     "actorId": "100024137181293",
+     "actorName": "Nguyễn Hưng",
+     "reaction": "👍"
+    }
+   ]
+  },
+  {
+   "id": "mid.$gABlacT8H0s-nzR7LpWhm9l7jI2uK",
+   "timestamp": 1793616085925,
+   "time": "2026-11-02 17:41:25",
+   "senderId": "100024137181293",
+   "senderName": "Nguyễn Hưng",
+   "type": "message",
+   "stickerId": "369239263222822",
+   "replyTo": {
+    "messageId": "mid.$gABlacT8H0s-nzRriYWhm9WUN8Y4Y",
+    "text": "Các a check giúp e bài air fb ạ @Minh Vũ@Nguyễn Hưng@Dương Nguyễn https://docs.google.com/document/d/1JW2YyWwXbGkYfsMqjCXyWcHmXKXtidMQs7Lmyp2l8kY/edit?tab=t.by0qv6k84qoy",
+    "senderId": "100012635340349",
+    "senderName": "Nguyễn Hằng"
+   },
+   "attachments": [
+    {
+     "fbid": "369239263222822",
+     "kind": "sticker",
+     "label": "Like, thumbs up",
+     "preview": "https://scontent.fhan2-4.fna.fbcdn.net/v/t39.1997-6/39178562_1505197616293642_5411344281094848512_n.png?_nc_cat=1\u0026ccb=1-7\u0026_nc_sid=ba09c1\u0026_nc_eui2=AeEHOkNOkVuDHjuF-yq7VUAeTGXlyML-tShMZeXIwv61KPJKDTnPJG59-xaOET7b-Etl7oGm9kRHJBZCn6Tc3lb2\u0026_nc_ohc=pQAOIBMld9IQ7kNvwEnm15Y\u0026_nc_oc=Adr2mkiuTlj4YdgrlkaR3JY5nJhfGlAcwjCiIhfTV5LXca6oWLOVOMfCjvJ1LsIT_to\u0026_nc_ad=z-m\u0026_nc_cid=0\u0026_nc_zt=26\u0026_nc_ht=scontent.fhan2-4.fna\u0026_nc_gid=th7xkkJg1GokMZTw_IJumA\u0026_nc_ss=7a32e\u0026oh=00_AQQl1kBTNTKgGp6hoQ5P7LXHX9niuL6zrRw27eBzd8pFTw\u0026oe=6B0DC2CB",
+     "url": "https://scontent.fhan2-4.fna.fbcdn.net/v/t39.1997-6/39219952_1505096246303779_1177236259362308096_n.webp?stp=cp0_dst-webp\u0026_nc_cat=1\u0026ccb=1-7\u0026_nc_sid=1176f5\u0026_nc_eui2=AeEaQc_AIQ9xu0WikaUlJ6dTIwoBq0o_RkgjCgGrSj9GSG0j2ptCJ20NLeCTUG_jVhSUpDyyqycY7m6rEGtaWJyC\u0026_nc_ohc=1kYaPOESo5MQ7kNvwExbC01\u0026_nc_oc=Ado0x8sSgv11J5nUX0Aad-iiqiEYjNdzFehn8PVpi9tqv2uooaadO3NOigy-XGTycC0\u0026_nc_ad=z-m\u0026_nc_cid=0\u0026_nc_zt=26\u0026_nc_ht=scontent.fhan2-4.fna\u0026_nc_gid=th7xkkJg1GokMZTw_IJumA\u0026_nc_ss=7a32e\u0026oh=00_AQSZypG8dz_cGryJTOqeY52gEVVt6PwwTfOnn3R_o28WEQ\u0026oe=6B0DBE51"
+    }
+   ]
+  },
+  {
+   "id": "mid.$gABlacT8H0s-n15JWZ2hpk0HmpnoO",
+   "timestamp": 1793791430247,
+   "time": "2026-11-04 18:23:50",
+   "senderId": "100012635340349",
+   "senderName": "Nguyễn Hằng",
+   "type": "message",
+   "text": "các a check giúp e bài air fb lun ạ @Minh Vũ@Nguyễn Hưng@Dương Nguyễn https://docs.google.com/document/d/1JW2YyWwXbGkYfsMqjCXyWcHmXKXtidMQs7Lmyp2l8kY/edit?tab=t.vqkyqvw7fz0h",
+   "mentions": [
+    {
+     "userId": "100003921541590",
+     "name": "Minh Vũ",
+     "offset": 36,
+     "length": 8
+    },
+    {
+     "userId": "100024137181293",
+     "name": "Nguyễn Hưng",
+     "offset": 44,
+     "length": 12
+    },
+    {
+     "userId": "100014377695866",
+     "name": "Dương Nguyễn",
+     "offset": 56,
+     "length": 13
+    }
+   ],
+   "attachments": [
+    {
+     "fbid": "ee.mid.$gABlacT8H0s-n15JWZ2hpk0HmpnoO",
+     "kind": "share",
+     "preview": "https://external.fhan2-4.fna.fbcdn.net/emg1/v/t13/9337005687467479919?_nc_oc=Adodv9h_dvVlVlQ01QkKr7f-AKupN2BFln7WEAEX_Cby78plLQzwKGCX34xGXEy4EeM\u0026url=https%3A%2F%2Flh7-us.googleusercontent.com%2Fdocs%2FAHkbwyK6jEDLIZ2Ugsf-iUSgHuFrtYywqDz0QQpxNN6sVC5byfbGABzZDnGtXKGU4rHrtRHkBzU1EVd_OzZVWFm0C5docodBfZ6ELWMv0EzpF2pmtr26z-Wt%3Dw1200-h630-p\u0026fb_obo=1\u0026utld=googleusercontent.com\u0026_nc_sid=c24604\u0026_nc_ht=external.fhan2-4.fna.fbcdn.net\u0026stp=c0.5000x0.5000f_dst-emg0_p480x251_q75_tt6\u0026ccb=18-1\u0026_nc_gid=th7xkkJg1GokMZTw_IJumA\u0026_nc_ad=z-m\u0026_nc_cid=0\u0026_nc_zt=3\u0026_nc_eui2=AeHZvGdPkTyNTZKTmhznnJcJUUONk6E6_UlRQ42ToTr9SbDQRpyFyKvgJUcxmOtE5H9PPrRBWTnIWG1Lv_257Q6v\u0026oh=06_Q3_FAYuDmjV_KWoe4SqAO-0RjQHTbqZt5rQMDJjczjJ19fps\u0026oe=6B09CD47",
+     "subtitle": "docs.google.com",
+     "title": "BEAT NETWORK",
+     "type": 7
+    }
+   ],
+   "reactions": [
+    {
+     "actorId": "100003921541590",
+     "actorName": "Minh Vũ",
+     "reaction": "👍"
+    }
+   ]
+  },
+  {
+   "id": "mid.$gABlacT8H0s-n15LSfGhpk2GIZexp",
+   "timestamp": 1793791462012,
+   "time": "2026-11-04 18:24:22",
+   "senderId": "100003921541590",
+   "senderName": "Minh Vũ",
+   "type": "message",
+   "stickerId": "369239263222822",
+   "replyTo": {
+    "messageId": "mid.$gABlacT8H0s-n15JWZ2hpk0HmpnoO",
+    "text": "các a check giúp e bài air fb lun ạ @Minh Vũ@Nguyễn Hưng@Dương Nguyễn https://docs.google.com/document/d/1JW2YyWwXbGkYfsMqjCXyWcHmXKXtidMQs7Lmyp2l8kY/edit?tab=t.vqkyqvw7fz0h",
+    "senderId": "100012635340349",
+    "senderName": "Nguyễn Hằng"
+   },
+   "attachments": [
+    {
+     "fbid": "369239263222822",
+     "kind": "sticker",
+     "label": "Like, thumbs up",
+     "preview": "https://scontent.fhan2-4.fna.fbcdn.net/v/t39.1997-6/39178562_1505197616293642_5411344281094848512_n.png?_nc_cat=1\u0026ccb=1-7\u0026_nc_sid=ba09c1\u0026_nc_eui2=AeEHOkNOkVuDHjuF-yq7VUAeTGXlyML-tShMZeXIwv61KPJKDTnPJG59-xaOET7b-Etl7oGm9kRHJBZCn6Tc3lb2\u0026_nc_ohc=pQAOIBMld9IQ7kNvwEnm15Y\u0026_nc_oc=Adr2mkiuTlj4YdgrlkaR3JY5nJhfGlAcwjCiIhfTV5LXca6oWLOVOMfCjvJ1LsIT_to\u0026_nc_ad=z-m\u0026_nc_cid=0\u0026_nc_zt=26\u0026_nc_ht=scontent.fhan2-4.fna\u0026_nc_gid=th7xkkJg1GokMZTw_IJumA\u0026_nc_ss=7a32e\u0026oh=00_AQQl1kBTNTKgGp6hoQ5P7LXHX9niuL6zrRw27eBzd8pFTw\u0026oe=6B0DC2CB",
+     "url": "https://scontent.fhan2-4.fna.fbcdn.net/v/t39.1997-6/39219952_1505096246303779_1177236259362308096_n.webp?stp=cp0_dst-webp\u0026_nc_cat=1\u0026ccb=1-7\u0026_nc_sid=1176f5\u0026_nc_eui2=AeEaQc_AIQ9xu0WikaUlJ6dTIwoBq0o_RkgjCgGrSj9GSG0j2ptCJ20NLeCTUG_jVhSUpDyyqycY7m6rEGtaWJyC\u0026_nc_ohc=1kYaPOESo5MQ7kNvwExbC01\u0026_nc_oc=Ado0x8sSgv11J5nUX0Aad-iiqiEYjNdzFehn8PVpi9tqv2uooaadO3NOigy-XGTycC0\u0026_nc_ad=z-m\u0026_nc_cid=0\u0026_nc_zt=26\u0026_nc_ht=scontent.fhan2-4.fna\u0026_nc_gid=th7xkkJg1GokMZTw_IJumA\u0026_nc_ss=7a32e\u0026oh=00_AQSZypG8dz_cGryJTOqeY52gEVVt6PwwTfOnn3R_o28WEQ\u0026oe=6B0DBE51"
+    }
+   ]
+  },
+  {
+   "id": "mid.$gABlacT8H0s-oBewOvGh1KbCmy0wb",
+   "timestamp": 1794569062076,
+   "time": "2026-11-13 18:24:22",
+   "senderId": "100012635340349",
+   "senderName": "Nguyễn Hằng",
+   "type": "message",
+   "text": "Các a check giúp e bài air fb lun ạ @Minh Vũ@Nguyễn Hưng@Dương Nguyễn https://docs.google.com/document/d/1JW2YyWwXbGkYfsMqjCXyWcHmXKXtidMQs7Lmyp2l8kY/edit?tab=t.ibyouamurxm2",
+   "mentions": [
+    {
+     "userId": "100003921541590",
+     "name": "Minh Vũ",
+     "offset": 36,
+     "length": 8
+    },
+    {
+     "userId": "100024137181293",
+     "name": "Nguyễn Hưng",
+     "offset": 44,
+     "length": 12
+    },
+    {
+     "userId": "100014377695866",
+     "name": "Dương Nguyễn",
+     "offset": 56,
+     "length": 13
+    }
+   ],
+   "attachments": [
+    {
+     "fbid": "ee.mid.$gABlacT8H0s-oBewOvGh1KbCmy0wb",
+     "kind": "share",
+     "preview": "https://external.fhan2-4.fna.fbcdn.net/emg1/v/t13/9258860019376204035?_nc_oc=Adqh4CULepjaNDIp03JZwLJ9BSax6Bja4bBYm4a9InQCUsjXaGt_IPoonyqu-WpYCFo\u0026url=https%3A%2F%2Flh7-us.googleusercontent.com%2Fdocs%2FAHkbwyIhJovRPPHMG2fLA28xcsoCFTcU80qwEvjYoLZeYZ6_-X8sqFAmx9n2j2RIDWGVVg3wzMl4Z2IZ6Txcgez0dZpz65eVvnNEMfFOV-0iPR7NscFyUOJq%3Dw1200-h630-p\u0026fb_obo=1\u0026utld=googleusercontent.com\u0026_nc_sid=c24604\u0026_nc_ht=external.fhan2-4.fna.fbcdn.net\u0026stp=c0.5000x0.5000f_dst-emg0_p480x251_q75_tt6\u0026ccb=18-1\u0026_nc_gid=th7xkkJg1GokMZTw_IJumA\u0026_nc_ad=z-m\u0026_nc_cid=0\u0026_nc_zt=3\u0026_nc_eui2=AeFBUgM_i3mR5HRhZYfEEOr5IePLCNZI9aoh48sI1kj1qpn0lCHQiCMcruSZprW4Nd2b3rdE4MU4jEDrgSE54THZ\u0026_nc_enc=Un_Dwy7y0wiMDptkKhM4OPa4YBWKHrmKhTJtHPzzbX3vnVpNY1w_2vZQJVL_UWZObppbwHyl6XybjIzp\u0026oh=06_Q3_FAb6CThLw6v7ufqFVbZb_CWPWrqDqosJjxFjBkovKYm3a\u0026oe=6B09B0F5",
+     "subtitle": "docs.google.com",
+     "title": "BEAT NETWORK",
+     "type": 7
+    },
+    {
+     "fbid": "ee.mid.$gABlacT8H0s-oBewOvGh1KbCmy0wb",
+     "kind": "item",
+     "preview": "https://external.fhan2-4.fna.fbcdn.net/emg1/v/t13/9258860019376204035?_nc_oc=Adqh4CULepjaNDIp03JZwLJ9BSax6Bja4bBYm4a9InQCUsjXaGt_IPoonyqu-WpYCFo\u0026url=https%3A%2F%2Flh7-us.googleusercontent.com%2Fdocs%2FAHkbwyIhJovRPPHMG2fLA28xcsoCFTcU80qwEvjYoLZeYZ6_-X8sqFAmx9n2j2RIDWGVVg3wzMl4Z2IZ6Txcgez0dZpz65eVvnNEMfFOV-0iPR7NscFyUOJq%3Dw1200-h630-p\u0026fb_obo=1\u0026utld=googleusercontent.com\u0026_nc_sid=c24604\u0026_nc_ht=external.fhan2-4.fna.fbcdn.net\u0026stp=c0.5000x0.5000f_dst-emg0_p480x251_q75_tt6\u0026ccb=18-1\u0026_nc_gid=th7xkkJg1GokMZTw_IJumA\u0026_nc_ad=z-m\u0026_nc_cid=0\u0026_nc_zt=3\u0026_nc_eui2=AeFBUgM_i3mR5HRhZYfEEOr5IePLCNZI9aoh48sI1kj1qpn0lCHQiCMcruSZprW4Nd2b3rdE4MU4jEDrgSE54THZ\u0026_nc_enc=UiuqyxN-qM0n3qOGhKvG3fqABwX703b-dk5T6c2uiJ9igXKnP6pLAHD2CUDk-FajQdEDeBJiF-eha8zH\u0026oh=06_Q3_FATwEk_J_IV49YMbI-d4FLIA0XGExdD4M7lqkw1nko8Zr\u0026oe=6B09B0F5",
+     "title": "BEAT NETWORK"
+    }
+   ],
+   "reactions": [
+    {
+     "actorId": "100024137181293",
+     "actorName": "Nguyễn Hưng",
+     "reaction": "👍"
+    }
+   ]
+  },
+  {
+   "id": "mid.$gABlacT8H0s-oBe49HWh1KjznXdF4",
+   "timestamp": 1794569205021,
+   "time": "2026-11-13 18:26:45",
+   "senderId": "100024137181293",
+   "senderName": "Nguyễn Hưng",
+   "type": "message",
+   "stickerId": "369239263222822",
+   "replyTo": {
+    "messageId": "mid.$gABlacT8H0s-oBewOvGh1KbCmy0wb",
+    "text": "Các a check giúp e bài air fb lun ạ @Minh Vũ@Nguyễn Hưng@Dương Nguyễn https://docs.google.com/document/d/1JW2YyWwXbGkYfsMqjCXyWcHmXKXtidMQs7Lmyp2l8kY/edit?tab=t.ibyouamurxm2",
+    "senderId": "100012635340349",
+    "senderName": "Nguyễn Hằng"
+   },
+   "attachments": [
+    {
+     "fbid": "369239263222822",
+     "kind": "sticker",
+     "label": "Like, thumbs up",
+     "preview": "https://scontent.fhan2-4.fna.fbcdn.net/v/t39.1997-6/39178562_1505197616293642_5411344281094848512_n.png?_nc_cat=1\u0026ccb=1-7\u0026_nc_sid=ba09c1\u0026_nc_eui2=AeEHOkNOkVuDHjuF-yq7VUAeTGXlyML-tShMZeXIwv61KPJKDTnPJG59-xaOET7b-Etl7oGm9kRHJBZCn6Tc3lb2\u0026_nc_ohc=pQAOIBMld9IQ7kNvwEnm15Y\u0026_nc_oc=Adr2mkiuTlj4YdgrlkaR3JY5nJhfGlAcwjCiIhfTV5LXca6oWLOVOMfCjvJ1LsIT_to\u0026_nc_ad=z-m\u0026_nc_cid=0\u0026_nc_zt=26\u0026_nc_ht=scontent.fhan2-4.fna\u0026_nc_gid=th7xkkJg1GokMZTw_IJumA\u0026_nc_ss=7a32e\u0026oh=00_AQQl1kBTNTKgGp6hoQ5P7LXHX9niuL6zrRw27eBzd8pFTw\u0026oe=6B0DC2CB",
+     "url": "https://scontent.fhan2-4.fna.fbcdn.net/v/t39.1997-6/39219952_1505096246303779_1177236259362308096_n.webp?stp=cp0_dst-webp\u0026_nc_cat=1\u0026ccb=1-7\u0026_nc_sid=1176f5\u0026_nc_eui2=AeEaQc_AIQ9xu0WikaUlJ6dTIwoBq0o_RkgjCgGrSj9GSG0j2ptCJ20NLeCTUG_jVhSUpDyyqycY7m6rEGtaWJyC\u0026_nc_ohc=1kYaPOESo5MQ7kNvwExbC01\u0026_nc_oc=Ado0x8sSgv11J5nUX0Aad-iiqiEYjNdzFehn8PVpi9tqv2uooaadO3NOigy-XGTycC0\u0026_nc_ad=z-m\u0026_nc_cid=0\u0026_nc_zt=26\u0026_nc_ht=scontent.fhan2-4.fna\u0026_nc_gid=th7xkkJg1GokMZTw_IJumA\u0026_nc_ss=7a32e\u0026oh=00_AQSZypG8dz_cGryJTOqeY52gEVVt6PwwTfOnn3R_o28WEQ\u0026oe=6B0DBE51"
+    }
+   ]
+  },
+  {
+   "id": "mid.$gABlacT8H0s-oGgCmpGh6LtZeF9rF",
+   "timestamp": 1794905956004,
+   "time": "2026-11-17 15:59:16",
+   "senderId": "100012635340349",
+   "senderName": "Nguyễn Hằng",
+   "type": "message",
+   "text": "Các a check giúp e bài air fb tối nay ạ @Minh Vũ@Nguyễn Hưng@Dương Nguyễn https://docs.google.com/document/d/1JW2YyWwXbGkYfsMqjCXyWcHmXKXtidMQs7Lmyp2l8kY/edit?tab=t.by0qv6k84qoy",
+   "mentions": [
+    {
+     "userId": "100003921541590",
+     "name": "Minh Vũ",
+     "offset": 40,
+     "length": 8
+    },
+    {
+     "userId": "100024137181293",
+     "name": "Nguyễn Hưng",
+     "offset": 48,
+     "length": 12
+    },
+    {
+     "userId": "100014377695866",
+     "name": "Dương Nguyễn",
+     "offset": 60,
+     "length": 13
+    }
+   ],
+   "attachments": [
+    {
+     "fbid": "ee.mid.$gABlacT8H0s-oGgCmpGh6LtZeF9rF",
+     "kind": "share",
+     "preview": "https://external.fhan2-4.fna.fbcdn.net/emg1/v/t13/14609346747079349896?_nc_oc=Adq5-Qm5dopTsLBUNgOhZ7FUFLR7d5-6DGHK2lPWYptOYLvcEGSpy29KNbdMM2Bp5G0\u0026url=https%3A%2F%2Flh7-us.googleusercontent.com%2Fdocs%2FAHkbwyJiqIgLRlxffmTt0JpepoGQbeq9io3c0zD7UOwZj1rxPJ6JPc1TzTp2ZNSpny4EZ3S-nFB-0zpCmgpe-yPTNi2uuBkysINnzA3FFmW6zIbAP_f2s64P%3Dw1200-h630-p\u0026fb_obo=1\u0026utld=googleusercontent.com\u0026_nc_sid=c24604\u0026_nc_ht=external.fhan2-4.fna.fbcdn.net\u0026stp=c0.5000x0.5000f_dst-emg0_p480x251_q75_tt6\u0026ccb=18-1\u0026_nc_gid=th7xkkJg1GokMZTw_IJumA\u0026_nc_ad=z-m\u0026_nc_cid=0\u0026_nc_zt=3\u0026_nc_eui2=AeGUj-oSJ7Kv1Tf1kIz3NQvyxRlmOwzHdL7FGWY7DMd0vupQy9W80qpw89xjCQUPobKMZbu0QgVnzhXGatttYDu8\u0026oh=06_Q3_FAaPR5fdXz66NGPybdhkinnm9YEwVeJuZYt1LatpI8zxR\u0026oe=6B09D65B",
+     "subtitle": "docs.google.com",
+     "title": "BEAT NETWORK",
+     "type": 7
+    }
+   ],
+   "reactions": [
+    {
+     "actorId": "100003921541590",
+     "actorName": "Minh Vũ",
+     "reaction": "👍"
+    }
+   ]
+  },
+  {
+   "id": "mid.$gABlacT8H0s-oGgmK2Wh6MRBAGnEt",
+   "timestamp": 1794906538713,
+   "time": "2026-11-17 16:08:58",
+   "senderId": "100003921541590",
+   "senderName": "Minh Vũ",
+   "type": "message",
+   "stickerId": "369239263222822",
+   "replyTo": {
+    "messageId": "mid.$gABlacT8H0s-oGgCmpGh6LtZeF9rF",
+    "text": "Các a check giúp e bài air fb tối nay ạ @Minh Vũ@Nguyễn Hưng@Dương Nguyễn https://docs.google.com/document/d/1JW2YyWwXbGkYfsMqjCXyWcHmXKXtidMQs7Lmyp2l8kY/edit?tab=t.by0qv6k84qoy",
+    "senderId": "100012635340349",
+    "senderName": "Nguyễn Hằng"
+   },
+   "attachments": [
+    {
+     "fbid": "369239263222822",
+     "kind": "sticker",
+     "label": "Like, thumbs up",
+     "preview": "https://scontent.fhan2-4.fna.fbcdn.net/v/t39.1997-6/39178562_1505197616293642_5411344281094848512_n.png?_nc_cat=1\u0026ccb=1-7\u0026_nc_sid=ba09c1\u0026_nc_eui2=AeEHOkNOkVuDHjuF-yq7VUAeTGXlyML-tShMZeXIwv61KPJKDTnPJG59-xaOET7b-Etl7oGm9kRHJBZCn6Tc3lb2\u0026_nc_ohc=pQAOIBMld9IQ7kNvwEnm15Y\u0026_nc_oc=Adr2mkiuTlj4YdgrlkaR3JY5nJhfGlAcwjCiIhfTV5LXca6oWLOVOMfCjvJ1LsIT_to\u0026_nc_ad=z-m\u0026_nc_cid=0\u0026_nc_zt=26\u0026_nc_ht=scontent.fhan2-4.fna\u0026_nc_gid=th7xkkJg1GokMZTw_IJumA\u0026_nc_ss=7a32e\u0026oh=00_AQQl1kBTNTKgGp6hoQ5P7LXHX9niuL6zrRw27eBzd8pFTw\u0026oe=6B0DC2CB",
+     "url": "https://scontent.fhan2-4.fna.fbcdn.net/v/t39.1997-6/39219952_1505096246303779_1177236259362308096_n.webp?stp=cp0_dst-webp\u0026_nc_cat=1\u0026ccb=1-7\u0026_nc_sid=1176f5\u0026_nc_eui2=AeEaQc_AIQ9xu0WikaUlJ6dTIwoBq0o_RkgjCgGrSj9GSG0j2ptCJ20NLeCTUG_jVhSUpDyyqycY7m6rEGtaWJyC\u0026_nc_ohc=1kYaPOESo5MQ7kNvwExbC01\u0026_nc_oc=Ado0x8sSgv11J5nUX0Aad-iiqiEYjNdzFehn8PVpi9tqv2uooaadO3NOigy-XGTycC0\u0026_nc_ad=z-m\u0026_nc_cid=0\u0026_nc_zt=26\u0026_nc_ht=scontent.fhan2-4.fna\u0026_nc_gid=th7xkkJg1GokMZTw_IJumA\u0026_nc_ss=7a32e\u0026oh=00_AQSZypG8dz_cGryJTOqeY52gEVVt6PwwTfOnn3R_o28WEQ\u0026oe=6B0DBE51"
+    }
+   ]
+  },
+  {
+   "id": "mid.$gABlacT8H0s-oKgDDd2h-Lt1Olkf5",
+   "timestamp": 1795174398839,
+   "time": "2026-11-20 18:33:18",
+   "senderId": "100012635340349",
+   "senderName": "Nguyễn Hằng",
+   "type": "message",
+   "text": "Các a check giúp e bài air fb tối nay ạ @Minh Vũ@Nguyễn Hưng@Dương Nguyễn https://docs.google.com/document/d/1JW2YyWwXbGkYfsMqjCXyWcHmXKXtidMQs7Lmyp2l8kY/edit?tab=t.by0qv6k84qoy",
+   "mentions": [
+    {
+     "userId": "100003921541590",
+     "name": "Minh Vũ",
+     "offset": 40,
+     "length": 8
+    },
+    {
+     "userId": "100024137181293",
+     "name": "Nguyễn Hưng",
+     "offset": 48,
+     "length": 12
+    },
+    {
+     "userId": "100014377695866",
+     "name": "Dương Nguyễn",
+     "offset": 60,
+     "length": 13
+    }
+   ],
+   "attachments": [
+    {
+     "fbid": "ee.mid.$gABlacT8H0s-oKgDDd2h-Lt1Olkf5",
+     "kind": "share",
+     "preview": "https://external.fhan2-4.fna.fbcdn.net/emg1/v/t13/15250044741730832935?_nc_oc=Ado7Jw5u2tcFc0DHXB0jjW5UqPatSs-55FMM0hyOEWLQ6zwV5cU7jZscIgu4A44xpew\u0026url=https%3A%2F%2Flh7-us.googleusercontent.com%2Fdocs%2FAHkbwyKbHVk5ICodruZATn7dQ_kbi38epH10jgylYja0JOiWXNlTWftObeh6kq_IlVP03XFwOPdkewMuPADYE8h8U7aun0b_l1MLl9vK8oTOKkYHrxdbPYCm%3Dw1200-h630-p\u0026fb_obo=1\u0026utld=googleusercontent.com\u0026_nc_sid=c24604\u0026_nc_ht=external.fhan2-4.fna.fbcdn.net\u0026stp=c0.5000x0.5000f_dst-emg0_p480x251_q75_tt6\u0026ccb=18-1\u0026_nc_gid=th7xkkJg1GokMZTw_IJumA\u0026_nc_ad=z-m\u0026_nc_cid=0\u0026_nc_zt=3\u0026_nc_eui2=AeEr7OrcmallD4Mz_wbRZK5OrRn6C6gi-pWtGfoLqCL6lRZP2l5caFd1v5G5vU5Y2595-O3D4OY4T8wZIL2zA18p\u0026oh=06_Q3_FAdakLdv9gNbzEEGaftaf40xuS5tEXor1WRv4I7IxS902\u0026oe=6B09A457",
+     "subtitle": "docs.google.com",
+     "title": "BEAT NETWORK",
+     "type": 7
+    }
+   ],
+   "reactions": [
+    {
+     "actorId": "100024137181293",
+     "actorName": "Nguyễn Hưng",
+     "reaction": "👍"
+    }
+   ]
+  },
+  {
+   "id": "mid.$gABlacT8H0s-oKhXzuGh-NCqOoC22",
+   "timestamp": 1795175787448,
+   "time": "2026-11-20 18:56:27",
+   "senderId": "100024137181293",
+   "senderName": "Nguyễn Hưng",
+   "type": "message",
+   "stickerId": "369239263222822",
+   "replyTo": {
+    "messageId": "mid.$gABlacT8H0s-oKgDDd2h-Lt1Olkf5",
+    "text": "Các a check giúp e bài air fb tối nay ạ @Minh Vũ@Nguyễn Hưng@Dương Nguyễn https://docs.google.com/document/d/1JW2YyWwXbGkYfsMqjCXyWcHmXKXtidMQs7Lmyp2l8kY/edit?tab=t.by0qv6k84qoy",
+    "senderId": "100012635340349",
+    "senderName": "Nguyễn Hằng"
+   },
+   "attachments": [
+    {
+     "fbid": "369239263222822",
+     "kind": "sticker",
+     "label": "Like, thumbs up",
+     "preview": "https://scontent.fhan2-4.fna.fbcdn.net/v/t39.1997-6/39178562_1505197616293642_5411344281094848512_n.png?_nc_cat=1\u0026ccb=1-7\u0026_nc_sid=ba09c1\u0026_nc_eui2=AeEHOkNOkVuDHjuF-yq7VUAeTGXlyML-tShMZeXIwv61KPJKDTnPJG59-xaOET7b-Etl7oGm9kRHJBZCn6Tc3lb2\u0026_nc_ohc=pQAOIBMld9IQ7kNvwEnm15Y\u0026_nc_oc=Adr2mkiuTlj4YdgrlkaR3JY5nJhfGlAcwjCiIhfTV5LXca6oWLOVOMfCjvJ1LsIT_to\u0026_nc_ad=z-m\u0026_nc_cid=0\u0026_nc_zt=26\u0026_nc_ht=scontent.fhan2-4.fna\u0026_nc_gid=th7xkkJg1GokMZTw_IJumA\u0026_nc_ss=7a32e\u0026oh=00_AQQl1kBTNTKgGp6hoQ5P7LXHX9niuL6zrRw27eBzd8pFTw\u0026oe=6B0DC2CB",
+     "url": "https://scontent.fhan2-4.fna.fbcdn.net/v/t39.1997-6/39219952_1505096246303779_1177236259362308096_n.webp?stp=cp0_dst-webp\u0026_nc_cat=1\u0026ccb=1-7\u0026_nc_sid=1176f5\u0026_nc_eui2=AeEaQc_AIQ9xu0WikaUlJ6dTIwoBq0o_RkgjCgGrSj9GSG0j2ptCJ20NLeCTUG_jVhSUpDyyqycY7m6rEGtaWJyC\u0026_nc_ohc=1kYaPOESo5MQ7kNvwExbC01\u0026_nc_oc=Ado0x8sSgv11J5nUX0Aad-iiqiEYjNdzFehn8PVpi9tqv2uooaadO3NOigy-XGTycC0\u0026_nc_ad=z-m\u0026_nc_cid=0\u0026_nc_zt=26\u0026_nc_ht=scontent.fhan2-4.fna\u0026_nc_gid=th7xkkJg1GokMZTw_IJumA\u0026_nc_ss=7a32e\u0026oh=00_AQSZypG8dz_cGryJTOqeY52gEVVt6PwwTfOnn3R_o28WEQ\u0026oe=6B0DBE51"
+    }
+   ]
+  }
+ ]
+}

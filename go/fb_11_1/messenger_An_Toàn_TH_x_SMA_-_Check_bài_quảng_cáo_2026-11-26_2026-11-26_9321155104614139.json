@@ -1,0 +1,412 @@
+{
+ "threadId": "9321155104614139",
+ "threadName": "An Toàn TH x SMA - Check bài quảng cáo",
+ "exportedAt": "2026-11-26T07:12:37Z",
+ "since": "2026-11-01 00:00:00",
+ "reachedBeginning": false,
+ "stopReason": "stopped",
+ "historyLoadedBackTo": "2026-11-26 10:20:27",
+ "messageCount": 20,
+ "participants": [
+  {
+   "id": "100000353898790",
+   "name": "Tô Thu Trang"
+  },
+  {
+   "id": "100003160701763",
+   "name": "Tuấn Dũng"
+  },
+  {
+   "id": "100003921541590",
+   "name": "Minh Vũ"
+  },
+  {
+   "id": "100004103177831",
+   "name": "Quách Thế Hải"
+  },
+  {
+   "id": "100004272665828",
+   "name": "Nguyễn Nguyệt Ánh",
+   "nickname": "Chị Ánh nè"
+  },
+  {
+   "id": "100004364739514",
+   "name": "Phạm Kim Ánh",
+   "nickname": "Em Ánh đây"
+  },
+  {
+   "id": "100007084146596",
+   "name": "Tuấn Dũng"
+  },
+  {
+   "id": "100007674905827",
+   "name": "Minh"
+  },
+  {
+   "id": "100008637137883",
+   "name": "Vũ Trần Quỳnh Anh"
+  },
+  {
+   "id": "100014377695866",
+   "name": "Dương Nguyễn"
+  },
+  {
+   "id": "100024137181293",
+   "name": "Nguyễn Hưng"
+  },
+  {
+   "id": "100052942441583",
+   "name": "Dương Thuỳ"
+  }
+ ],
+ "messages": [
+  {
+   "id": "mid.$gACEdioroJvuoRyOz12iFd5vQsXFL",
+   "timestamp": 1795663227863,
+   "time": "2026-11-26 10:20:27",
+   "senderId": "100003160701763",
+   "senderName": "Tuấn Dũng",
+   "type": "message",
+   "text": "@@"
+  },
+  {
+   "id": "mid.$gACEdioroJvuoRyRTW2iFd8KYPgxd",
+   "timestamp": 1795663268699,
+   "time": "2026-11-26 10:21:08",
+   "senderId": "100052942441583",
+   "senderName": "Dương Thuỳ",
+   "type": "message",
+   "text": "Vâng em báo lại acc r ạ, nếu k thì cách này có được k anh nhỉ",
+   "replyTo": {
+    "messageId": "mid.$gACEdioroJvuoRx-zHmiFdpufBvV6",
+    "text": "lại là bia hả, em xin khách cái mã như bên strong bow đc ko nhỉ",
+    "senderId": "100003160701763",
+    "senderName": "Tuấn Dũng"
+   }
+  },
+  {
+   "id": "mid.$gACEdioroJvuoRySEemiFd8_rAW8W",
+   "timestamp": 1795663281274,
+   "time": "2026-11-26 10:21:21",
+   "senderId": "100003160701763",
+   "senderName": "Tuấn Dũng",
+   "type": "message",
+   "text": "cách này ok ấy e",
+   "replyTo": {
+    "messageId": "mid.$gACEdioroJvuoRyRTW2iFd8KYPgxd",
+    "text": "Vâng em báo lại acc r ạ, nếu k thì cách này có được k anh nhỉ",
+    "senderId": "100052942441583",
+    "senderName": "Dương Thuỳ"
+   }
+  },
+  {
+   "id": "mid.$gACEdioroJvuoRySvtmiFd9lrnDa0",
+   "timestamp": 1795663292342,
+   "time": "2026-11-26 10:21:32",
+   "senderId": "100052942441583",
+   "senderName": "Dương Thuỳ",
+   "type": "message",
+   "text": "Vâng ạ"
+  },
+  {
+   "id": "mid.$gACEdioroJvuoRyyhgmiFedXgvvoC",
+   "timestamp": 1795663812994,
+   "time": "2026-11-26 10:30:12",
+   "senderId": "100008637137883",
+   "senderName": "Vũ Trần Quỳnh Anh",
+   "type": "message",
+   "text": "SGN duyệt \n- Caption:\nHỘI MÊ ĐI CHƠI LƯU NGAY: KHU NAM TP.HCM CÓ THÊM ĐIỂM HẸN GIẢI TRÍ MỚI, GỌI TÊN T\u0026T CITY MILLENNIA\n\n- Cmt:\nTối 24/11/2026, khu đô thị T\u0026T Homes tại Cần Giuộc, Tây Ninh đã đón hơn 30.000 cư dân và du khách đến tham dự chương trình nghệ thuật “Sóng nhạc phương Nam 2026” hưởng ứng Ngày Văn hóa Việt Nam.\n\nTại không gian Dòng Sông Ánh Sáng, sân khấu bán nguyệt lung linh soi bóng xuống mặt nước, kết hợp cùng âm nhạc và ánh sáng rực rỡ đã mang đến một đêm hội đầy màu sắc. Từ những thanh âm dân tộc, hoạt cảnh “Theo dấu phù sa” đậm tình đất, tình người Nam Bộ đến những màn trình diễn sôi động của The Fire Band và vũ điệu nón lá LED, tất cả đã tạo nên một không gian nghệ thuật vừa gần gũi, vừa mới mẻ.\n\nKhông khí đêm hội càng thêm náo nhiệt với sự xuất hiện của ca sĩ Đan Trường cùng những ca khúc gắn liền với thanh xuân của nhiều thế hệ như “Mãi mãi một tình yêu”, “Tình khúc vàng” và màn giao lưu “Chim trắng mồ côi”. DJ Mie tiếp tục khuấy động không gian ven sông trước khi màn pháo hoa rực rỡ thắp sáng bầu trời Cần Giuộc.\n\nSự kiện không chỉ thu hút cư dân địa phương mà còn là dịp để du khách từ TP.HCM đổi gió, tận hưởng không gian sông nước thoáng đãng và hòa mình vào không khí lễ hội.\n\nĐặc biệt, trong khuôn khổ chương trình, cá nhân và tập thể Công ty Cổ phần Thái Sơn - Long An đã vinh dự nhận Bằng khen của Chủ tịch UBND tỉnh Tây Ninh vì những đóng góp tích cực cho sự nghiệp phát triển văn hóa tại địa phương.\n\nSau đêm hội nghệ thuật lần này, khu vực Dòng Sông Ánh Sáng và các tuyến phố lân cận cũng sẽ có thêm nhiều hoạt động vui chơi, giải trí và mua sắm trong thời gian tới:\n\n- Chuỗi chương trình âm nhạc, trình diễn nghệ thuật Rivershow định kỳ tại Dòng Sông Ánh Sáng.\n\n- Tổ hợp 8 kiosk dịch vụ ẩm thực ven sông.\n\n- Các hoạt động mua sắm, vui chơi và giao lưu cộng đồng tại Phố đi bộ Millennia Journey.\n\n- Phố thương mại Little Hong Kong dự kiến đi vào vận hành ngày 31/12/2026, thêm một tọa độ check-in cho dịp cuối năm.\n\nVới cảnh quan ba mặt tiếp giáp dòng Rạch Dơi cùng vị trí tại cửa ngõ phía Nam TP.HCM, nơi đây cũng là một lựa chọn để những ai muốn tạm rời nhịp sống náo nhiệt của thành phố, tìm đến không gian sông nước và tận hưởng những phút giây thư giãn dịp cuối tuần.\nVậy là hội mê khám phá ở Sài Gòn lại có thêm một địa điểm để cùng bạn bè, gia đình trải nghiệm những hoạt động vui chơi, ẩm thực và giải trí ven sông trong thời gian tới rồi nghen!\n\n#SaiGonNghen #TTCityMillennia #SongNhacPhuongNam2026 #DongSongAnhSang #KhamPha\n\n- Visual:",
+   "reactions": [
+    {
+     "actorId": "100003160701763",
+     "actorName": "Tuấn Dũng",
+     "reaction": "👍"
+    }
+   ]
+  },
+  {
+   "id": "mid.$gACEdioroJvuoRyylB2iFedXjovlx",
+   "timestamp": 1795663813895,
+   "time": "2026-11-26 10:30:13",
+   "senderId": "100008637137883",
+   "senderName": "Vũ Trần Quỳnh Anh",
+   "type": "message",
+   "attachments": [
+    {
+     "fbid": "2153581925270659",
+     "filename": "image-2153581925270659",
+     "kind": "file",
+     "mimeType": "image/jpeg",
+     "preview": "https://scontent.fhan20-1.fna.fbcdn.net/v/t1.15752-9/930495483_2153581928603992_3868582219135568904_n.png?stp=dst-png_s480x480\u0026_nc_cat=102\u0026_nc_map=urlgen_bucketless\u0026ccb=1-7\u0026_nc_sid=0024fc\u0026_nc_eui2=AeEAhFKCt0QYgLoj6JF4_vPY1A0sMpbVAm7UDSwyltUCbnJd_rTH30dXKCEKfvjM-RsrBixFaD3IhEDVTn59SKB0\u0026_nc_ohc=ieNCCM9lpu0Q7kNvwF_S-MF\u0026_nc_oc=AdqQyE_4uZxMZnONwSEvCYAGZZQxaDK78WD7vFKtSYvhBFKtbHH7wQXWPO_dDyWzRIE\u0026_nc_ad=z-m\u0026_nc_cid=0\u0026_nc_zt=23\u0026_nc_ht=scontent.fhan20-1.fna\u0026_nc_ss=7a32e\u0026oh=03_Q7cD7AHErGGxWGzrkdBAGcqCRPgGQmy_zJJmJQCQaUG3JC0B0A\u0026oe=6B2F3AE5",
+     "type": 2,
+     "url": "https://scontent.fhan20-1.fna.fbcdn.net/v/t1.15752-9/930495483_2153581928603992_3868582219135568904_n.png?_nc_cat=102\u0026_nc_map=urlgen_bucketless\u0026ccb=1-7\u0026_nc_sid=0024fc\u0026_nc_eui2=AeEAhFKCt0QYgLoj6JF4_vPY1A0sMpbVAm7UDSwyltUCbnJd_rTH30dXKCEKfvjM-RsrBixFaD3IhEDVTn59SKB0\u0026_nc_ohc=ieNCCM9lpu0Q7kNvwF_S-MF\u0026_nc_oc=AdqQyE_4uZxMZnONwSEvCYAGZZQxaDK78WD7vFKtSYvhBFKtbHH7wQXWPO_dDyWzRIE\u0026_nc_ad=z-m\u0026_nc_cid=0\u0026_nc_zt=23\u0026_nc_ht=scontent.fhan20-1.fna\u0026_nc_ss=7a32e\u0026oh=03_Q7cD7AGEZm2SSZ4SZIzLNjjDwJix5KhTl2amPbwwdhLstC97DA\u0026oe=6B2F3AE5"
+    }
+   ],
+   "reactions": [
+    {
+     "actorId": "100003160701763",
+     "actorName": "Tuấn Dũng",
+     "reaction": "👍"
+    }
+   ]
+  },
+  {
+   "id": "mid.$gACEdioroJvuoRyz0wmiFeepG2m3L",
+   "timestamp": 1795663834306,
+   "time": "2026-11-26 10:30:34",
+   "senderId": "100008637137883",
+   "senderName": "Vũ Trần Quỳnh Anh",
+   "type": "message",
+   "text": "BeatNow duyệt \n- Caption: CẦN GIUỘC TỐI QUA QUÁ NHIỆT: HƠN 30.000 NGƯỜI CÙNG “ĐU IDOL” ĐAN TRƯỜNG, QUẨY CÙNG DJ MIE VÀ NGẮM PHÁO HOA\n\n- Cmt:\nAi bảo muốn đi quẩy là phải lên Sài Gòn? Tối 24/11 vừa qua, hơn 30.000 người đã cùng đổ về khu vực Dòng Sông Ánh Sáng tại khu đô thị T\u0026T City Millennia của T\u0026T Homes (Cần Giuộc, Tây Ninh) để hòa mình vào đêm nhạc “Sóng nhạc phương Nam 2026”.\n\nMột đêm nhạc hội tụ đủ combo: sân khấu lung linh giữa không gian sông nước, âm nhạc bắt tai, dàn nghệ sĩ được yêu thích và pháo hoa rực sáng bầu trời.\n\nAnh Bo Đan Trường vừa xuất hiện đã đưa khán giả trở về cả một trời thanh xuân với “Mãi mãi một tình yêu”, “Tình khúc vàng” và màn giao lưu “Chim trắng mồ côi”. Đang chìm đắm trong những giai điệu hoài niệm thì DJ Mie tiếp tục xuất hiện, khuấy động không khí với những bản nhạc đầy năng lượng.\n\nKhông chỉ có nhạc hiện đại, đêm hội còn mang đến những tiết mục đậm chất Nam Bộ, màn trình diễn của The Fire Band và vũ điệu nón lá LED độc đáo. Đặc biệt, sân khấu bán nguyệt lung linh soi bóng xuống mặt nước cũng tạo nên những khung hình check-in ấn tượng.\n\nMà hội mê đi chơi cũng đừng vội tiếc nếu lỡ hẹn tối qua, bởi thời gian tới, nơi đây sẽ còn nhiều hoạt động thú vị để khám phá. Tưởng tượng một buổi cuối tuần cùng hội bạn thân dạo Phố đi bộ Millennia Journey, ăn uống tại tổ hợp 8 kiosk ẩm thực ven sông rồi thưởng thức những màn trình diễn Rivershow định kỳ thì cũng khá chill đấy chứ!\n\nĐặc biệt, ngày 31/12/2026, Phố thương mại Little Hong Kong dự kiến đi vào vận hành, bổ sung thêm một tọa độ check-in cho hội mê sống ảo dịp cuối năm.\n\nCó nhạc, có đồ ăn, có cảnh đẹp, lại chẳng quá xa Sài Gòn. Hội bạn thân chuẩn bị lên kèo đổi gió thôi nào!\n\nCó anh em nào góp mặt trong hơn 30.000 người tại đêm nhạc tối qua không? Khoe ảnh dưới comment cho mọi người cùng xem với!\n\n#BeatNow #SongNhacPhuongNam2026 #TayNinh #LenKeoDiChoi #TTCityMillennia #AnChoiSaiGon #DiChoiCuoiTuan\n\n- Visual: Theo thứ tự trong link ảnh: https://drive.google.com/drive/folders/1uuenbLRxVsZHekpQ4GnZFdJQRzX12wb4",
+   "attachments": [
+    {
+     "fbid": "ee.mid.$gACEdioroJvuoRyz0wmiFeepG2m3L",
+     "kind": "share",
+     "subtitle": "drive.google.com",
+     "title": "ANH - Google Drive",
+     "type": 7
+    }
+   ]
+  },
+  {
+   "id": "mid.$gACEdioroJvuoR0YSd2iFgDILlcQa",
+   "timestamp": 1795665480311,
+   "time": "2026-11-26 10:58:00",
+   "senderId": "100052942441583",
+   "senderName": "Dương Thuỳ",
+   "type": "message",
+   "text": "Kiến\n\nNHỮNG CHI TIẾT HẬU TRƯỜNG ÍT AI BIẾT VỀ YOU CAN SEE EVERYTHING - BỘ PHIM TÀI LIỆU KHÁC BIỆT CHƯA TỪNG CÓ CỦA NHÀ A24\nCó thể bạn chưa biết, You Can See Everything là bộ phim tài liệu do Nathan Fielder và Lance Oppenheim đồng đạo diễn, được thực hiện bí mật chỉ trong khoảng 34 ngày. Phim xoay quanh Elizabeth Holmes, nhà sáng lập Theranos từng gây chấn động giới công nghệ với tuyên bố có thể thực hiện nhiều xét nghiệm y tế chỉ bằng vài giọt máu, nhưng sau đó bị kết án vì gian lận.\nYou Can See Everything không chỉ gây chú ý bởi nhân vật Elizabeth Holmes là nhân vật có thật ngoài đời, mà còn có quá trình sản xuất với nhiều tình huống bất ngờ. Đoàn phim chỉ có 7 thành viên, mỗi ngày có thể ghi hình tới 16 tiếng và tối đa 4 người được phép vào nhà Elizabeth cùng lúc. Ban đầu, đạo diễn Nathan Fielder và Lance Oppenheim dự định chỉ sử dụng một máy quay, nhưng sau khi nhận ra mình thường bỏ lỡ những cuộc trò chuyện bất ngờ, họ quyết định chuyển sang hệ thống ba máy quay để ghi lại nhiều góc nhìn hơn.\nĐiểm Mù (You Can See Everything) khởi chiếu chính thức từ ngày 27.11.2026 tại các rạp.",
+   "reactions": [
+    {
+     "actorId": "100003160701763",
+     "actorName": "Tuấn Dũng",
+     "reaction": "👍"
+    }
+   ]
+  },
+  {
+   "id": "mid.$gACEdioroJvuoR0YnhGiFgDdaS0oq",
+   "timestamp": 1795665485700,
+   "time": "2026-11-26 10:58:05",
+   "senderId": "100052942441583",
+   "senderName": "Dương Thuỳ",
+   "type": "message",
+   "attachments": [
+    {
+     "fbid": "1675687754063348",
+     "filename": "image-1675687754063348",
+     "kind": "file",
+     "mimeType": "image/jpeg",
+     "preview": "https://scontent.fhan20-1.fna.fbcdn.net/v/t1.15752-9/929411278_1675687757396681_4223733507598489154_n.jpg?stp=dst-jpg_s480x480_tt6\u0026_nc_cat=108\u0026_nc_map=urlgen_bucketless\u0026ccb=1-7\u0026_nc_sid=0024fc\u0026_nc_eui2=AeGGF9T9094_wLUSpu_AJAEOuBiFgwUngme4GIWDBSeCZ2B8mQmTaIfap0Xc9nbKV4peD7dzAeZ4YxyEeY-b0hU9\u0026_nc_ohc=78siFWC0yIQQ7kNvwFTDVun\u0026_nc_oc=Adp3JKIBmIAp3w9f7aqr5RtVDoP0tj1wCd_4-JeWCWCRE1EdDGhc8K7kL9LZLOIegRI\u0026_nc_ad=z-m\u0026_nc_cid=0\u0026_nc_zt=23\u0026_nc_ht=scontent.fhan20-1.fna\u0026_nc_ss=7a32e\u0026oh=03_Q7cD7AG62WARCGylwZYMljZyWhk3zJ8T0scvwU9Nifg9cOvsTg\u0026oe=6B2F5B1F",
+     "type": 2,
+     "url": "https://scontent.fhan20-1.fna.fbcdn.net/v/t1.15752-9/929411278_1675687757396681_4223733507598489154_n.jpg?_nc_cat=108\u0026_nc_map=urlgen_bucketless\u0026ccb=1-7\u0026_nc_sid=0024fc\u0026_nc_eui2=AeGGF9T9094_wLUSpu_AJAEOuBiFgwUngme4GIWDBSeCZ2B8mQmTaIfap0Xc9nbKV4peD7dzAeZ4YxyEeY-b0hU9\u0026_nc_ohc=78siFWC0yIQQ7kNvwFTDVun\u0026_nc_oc=Adp3JKIBmIAp3w9f7aqr5RtVDoP0tj1wCd_4-JeWCWCRE1EdDGhc8K7kL9LZLOIegRI\u0026_nc_ad=z-m\u0026_nc_cid=0\u0026_nc_zt=23\u0026_nc_ht=scontent.fhan20-1.fna\u0026_nc_ss=7a32e\u0026oh=03_Q7cD7AEdIasYfcI-0nTQl7RyU9io-ixEq2W14_wDd9n8FANR4A\u0026oe=6B2F5B1F"
+    }
+   ],
+   "reactions": [
+    {
+     "actorId": "100003160701763",
+     "actorName": "Tuấn Dũng",
+     "reaction": "👍"
+    }
+   ]
+  },
+  {
+   "id": "mid.$gACEdioroJvuoR0bwLGiFgGrLBrgT",
+   "timestamp": 1795665537068,
+   "time": "2026-11-26 10:58:57",
+   "senderId": "100003160701763",
+   "senderName": "Tuấn Dũng",
+   "type": "message",
+   "text": "👍",
+   "replyTo": {
+    "messageId": "mid.$gACEdioroJvuoRyyhgmiFedXgvvoC",
+    "text": "SGN duyệt \n- Caption:\nHỘI MÊ ĐI CHƠI LƯU NGAY: KHU NAM TP.HCM CÓ THÊM ĐIỂM HẸN GIẢI TRÍ MỚI, GỌI TÊN T\u0026T CITY MILLENNIA\n\n- Cmt:\nTối 24/11/2026, khu đô thị T\u0026T Homes tại Cần Giuộc, Tây Ninh đã đón hơn 30.000 cư dân và du khách đến tham dự chương trình nghệ thuật “Sóng nhạc phương Nam 2026” hưởng ứng Ngày Văn hóa Việt Nam.\n\nTại không gian Dòng Sông Ánh Sáng, sân khấu bán nguyệt lung linh soi bóng xuống mặt nước, kết hợp cùng âm nhạc và ánh sáng rực rỡ đã mang đến một đêm hội đầy màu sắc. Từ những thanh âm dân tộc, hoạt cảnh “Theo dấu phù sa” đậm tình đất, tình người Nam Bộ đến những màn trình diễn sôi động của The Fire Band và vũ điệu nón lá LED, tất cả đã tạo nên một không gian nghệ thuật vừa gần gũi, vừa mới mẻ.\n\nKhông khí đêm hội càng thêm náo nhiệt với sự xuất hiện của ca sĩ Đan Trường cùng những ca khúc gắn liền với thanh xuân của nhiều thế hệ như “Mãi mãi một tình yêu”, “Tình khúc vàng” và màn giao lưu “Chim trắng mồ côi”. DJ Mie tiếp tục khuấy động không gian ven sông trước khi màn pháo hoa rực rỡ thắp sáng bầu trời Cần Giuộc.\n\nSự kiện không chỉ thu hút cư dân địa phương mà còn là dịp để du khách từ TP.HCM đổi gió, tận hưởng không gian sông nước thoáng đãng và hòa mình vào không khí lễ hội.\n\nĐặc biệt, trong khuôn khổ chương trình, cá nhân và tập thể Công ty Cổ phần Thái Sơn - Long An đã vinh dự nhận Bằng khen của Chủ tịch UBND tỉnh Tây Ninh vì những đóng góp tích cực cho sự nghiệp phát triển văn hóa tại địa phương.\n\nSau đêm hội nghệ thuật lần này, khu vực Dòng Sông Ánh Sáng và các tuyến phố lân cận cũng sẽ có thêm nhiều hoạt động vui chơi, giải trí và mua sắm trong thời gian tới:\n\n- Chuỗi chương trình âm nhạc, trình diễn nghệ thuật Rivershow định kỳ tại Dòng Sông Ánh Sáng.\n\n- Tổ hợp 8 kiosk dịch vụ ẩm thực ven sông.\n\n- Các hoạt động mua sắm, vui chơi và giao lưu cộng đồng tại Phố đi bộ Millennia Journey.\n\n- Phố thương mại Little Hong Kong dự kiến đi vào vận hành ngày 31/12/2026, thêm một tọa độ check-in cho dịp cuối năm.\n\nVới cảnh quan ba mặt tiếp giáp dòng Rạch Dơi cùng vị trí tại cửa ngõ phía Nam TP.HCM, nơi đây cũng là một lựa chọn để những ai muốn tạm rời nhịp sống náo nhiệt của thành phố, tìm đến không gian sông nước và tận hưởng những phút giây thư giãn dịp cuối tuần.\nVậy là hội mê khám phá ở Sài Gòn lại có thêm một địa điểm để cùng bạn bè, gia đình trải nghiệm những hoạt động vui chơi, ẩm thực và giải trí ven sông trong thời gian tới rồi nghen!\n\n#SaiGonNghen #TTCityMillennia #SongNhacPhuongNam2026 #DongSongAnhSang #KhamPha\n\n- Visual:",
+    "senderId": "100008637137883",
+    "senderName": "Vũ Trần Quỳnh Anh"
+   }
+  },
+  {
+   "id": "mid.$gACEdioroJvuoR0eXk2iFgJSomuiK",
+   "timestamp": 1795665579923,
+   "time": "2026-11-26 10:59:39",
+   "senderId": "100003160701763",
+   "senderName": "Tuấn Dũng",
+   "type": "message",
+   "text": "bỏ ảnh này e nhé",
+   "replyTo": {
+    "messageId": "mid.$gACEdioroJvuoRyz0wmiFeepG2m3L",
+    "text": "BeatNow duyệt \n- Caption: CẦN GIUỘC TỐI QUA QUÁ NHIỆT: HƠN 30.000 NGƯỜI CÙNG “ĐU IDOL” ĐAN TRƯỜNG, QUẨY CÙNG DJ MIE VÀ NGẮM PHÁO HOA\n\n- Cmt:\nAi bảo muốn đi quẩy là phải lên Sài Gòn? Tối 24/11 vừa qua, hơn 30.000 người đã cùng đổ về khu vực Dòng Sông Ánh Sáng tại khu đô thị T\u0026T City Millennia của T\u0026T Homes (Cần Giuộc, Tây Ninh) để hòa mình vào đêm nhạc “Sóng nhạc phương Nam 2026”.\n\nMột đêm nhạc hội tụ đủ combo: sân khấu lung linh giữa không gian sông nước, âm nhạc bắt tai, dàn nghệ sĩ được yêu thích và pháo hoa rực sáng bầu trời.\n\nAnh Bo Đan Trường vừa xuất hiện đã đưa khán giả trở về cả một trời thanh xuân với “Mãi mãi một tình yêu”, “Tình khúc vàng” và màn giao lưu “Chim trắng mồ côi”. Đang chìm đắm trong những giai điệu hoài niệm thì DJ Mie tiếp tục xuất hiện, khuấy động không khí với những bản nhạc đầy năng lượng.\n\nKhông chỉ có nhạc hiện đại, đêm hội còn mang đến những tiết mục đậm chất Nam Bộ, màn trình diễn của The Fire Band và vũ điệu nón lá LED độc đáo. Đặc biệt, sân khấu bán nguyệt lung linh soi bóng xuống mặt nước cũng tạo nên những khung hình check-in ấn tượng.\n\nMà hội mê đi chơi cũng đừng vội tiếc nếu lỡ hẹn tối qua, bởi thời gian tới, nơi đây sẽ còn nhiều hoạt động thú vị để khám phá. Tưởng tượng một buổi cuối tuần cùng hội bạn thân dạo Phố đi bộ Millennia Journey, ăn uống tại tổ hợp 8 kiosk ẩm thực ven sông rồi thưởng thức những màn trình diễn Rivershow định kỳ thì cũng khá chill đấy chứ!\n\nĐặc biệt, ngày 31/12/2026, Phố thương mại Little Hong Kong dự kiến đi vào vận hành, bổ sung thêm một tọa độ check-in cho hội mê sống ảo dịp cuối năm.\n\nCó nhạc, có đồ ăn, có cảnh đẹp, lại chẳng quá xa Sài Gòn. Hội bạn thân chuẩn bị lên kèo đổi gió thôi nào!\n\nCó anh em nào góp mặt trong hơn 30.000 người tại đêm nhạc tối qua không? Khoe ảnh dưới comment cho mọi người cùng xem với!\n\n#BeatNow #SongNhacPhuongNam2026 #TayNinh #LenKeoDiChoi #TTCityMillennia #AnChoiSaiGon #DiChoiCuoiTuan\n\n- Visual: Theo thứ tự trong link ảnh: https://drive.google.com/drive/folders/1uuenbLRxVsZHekpQ4GnZFdJQRzX12wb4",
+    "senderId": "100008637137883",
+    "senderName": "Vũ Trần Quỳnh Anh"
+   }
+  },
+  {
+   "id": "mid.$gACEdioroJvuoR0eZWWiFgJSp56T1",
+   "timestamp": 1795665580377,
+   "time": "2026-11-26 10:59:40",
+   "senderId": "100003160701763",
+   "senderName": "Tuấn Dũng",
+   "type": "message",
+   "attachments": [
+    {
+     "fbid": "2717395595346663",
+     "filename": "image-2717395595346663",
+     "kind": "file",
+     "mimeType": "image/jpeg",
+     "preview": "https://scontent.fhan14-2.fna.fbcdn.net/v/t1.15752-9/928809670_2717395598679996_8085811652344070757_n.png?stp=dst-png_s552x414\u0026_nc_cat=101\u0026_nc_map=urlgen_bucketless\u0026ccb=1-7\u0026_nc_sid=0024fc\u0026_nc_eui2=AeGcQwSukI06lAoknCN2J7931qeIZsVA3vzWp4hmxUDe_HaAxwwMxbaD4FzRBKnUpFnwCRKA0kcJnf96oTnffSVn\u0026_nc_ohc=ltThn2bGUZQQ7kNvwG2Cx02\u0026_nc_oc=AdpluVKxNSn3DpFNSLsPD6Mvghbf2xD-p6YX-0AU9fz7SDUzjYfIUMGFOkkrTQzRTG4\u0026_nc_ad=z-m\u0026_nc_cid=0\u0026_nc_zt=23\u0026_nc_ht=scontent.fhan14-2.fna\u0026_nc_ss=7a32e\u0026oh=03_Q7cD7AERXNRVp4m5lQYQhzgZRfjg_cr7pRf0S0zSZqK0T_CpZw\u0026oe=6B2F4C1B",
+     "type": 2,
+     "url": "https://scontent.fhan14-2.fna.fbcdn.net/v/t1.15752-9/928809670_2717395598679996_8085811652344070757_n.png?_nc_cat=101\u0026_nc_map=urlgen_bucketless\u0026ccb=1-7\u0026_nc_sid=0024fc\u0026_nc_eui2=AeGcQwSukI06lAoknCN2J7931qeIZsVA3vzWp4hmxUDe_HaAxwwMxbaD4FzRBKnUpFnwCRKA0kcJnf96oTnffSVn\u0026_nc_ohc=ltThn2bGUZQQ7kNvwG2Cx02\u0026_nc_oc=AdpluVKxNSn3DpFNSLsPD6Mvghbf2xD-p6YX-0AU9fz7SDUzjYfIUMGFOkkrTQzRTG4\u0026_nc_ad=z-m\u0026_nc_cid=0\u0026_nc_zt=23\u0026_nc_ht=scontent.fhan14-2.fna\u0026_nc_ss=7a32e\u0026oh=03_Q7cD7AEyC3SLZEVeQU41vvV1sI6bVZBKLMVl4QOPja1HSzMbdg\u0026oe=6B2F4C1B"
+    }
+   ],
+   "reactions": [
+    {
+     "actorId": "100008637137883",
+     "actorName": "Vũ Trần Quỳnh Anh",
+     "reaction": "❤"
+    }
+   ]
+  },
+  {
+   "id": "mid.$gACEdioroJvuoR0gcomiFgLXmafaI",
+   "timestamp": 1795665613986,
+   "time": "2026-11-26 11:00:13",
+   "senderId": "100003160701763",
+   "senderName": "Tuấn Dũng",
+   "type": "message",
+   "text": "👍",
+   "replyTo": {
+    "messageId": "mid.$gACEdioroJvuoR0YSd2iFgDILlcQa",
+    "text": "Kiến\n\nNHỮNG CHI TIẾT HẬU TRƯỜNG ÍT AI BIẾT VỀ YOU CAN SEE EVERYTHING - BỘ PHIM TÀI LIỆU KHÁC BIỆT CHƯA TỪNG CÓ CỦA NHÀ A24\nCó thể bạn chưa biết, You Can See Everything là bộ phim tài liệu do Nathan Fielder và Lance Oppenheim đồng đạo diễn, được thực hiện bí mật chỉ trong khoảng 34 ngày. Phim xoay quanh Elizabeth Holmes, nhà sáng lập Theranos từng gây chấn động giới công nghệ với tuyên bố có thể thực hiện nhiều xét nghiệm y tế chỉ bằng vài giọt máu, nhưng sau đó bị kết án vì gian lận.\nYou Can See Everything không chỉ gây chú ý bởi nhân vật Elizabeth Holmes là nhân vật có thật ngoài đời, mà còn có quá trình sản xuất với nhiều tình huống bất ngờ. Đoàn phim chỉ có 7 thành viên, mỗi ngày có thể ghi hình tới 16 tiếng và tối đa 4 người được phép vào nhà Elizabeth cùng lúc. Ban đầu, đạo diễn Nathan Fielder và Lance Oppenheim dự định chỉ sử dụng một máy quay, nhưng sau khi nhận ra mình thường bỏ lỡ những cuộc trò chuyện bất ngờ, họ quyết định chuyển sang hệ thống ba máy quay để ghi lại nhiều góc nhìn hơn.\nĐiểm Mù (You Can See Everything) khởi chiếu chính thức từ ngày 27.11.2026 tại các rạp.",
+    "senderId": "100052942441583",
+    "senderName": "Dương Thuỳ"
+   }
+  },
+  {
+   "id": "mid.$gACEdioroJvuoR1z-UmiFhe1PNZ4-",
+   "timestamp": 1795666982482,
+   "time": "2026-11-26 11:23:02",
+   "senderId": "100008637137883",
+   "senderName": "Vũ Trần Quỳnh Anh",
+   "type": "message",
+   "text": "ảnh này bị làm sao ạ anh ơi",
+   "replyTo": {
+    "messageId": "mid.$gACEdioroJvuoR0eZWWiFgJSp56T1",
+    "text": "Vũ Trần đã trả lời Dũng",
+    "senderId": "100003160701763",
+    "senderName": "Tuấn Dũng"
+   }
+  },
+  {
+   "id": "mid.$gACEdioroJvuoR14FhmiFhjAqqT3h",
+   "timestamp": 1795667049862,
+   "time": "2026-11-26 11:24:09",
+   "senderId": "100003160701763",
+   "senderName": "Tuấn Dũng",
+   "type": "message",
+   "text": "trẻ con hơi hở sợ bị quét nhầm e ah",
+   "reactions": [
+    {
+     "actorId": "100008637137883",
+     "actorName": "Vũ Trần Quỳnh Anh",
+     "reaction": "❤"
+    }
+   ]
+  },
+  {
+   "id": "mid.$gACEdioroJvuoR97AimiFpl1zl3My",
+   "timestamp": 1795675486346,
+   "time": "2026-11-26 13:44:46",
+   "senderId": "100008637137883",
+   "senderName": "Vũ Trần Quỳnh Anh",
+   "type": "message",
+   "text": "duyệt lên Beatvn ạ\nBeatVN:\n\n- CAPTION\nMẹ mua được MILO Ít đường mới với công thức mới ngon hơn, đến 96% em bé thích lận đóooo. Vị ngon khỏi nói, mà còn bộ ba lợi thế giúp bé phát triển toàn diện thì  bé chỉ biết ‘ỏoooooo’ thuiii. Mẹ đã mua cho bé chưaaaa?\n\n#MILO #MILOItDuong #NgonKhoiNoi #MILOVietNam\n*Nội dung được tài trợ bởi Nestlé Việt Nam\n\n- Hình: https://drive.google.com/file/d/1bwKVH-cVzUntl31spwFj_JDfIuyv7aqa/view?usp=drive_link",
+   "attachments": [
+    {
+     "fbid": "ee.mid.$gACEdioroJvuoR97AimiFpl1zl3My",
+     "kind": "share",
+     "subtitle": "drive.google.com",
+     "title": "BeatVN.png",
+     "type": 7
+    }
+   ],
+   "reactions": [
+    {
+     "actorId": "100003160701763",
+     "actorName": "Tuấn Dũng",
+     "reaction": "👍"
+    }
+   ]
+  },
+  {
+   "id": "mid.$gACEdioroJvuoR-KTqGiFp1O3kFZD",
+   "timestamp": 1795675737000,
+   "time": "2026-11-26 13:48:57",
+   "senderId": "100003160701763",
+   "senderName": "Tuấn Dũng",
+   "type": "message",
+   "text": "👍",
+   "replyTo": {
+    "messageId": "mid.$gACEdioroJvuoR97AimiFpl1zl3My",
+    "text": "duyệt lên Beatvn ạ\nBeatVN:\n\n- CAPTION\nMẹ mua được MILO Ít đường mới với công thức mới ngon hơn, đến 96% em bé thích lận đóooo. Vị ngon khỏi nói, mà còn bộ ba lợi thế giúp bé phát triển toàn diện thì  bé chỉ biết ‘ỏoooooo’ thuiii. Mẹ đã mua cho bé chưaaaa?\n\n#MILO #MILOItDuong #NgonKhoiNoi #MILOVietNam\n*Nội dung được tài trợ bởi Nestlé Việt Nam\n\n- Hình: https://drive.google.com/file/d/1bwKVH-cVzUntl31spwFj_JDfIuyv7aqa/view?usp=drive_link",
+    "senderId": "100008637137883",
+    "senderName": "Vũ Trần Quỳnh Anh"
+   }
+  },
+  {
+   "id": "mid.$gACEdioroJvuoR-9MSGiFqoBYnlVb",
+   "timestamp": 1795676570696,
+   "time": "2026-11-26 14:02:50",
+   "senderId": "100008637137883",
+   "senderName": "Vũ Trần Quỳnh Anh",
+   "type": "message",
+   "text": "duyệt lên KKN ạ\n- Caption:\nTIẾN SĨ TỶ PHÚ VÀ HÀNH TRÌNH DÙNG CÔNG NGHỆ \"GIẢI\" NHỮNG BÀI TOÁN XÃ HỘI MỚI NHẤT!\n\nĐố bạn biết ai vừa xuất hiện dịu dàng trong tà áo dài tại Lễ kỷ niệm 80 năm Hội Chữ thập đỏ Việt Nam? Chính là Anh hùng Lao động, Tiến sĩ Nguyễn Thị Phương Thảo!\n\nKhông chỉ sở hữu loạt thành tích công nghệ \"khủng\" như xử lý nghẽn lệnh HOSE trong đúng 100 ngày hay nâng tầm sân bay Tân Sơn Nhất đón thêm 200 triệu lượt khách, Madam Thảo vừa cùng Sovico và GTINX ra mắt Cổng Nhân đạo số Quốc gia. Nền tảng giúp việc làm thiện nguyện của mọi người trở nên minh bạch và dễ dàng hơn bao giờ hết.\n\nĐúng là khi đỉnh cao công nghệ kết hợp với trái tim nhân ái thì giá trị tạo ra chỉ có thể là 10 điểm không có nhưng! ✨\n\n- Visual: https://drive.google.com/drive/folders/1N_LpLYh4uAiPhCtk2fHmXpTUJ93_hEzm?fbclid=IwY2xjawV0uKhleHRuA2FlbQIxMABwZG9mBWJyaWQRMUlVMzJJNTVPNWpkWFpydGdzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfkccMD4_i-duZL1LdLKyrzqTD2enspBckgdaXPprxO_unjcCkOGH2OGG99Xg_aem_dYVTLxmbNWJ_AecLH2LlyA",
+   "attachments": [
+    {
+     "fbid": "ee.mid.$gACEdioroJvuoR-9MSGiFqoBYnlVb",
+     "kind": "share",
+     "subtitle": "drive.google.com",
+     "title": "Pictures - Google Drive",
+     "type": 7
+    }
+   ],
+   "reactions": [
+    {
+     "actorId": "100003160701763",
+     "actorName": "Tuấn Dũng",
+     "reaction": "👍"
+    }
+   ]
+  },
+  {
+   "id": "mid.$gACEdioroJvuoR_AmAGiFqrdLQKVZ",
+   "timestamp": 1795676626432,
+   "time": "2026-11-26 14:03:46",
+   "senderId": "100008637137883",
+   "senderName": "Vũ Trần Quỳnh Anh",
+   "type": "message",
+   "text": "thêm caption từng ảnh ạ\n- Ảnh 1: Tổng Bí thư, Chủ tịch nước Tô Lâm dự lễ kỷ niệm\n- Ảnh 2: Tổng Bí thư, Chủ tịch nước Tô Lâm cùng các đại biểu trải nghiệm nền tảng mới tại lễ kỷ niệm 80 năm Hội Chữ thập đỏ Việt Nam\n- Ảnh 3: Cổng Nhân đạo số Quốc gia góp phần kết nối nguồn lực xã hội, nâng cao tính minh bạch ra mắt đúng dịp kỷ niệm 80 năm Hội Chữ thập đỏ\n- Ảnh 4: Đêm hòa nhạc trực tuyến kết nối 5 châu kêu gọi ủng hộ quỹ vaccine Chia sẻ để gần nhau hơn thu hút sự quan tâm của cộng đồng",
+   "reactions": [
+    {
+     "actorId": "100003160701763",
+     "actorName": "Tuấn Dũng",
+     "reaction": "👍"
+    }
+   ]
+  },
+  {
+   "id": "mid.$gACEdioroJvuoR_ImFGiFqzhBVMfE",
+   "timestamp": 1795676757524,
+   "time": "2026-11-26 14:05:57",
+   "senderId": "100003160701763",
+   "senderName": "Tuấn Dũng",
+   "type": "message",
+   "text": "👍",
+   "replyTo": {
+    "messageId": "mid.$gACEdioroJvuoR-9MSGiFqoBYnlVb",
+    "text": "duyệt lên KKN ạ\n- Caption:\nTIẾN SĨ TỶ PHÚ VÀ HÀNH TRÌNH DÙNG CÔNG NGHỆ \"GIẢI\" NHỮNG BÀI TOÁN XÃ HỘI MỚI NHẤT!\n\nĐố bạn biết ai vừa xuất hiện dịu dàng trong tà áo dài tại Lễ kỷ niệm 80 năm Hội Chữ thập đỏ Việt Nam? Chính là Anh hùng Lao động, Tiến sĩ Nguyễn Thị Phương Thảo!\n\nKhông chỉ sở hữu loạt thành tích công nghệ \"khủng\" như xử lý nghẽn lệnh HOSE trong đúng 100 ngày hay nâng tầm sân bay Tân Sơn Nhất đón thêm 200 triệu lượt khách, Madam Thảo vừa cùng Sovico và GTINX ra mắt Cổng Nhân đạo số Quốc gia. Nền tảng giúp việc làm thiện nguyện của mọi người trở nên minh bạch và dễ dàng hơn bao giờ hết.\n\nĐúng là khi đỉnh cao công nghệ kết hợp với trái tim nhân ái thì giá trị tạo ra chỉ có thể là 10 điểm không có nhưng! ✨\n\n- Visual: https://drive.google.com/drive/folders/1N_LpLYh4uAiPhCtk2fHmXpTUJ93_hEzm?fbclid=IwY2xjawV0uKhleHRuA2FlbQIxMABwZG9mBWJyaWQRMUlVMzJJNTVPNWpkWFpydGdzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfkccMD4_i-duZL1LdLKyrzqTD2enspBckgdaXPprxO_unjcCkOGH2OGG99Xg_aem_dYVTLxmbNWJ_AecLH2LlyA",
+    "senderId": "100008637137883",
+    "senderName": "Vũ Trần Quỳnh Anh"
+   }
+  }
+ ]
+}
