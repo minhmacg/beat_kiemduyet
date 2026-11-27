@@ -1,24 +1,47 @@
-use strict;
-use warnings;
-use utf8;
-binmode(STDOUT, ":encoding(UTF-8)");
-use Encode qw(encode decode);
+use v5.40;
+use IO::Uncompress::Unzip qw(unzip $UnzipError);
 use JSON;
-use POSIX 'strftime';
+use Encode qw(encode decode);
+use Data::Dumper;
+use POSIX qw(strftime);
+use utf8;
+binmode STDERR, ":encoding(UTF-8)";
 
-if (scalar @ARGV != 1) {die "Usage: beatdata <jsonfile>"};
+if (scalar @ARGV != 2) {die "usage: $0 <zipfile> <outputtsv>"};
 
-my %pagename;
-{
-    open my $f, '<:encoding(UTF-8)', 'pagename' or die "can't open pagename";
-    while (<$f>)
-    {
-        chomp;
-        my ($p, $page) = split ',', $_;
-        $pagename{$p} = $page;
-    };
-    close $f;
-}
+my $z = IO::Uncompress::Unzip->new($ARGV[0]) or die $UnzipError;
+
+my %pagename = (
+    '1gkdfbchuyencuahanoi' => 'FB - Chuyện của Hà Nội',
+    'antoanthxsmacheckbaiquangcao' => ' Quảng Cáo',
+    'chotchanbeatnetwork' => 'FB - Beat Network',
+    'chotchanpolicybranding' => 'Branding',
+    'chotchanshowbeat1g' => 'FB - SHOWBEAT',
+    'chottiktokbeatz' => 'TT - HÀNH TINH BEATZ',
+    'finaltiktokbeatvn2026' => 'TT - BEATVN',
+    'kdbeatnow' => 'FP - BEAT NOW',
+    'kdfbbeatthegame' => 'FB - BEAT THE GAME',
+    'kdfbbeatvnfinal' => 'FB - Beatvn',
+    'kdfbbeatvnlocal' => 'Beatvn Local',
+    'kdfbcaothu' => 'FB - Cao thủ',
+    'kdfbnghemoi' => 'FB - Nghề Mới',
+    'kdhelocal' => 'Beatvn Local',
+    'kdhongtotheheart' => 'TT - HÓNG TO THE HEART',
+    'kdkienkhongngu' => 'FB - Kiến Không Ngủ',
+    'kdkienkhongngutrending' => 'FB - Kiến Không Ngủ Trending',
+    'kdpagebeatvn' => 'FB - Beatvn',
+    'kdpagehellovietnam' => 'FB - Hello Vietnam',
+    'kdsaigonnghenn' => 'FB - Sài Gòn Nghenn',
+    'kdtiktokcchn' => 'TT - CCHN',
+    'kdtiktokhelocal' => 'TT - Local',
+    'kdtiktokshowbeat' => 'TT - SHOWBEAT',
+    'kdttbeat_thegame' => 'TT - BEAT THE GAME',
+    'kiemduyet_tiktokhellovietnam' => 'TT - HELLO VIETNAM',
+    'kiemduyetbeatviralworld' => 'TT - BEAT VIRAL WORLD',
+    'kiemduyethongtotheheart' => 'TT - HÓNG TO THE HEART',
+    'kiemduyetinsidethebox' => 'FB - Inside The Box',
+    'sanphamxkiemduyet' => 'Quảng Cáo',
+);
 my %kdperpage = (
 	'1gkdfbchuyencuahanoi' => "Vũ",
 	antoanthxsmacheckbaiquangcao => "Dũng",
@@ -42,121 +65,94 @@ my %kdperpage = (
 	sanphamxkiemduyet => "Dũng"
 );
 
-my $json = do {
-    open my $f, '<', $ARGV[0] or die "Can't open json $ARGV[0]";
-    local $/;
-    my $json_text = <$f>;
-    close $f;
-    
-	# Fix facebook byte encoding
-    $json_text =~ s/\\u00([0-9a-f]{2})/chr(hex($1))/ge;
-    #$json_text =~ s/\\x5cu([0-9a-f]{4})/pack("C", hex($1) & 0xff)/ige;
-    
-    decode_json($json_text);
-};
 
-my %btv_status;
+sub media ($list) {
+    return '' unless $list;
+    '"' . join('', map { s{.*/}{}r . "\n" } map { $_->{uri} } @$list) . '"';
+}
 
-foreach my $p (@{$json->{participants}}) {$btv_status{$p->{name}} = {posting => 0, start_timestamp => 0, anchor => undef};};
+sub progress ($done, $total, $width = 30) {
+    return unless $total;
+    my $fill = int($width * $done / $total);
+    printf STDERR "\r[%s%s] %3d%% %d/%d",
+        '#' x $fill, '-' x ($width - $fill),
+        100 * $done / $total, $done, $total;
+    print STDERR "\n" if $done == $total;
+}
 
-foreach my $m (@{$json->{messages}})
-{
-	# Do some clean up
-	if ($m->{content} && $m->{share})
-	{
-		if ($m->{content} eq $m->{share}->{link}) {$m->{content} = ""};
-	};
+sub process ($json, $page, $out) {
+    my @msgs = @{ $json->{messages} };
+    my %state;
 
-	if ($m->{content} && $m->{content} ne "")
-	{
-		$m->{content} =~ s/\n|\t|\r/ /g;
-		#$m->{content} =~ s/“|”/"/g;
-		#$m->{content} =~ s/^"+|"+$//g;
-		$m->{content} = '"' . $m->{content} . '"';
-	};
-	my $current_btv_status = $btv_status{$m->{sender_name}};
-	if ($current_btv_status->{posting} &&
-		$current_btv_status->{start_timestamp} - $m->{timestamp_ms} > 30000)
-	{
-		$current_btv_status->{posting} = 0;
-	};
+    for my $m (@msgs) {
+        # clean content
+        my $share_link = $m->{share} ? $m->{share}{link} // '' : '';
+        $m->{content} = '' if $m->{content} && $m->{content} eq $share_link;
+        if (length($m->{content} // '')) {
+            $m->{content} =~ tr/\n\t\r/ /;
+            $m->{content} = qq("$m->{content}");
+        }
 
-	next if (!$m->{reactions});
-	for my $react (@{$m->{reactions}})
-	{
-		if ($react->{reaction} eq "👍")
-		{
-			$m->{kdv} = $react->{actor};
-		};
-	};
-	# If not already posting, start
-	if (!$current_btv_status->{posting})
-	{
-		$current_btv_status->{posting} = 1;
-		$current_btv_status->{start_timestamp} = $m->{timestamp_ms};
-		$current_btv_status->{anchor} = $m;
-		$m->{anchor} = 1;
-	}
-	elsif (!$m->{consumed})
-	{
-		my $anchor = $current_btv_status->{anchor};
-		my $consumed = 0;
-		if (!$anchor->{content} && $m->{content}) { $anchor->{content} = $m->{content}; $consumed = 1;}
-		if ($m->{photos})
-		{
-			if ($anchor->{photos}) {push @{$anchor->{photos}}, @{$m->{photos}}; }
-			else {$anchor->{photos} = $m->{photos}; };
-			$consumed = 1;
-		};
-		if ($m->{videos})
-		{
-			if ($anchor->{videos}) {push @{$anchor->{videos}}, @{$m->{videos}}; }
-			else {$anchor->{videos} = $m->{videos}; };
-			$consumed = 1;
-		};
-		if (!$anchor->{share} && $m->{share}) { $anchor->{share} = $m->{share}; $consumed = 1;};
+        # reset posting after 30s gap
+        my $s = $state{ $m->{sender_name} } //= {};
+        $s->{posting} = 0
+            if $s->{posting} && $s->{start} - $m->{timestamp_ms} > 30000;
 
-		if ($consumed) {$m->{consumed} = 1};
-	};
-};
+        next unless $m->{reactions};
+        for (@{ $m->{reactions} }) {
+            $m->{kdv} = $_->{actor} if $_->{reaction} eq "👍";
+        }
 
-my @filtered_messages = reverse (grep { !$_->{consumed} } @{$json->{messages}});
+        # new post: this msg is anchor
+        if (!$s->{posting}) {
+            @$s{qw(posting start anchor)} = (1, $m->{timestamp_ms}, $m);
+            next;
+        }
 
-sub string_from_media
-{
-	my ($media) = @_;
-	my $rs = "";
-	if ($media)
-	{
-		$rs .= "\"";
-		foreach my $p (@{$media})
-		{
-			$p->{uri} =~ /([^\/]+\..+$)/;
-			$rs .= "$1\n";
-		};
-		$rs .= "\"";
-	}
-	$rs;
-};
+        # same post: merge into anchor
+        my $a = $s->{anchor};
+        my $eaten = 0;
+        if (!$a->{content} && $m->{content}) { $a->{content} = $m->{content}; $eaten = 1 }
+        if (!$a->{share}   && $m->{share})   { $a->{share}   = $m->{share};   $eaten = 1 }
+        for my $k (qw(photos videos)) {
+            next unless $m->{$k};
+            push @{ $a->{$k} }, @{ $m->{$k} };
+            $eaten = 1;
+        }
+        $m->{consumed} = 1 if $eaten;
+    }
 
+    for my $m (reverse grep { !$_->{consumed} } @msgs) {
+        say $out join "\t", map { $_ // '' }
+            strftime("%d/%m/%y", localtime($m->{timestamp_ms} / 1000)),
+            $page,
+            $m->{sender_name},
+            $m->{content},
+            media($m->{photos}),
+            media($m->{videos}),
+            $m->{share} ? $m->{share}{link} : undef,
+            $m->{kdv},
+            $m->{reactions} ? 1 : '';
+    }
+}
 
-foreach my $m (@filtered_messages)
-{
-	my $time = strftime("%d/%m/%y", localtime($m->{timestamp_ms}/1000));
-	my $page = $ARGV[0] =~ s/(.*\/)?([^\/]+)\.json/$2/r;
-	$page = $pagename{$page};
-	my $kq = $m->{reactions} ? "1" : "";
+my %pages;
+open my $out, ">:encoding(UTF-8)", $ARGV[1];
+for (my $s = 1; $s > 0; $s = $z->nextStream) {
+    my $name = $z->getHeaderInfo->{Name};
+    if ($name =~ /your_facebook_activity\/messages\/inbox\/([^\/]*)\/message_1.json/)
+    {
+        my $a = ($1 =~ s/_\d+//gr);
+        if (exists $pagename{$a})
+        {
+            $pages{$a}++;
+            say STDERR "$a | $pagename{$a}";
 
-	my $photos = string_from_media($m->{photos});
-	my $videos = string_from_media($m->{videos});
-
-	for ($time, $page, $m->{sender_name}, $m->{content}, $photos, $videos, $m->{share}->{link}, $m->{kdv}, $kq)
-	{
-		my $field = defined $_ ? $_ : "";
-		print $field . "\t";
-	};
-	print "\n";
-};
-#my $output = JSON->new->pretty->encode(\@filtered_messages);
-#print $output;
-
+            my $buff = do {local $/; <$z>};
+            $buff =~ s/\\u00([0-9a-f]{2})/chr(hex($1))/ge;
+            #$json_text =~ s/\\x5cu([0-9a-f]{4})/pack("C", hex($1) & 0xff)/ige;
+            my $json = decode_json($buff);
+            process($json, $pagename{$a}, $out);
+        };
+    };
+}
