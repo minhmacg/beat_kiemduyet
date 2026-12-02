@@ -142,13 +142,20 @@ sub describe ($m, $p) {
 
 # ---------- reviewers: who approves real content ----------
 sub is_content ($m, $p) { $p->{media} || length($p->{text}) >= $MINLEN || $p->{text} =~ /\n/ }
-my (%rev_all, %rev_thread);
+my (%rev_all, %rev_thread, %rev_react);   # rev_react{tid}{name}{emoji} = the reaction part of rev_thread
 for my $tid (keys %threads) {
     my $t = $threads{$tid};
     my %byid = %{ $t->{msgs} };
     for my $m (values %byid) {
         my $p = parts($m);
-        if (is_content($m, $p)) { $rev_thread{$tid}{$_}++ for ok_actors($m, 1) }
+        if (is_content($m, $p)) {
+            my %seen;    # same rule as ok_actors(): OK reaction, not the poster, once per actor
+            for (grep { $OK{ $_->{reaction} } && $_->{actorId} ne $m->{senderId} } @{ $m->{reactions} // [] }) {
+                next if $seen{ $_->{actorName} }++;
+                $rev_thread{$tid}{ $_->{actorName} }++;
+                $rev_react{$tid}{ $_->{actorName} }{ $_->{reaction} }++;
+            }
+        }
         my $r = $m->{replyTo} or next;
         my $tm = $byid{ $r->{messageId} } or next;
         $rev_thread{$tid}{ $m->{senderName} }++
@@ -169,8 +176,15 @@ for my $tid (sort keys %threads) {
     my $t    = $threads{$tid};
     my $page = page_of($t->{name});
     local %REV = reviewers_of($tid);
-    printf STDERR "%-28s reviewers: %s\n", $page, join(', ', map { "$_(" . ($rev_thread{$tid}{$_} // 0) . ")" }
-        sort { ($rev_thread{$tid}{$b} // 0) <=> ($rev_thread{$tid}{$a} // 0) } keys %REV) || '-';
+    # one line per reviewer: name, total score, then one fixed column per OK reaction
+    # (same emoji in the same column on every line, so the numbers line up)
+    my @rv = sort { ($rev_thread{$tid}{$b} // 0) <=> ($rev_thread{$tid}{$a} // 0) } keys %REV;
+    printf STDERR "%s  (%s)\n", $page, @rv ? scalar(@rv) . (@rv == 1 ? ' reviewer' : ' reviewers') : 'no reviewers';
+    for my $name (@rv) {
+        my $e = $rev_react{$tid}{$name} // {};
+        printf STDERR "    %-22s %5d %s\n", $name, $rev_thread{$tid}{$name} // 0,
+            join '', map { sprintf '   %s %5s', $_, $e->{$_} || '-' } split /,/, $opt{ok};
+    }
     my @msgs = sort { $a->{timestamp} <=> $b->{timestamp} } values %{ $t->{msgs} };
     my @p    = map { parts($_) } @msgs;
 
@@ -245,7 +259,7 @@ for my $tid (sort keys %threads) {
 }
 
 sub add_component ($post, $m, $p, $flag = undef) {
-    my $c = { %$p, id => $m->{id}, ok => { map { $_ => 1 } ok_actors($m) } };
+    my $c = { %$p, id => $m->{id}, ok => { map { $_ => 1 } ok_actors($m) }, likes => [ ok_actors($m, 1) ] };
     $post->{comp}{ $m->{id} } = $c;
     push @{ $post->{order} }, $c;
     $post->{last_ts}  = $m->{timestamp};
@@ -271,10 +285,11 @@ sub cell ($v) {
 my $out = \*STDOUT;
 if ($opt{o}) { open $out, '>:encoding(UTF-8)', $opt{o} or die "$opt{o}: $!" }
 # same columns as beatdata.pl (no header row), plus comments and status:
-#   date  page  sender  content  photos  videos  link  kdv  approved  comments  status
+#   date  page  sender  content  photos  videos  link  kdv  approved  comments  status  likes
+#   (likes = everyone, reviewer or not, who gave an OK reaction to any component, poster excluded)
 
 my %stat;
-for my $post (sort { $a->{time} cmp $b->{time} } @posts) {
+for my $post (sort { $a->{page} cmp $b->{page} || $a->{time} cmp $b->{time} } @posts) {   # by group, then time
     my @c = @{ $post->{order} };
     my %by;
     $by{$_}++ for map { keys %{ $_->{ok} } } @c;
@@ -291,6 +306,8 @@ for my $post (sort { $a->{time} cmp $b->{time} } @posts) {
                  : $last_ok > $last_cmt ? 'OK_FIXED'                   # approved after feedback
                  :                        'CHECK';                     # approved, then commented
     $stat{$status}++;
+    my %seen;
+    my @likes = grep { !$seen{$_}++ } map { @{ $_->{likes} } } @c;
 
     say $out join "\t", map { cell($_) }
         join('/', reverse split /-/, substr($post->{time}, 2, 8)),     # dd/mm/yy
@@ -303,6 +320,7 @@ for my $post (sort { $a->{time} cmp $b->{time} } @posts) {
         join(', ', sort keys %by),
         ($status =~ /^OK|^CHECK/ ? 1 : ''),
         join("\n", map { $_->{line} } @{ $post->{comments} }),
-        $status;
+        $status,
+        join(', ', @likes);
 }
 printf STDERR "%d posts: %s\n", scalar @posts, join ', ', map { "$_=$stat{$_}" } sort keys %stat;
